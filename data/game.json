@@ -1,97 +1,94 @@
 {
   "v": 1,
-  "date": "2026-11-28",
-  "from": "2026-11-27",
-  "source": "post",
-  "title": "Meet the Irish entrepreneur selling gelato in winter",
-  "link": "https://www.rte.ie/lifestyle/food/2026/1127/1600760-meet-the-irish-entrepreneur-selling-gelato-in-winter/",
+  "date": "2026-11-29",
+  "from": "2026-11-28",
+  "source": "auto",
+  "title": "DPD delivers operating profits of €28.9m, revenues rise",
+  "link": "https://www.rte.ie/news/business/2026/1127/1600918-dpd-annual-results/",
   "story": [
     [
-      "Meet the Irish ",
+      "Ireland's largest dedicated parcel delivery firm DPD last year delivered an 8.5% ",
       0,
-      " selling gelato in winter"
-    ],
-    [
-      "It's said that a good salesman could sell ",
+      " in operating profits to €28.9m. In another stellar year for the Athlone headquartered delivery firm, revenues at Interlink Ireland Ltd rose by 8% from €201.2m to €217.36m in the period to January 4, 2026. The operating profits of €28.9m last year follow operating profits of €26.6m in 2024 and on the back of strong profits over recent ",
       1,
-      " to a fish, but a greater challenge may be selling frozen treats on the Wild Atlantic Way in the depths of winter. Thankfully, it seems Ronan Galvin is up for the ",
+      ", the firm paid a dividend of €11m in June of this year. The €11m dividend followed the ",
       2,
-      ". Handcrafted in small ",
+      " paying out a dividend of €70m in 2024. In only one other year, the firm has achieved ",
       3,
-      " in Athenry and served at The Creamery in Salthill, Wild Churn is an artisanal brand bringing authentic Italian gelato to the Emerald Isle. \"Wild Churn was ",
+      " revenues when it recorded revenues of €220m in 2022. In their ",
       4,
-      " as something from the West, bringing a bit of hominess,\" he says, noting that the logo incorporates the waves that decorate our coastline."
+      ", the directors state that turnover has continued to increase steadily from the previous period."
     ]
   ],
   "questions": [
     {
-      "before": "Meet the Irish ",
-      "after": " selling gelato in winter",
-      "irish": "fiontraí",
-      "english": "entrepreneur",
-      "ga": "fiontraí",
-      "en": "entrepreneur",
+      "before": "Ireland's largest dedicated parcel delivery firm DPD last year delivered an 8.5% ",
+      "after": " in operating profits to €28.9m.",
+      "irish": "méadú",
+      "english": "increase",
+      "ga": "méadú",
+      "en": "increase",
       "options": [
-        "triomach",
-        "fiontraí",
-        "traenáil",
-        "fianaise"
+        "íseal",
+        "cúirt",
+        "méadú",
+        "scéim"
       ]
     },
     {
-      "before": "It's said that a good salesman could sell ",
-      "after": " to a fish, but a greater challenge may be selling frozen treats …",
-      "irish": "uisce",
-      "english": "water",
-      "ga": "uisce",
-      "en": "water",
+      "before": "… €26.6m in 2024 and on the back of strong profits over recent ",
+      "after": ", the firm paid a dividend of €11m in June of this …",
+      "irish": "blianta",
+      "english": "years",
+      "ga": "blianta",
+      "en": "years",
       "options": [
-        "meán",
-        "othar",
-        "aimsir",
-        "uisce"
+        "nóiméad",
+        "úrscéal",
+        "costais",
+        "blianta"
       ]
     },
     {
-      "before": "Thankfully, it seems Ronan Galvin is up for the ",
-      "after": ".",
-      "irish": "tasc",
-      "english": "task",
-      "ga": "tasc",
-      "en": "task",
+      "before": "The €11m dividend followed the ",
+      "after": " paying out a dividend of €70m in 2024.",
+      "irish": "comhlacht",
+      "english": "company",
+      "ga": "comhlacht",
+      "en": "company",
       "options": [
-        "iasc",
-        "goid",
-        "tasc",
-        "baill"
+        "paisinéir",
+        "freagairt",
+        "comhlacht",
+        "achomharc"
       ]
     },
     {
-      "before": "Handcrafted in small ",
-      "after": " in Athenry and served at The Creamery in Salthill, Wild Churn is …",
-      "irish": "baisceanna",
-      "english": "batches",
-      "ga": "baisceanna",
-      "en": "batches",
+      "before": "In only one other year, the firm has achieved ",
+      "after": " revenues when it recorded revenues of €220m in 2022.",
+      "irish": "níos airde",
+      "english": "higher",
+      "ga": "níos airde",
+      "en": "higher",
       "options": [
-        "achomharc",
-        "baisceanna",
-        "ballstáit",
-        "ríomhaire"
+        "níos airde",
+        "in aghaidh",
+        "le linn",
+        "laistigh de"
       ]
     },
     {
-      "before": "\"Wild Churn was ",
-      "after": " as something from the West, bringing a bit of hominess,\" he says, …",
-      "irish": "cruthaíodh",
-      "english": "created",
-      "ga": "cruthaíodh",
-      "en": "created",
+      "before": "In their ",
+      "after": ", the directors state that turnover has continued to increase steadily from …",
+      "irish": "tuarascáil",
+      "english": "report",
+      "ga": "tuarascáil",
+      "en": "report",
       "options": [
-        "meicníocht",
-        "cruthaíodh",
-        "reáchtálann",
-        "miondealú"
+        "éigeandáil",
+        "tuarascáil",
+        "paisinéir",
+        "teaghlaigh"
       ]
     }
   ]
