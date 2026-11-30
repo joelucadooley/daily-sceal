@@ -1,94 +1,94 @@
 {
   "v": 1,
-  "date": "2026-11-29",
-  "from": "2026-11-28",
+  "date": "2026-11-30",
+  "from": "2026-11-29",
   "source": "auto",
-  "title": "DPD delivers operating profits of €28.9m, revenues rise",
-  "link": "https://www.rte.ie/news/business/2026/1127/1600918-dpd-annual-results/",
+  "title": "Government reiterates confidence in minister",
+  "link": "https://www.rte.ie/news/politics/2026/1129/1601024-taoiseach-carroll-macneill/",
   "story": [
     [
-      "Ireland's largest dedicated parcel delivery firm DPD last year delivered an 8.5% ",
+      "Taoiseach Micheál Martin and Tánaiste Simon Harris have reiterated their confidence in Jennifer Carroll MacNeill amid calls for the Health Minister to answer further ",
       0,
-      " in operating profits to €28.9m. In another stellar year for the Athlone headquartered delivery firm, revenues at Interlink Ireland Ltd rose by 8% from €201.2m to €217.36m in the period to January 4, 2026. The operating profits of €28.9m last year follow operating profits of €26.6m in 2024 and on the back of strong profits over recent ",
+      " about the sacking of HSE boss Anne O'Connor. Those inside Government are bracing themselves for what some are anticipating will be a rough few days as the dismissal of Ms O'Connor continues to generate waves. It is likely to be the dominant ",
       1,
-      ", the firm paid a dividend of €11m in June of this year. The €11m dividend followed the ",
+      " issue again when the Dáil meets on Tuesday and the matter is down for a specific ",
       2,
-      " paying out a dividend of €70m in 2024. In only one other year, the firm has achieved ",
+      " on Wednesday. Members of the HSE Board are due to appear in front of the Oireachtas Health Committee on Wednesday, when they are expected to face questions on whether all the proper procedures were followed when dismissing Ms O'Connor. There will be a focus too on whether there was political interference by the Health Minister - something she categorically denies. While a structured mediation process between Ms O'Connor and the HSE is set to begin early next ",
       3,
-      " revenues when it recorded revenues of €220m in 2022. In their ",
+      ", some informal work is ",
       4,
-      ", the directors state that turnover has continued to increase steadily from the previous period."
+      " taking place in the background in bid to draw a line under what has become a major political controversy."
     ]
   ],
   "questions": [
     {
-      "before": "Ireland's largest dedicated parcel delivery firm DPD last year delivered an 8.5% ",
-      "after": " in operating profits to €28.9m.",
-      "irish": "méadú",
-      "english": "increase",
-      "ga": "méadú",
-      "en": "increase",
+      "before": "… Jennifer Carroll MacNeill amid calls for the Health Minister to answer further ",
+      "after": " about the sacking of HSE boss Anne O'Connor.",
+      "irish": "ceisteanna",
+      "english": "questions",
+      "ga": "ceisteanna",
+      "en": "questions",
       "options": [
-        "íseal",
-        "cúirt",
-        "méadú",
-        "scéim"
+        "fostaíocht",
+        "múinteoirí",
+        "suntasach",
+        "ceisteanna"
       ]
     },
     {
-      "before": "… €26.6m in 2024 and on the back of strong profits over recent ",
-      "after": ", the firm paid a dividend of €11m in June of this …",
-      "irish": "blianta",
-      "english": "years",
-      "ga": "blianta",
-      "en": "years",
+      "before": "It is likely to be the dominant ",
+      "after": " issue again when the Dáil meets on Tuesday and the matter is …",
+      "irish": "polaitiúil",
+      "english": "political",
+      "ga": "polaitiúil",
+      "en": "political",
       "options": [
-        "nóiméad",
-        "úrscéal",
-        "costais",
-        "blianta"
+        "fiosrúchán",
+        "breitheamh",
+        "polaitiúil",
+        "teastaíonn"
       ]
     },
     {
-      "before": "The €11m dividend followed the ",
-      "after": " paying out a dividend of €70m in 2024.",
-      "irish": "comhlacht",
-      "english": "company",
-      "ga": "comhlacht",
-      "en": "company",
+      "before": "… Dáil meets on Tuesday and the matter is down for a specific ",
+      "after": " on Wednesday.",
+      "irish": "díospóireacht",
+      "english": "debate",
+      "ga": "díospóireacht",
+      "en": "debate",
       "options": [
-        "paisinéir",
-        "freagairt",
-        "comhlacht",
-        "achomharc"
+        "contúirteach",
+        "tuismitheoirí",
+        "infheistíocht",
+        "díospóireacht"
       ]
     },
     {
-      "before": "In only one other year, the firm has achieved ",
-      "after": " revenues when it recorded revenues of €220m in 2022.",
-      "irish": "níos airde",
-      "english": "higher",
-      "ga": "níos airde",
-      "en": "higher",
+      "before": "… between Ms O'Connor and the HSE is set to begin early next ",
+      "after": ", some informal work is already taking place in the background in …",
+      "irish": "seachtain",
+      "english": "week",
+      "ga": "seachtain",
+      "en": "week",
       "options": [
-        "níos airde",
-        "in aghaidh",
-        "le linn",
-        "laistigh de"
+        "iarratais",
+        "cuardaigh",
+        "reifreann",
+        "seachtain"
       ]
     },
     {
-      "before": "In their ",
-      "after": ", the directors state that turnover has continued to increase steadily from …",
-      "irish": "tuarascáil",
-      "english": "report",
-      "ga": "tuarascáil",
-      "en": "report",
+      "before": "… HSE is set to begin early next week, some informal work is ",
+      "after": " taking place in the background in bid to draw a line under …",
+      "irish": "cheana féin",
+      "english": "already",
+      "ga": "cheana féin",
+      "en": "already",
       "options": [
-        "éigeandáil",
-        "tuarascáil",
-        "paisinéir",
-        "teaghlaigh"
+        "ollmhargadh",
+        "a thuilleadh",
+        "aoi onóra",
+        "cheana féin"
       ]
     }
   ]
