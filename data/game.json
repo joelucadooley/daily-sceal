@@ -1,94 +1,94 @@
 {
   "v": 1,
-  "date": "2026-11-30",
-  "from": "2026-11-29",
+  "date": "2026-12-01",
+  "from": "2026-11-30",
   "source": "auto",
-  "title": "Government reiterates confidence in minister",
-  "link": "https://www.rte.ie/news/politics/2026/1129/1601024-taoiseach-carroll-macneill/",
+  "title": "Minister accused of 'stitch-up' over O'Connor dismissal",
+  "link": "https://www.rte.ie/news/ireland/2026/1128/1600999-anne-oconnor-hse/",
   "story": [
     [
-      "Taoiseach Micheál Martin and Tánaiste Simon Harris have reiterated their confidence in Jennifer Carroll MacNeill amid calls for the Health Minister to answer further ",
+      "Labour ",
       0,
-      " about the sacking of HSE boss Anne O'Connor. Those inside Government are bracing themselves for what some are anticipating will be a rough few days as the dismissal of Ms O'Connor continues to generate waves. It is likely to be the dominant ",
+      " Ivana Bacik has accused the Minister for Health of a \"stitch-up\" over the dismissal of Anne O'Connor from the HSE. Ms O'Connor has claimed that Minister Carroll MacNeill never wanted her to get the ",
       1,
-      " issue again when the Dáil meets on Tuesday and the matter is down for a specific ",
+      " as head of the HSE. The claim was made in a letter sent by Ms O'Connor's legal team to HSE lawyers this ",
       2,
-      " on Wednesday. Members of the HSE Board are due to appear in front of the Oireachtas Health Committee on Wednesday, when they are expected to face questions on whether all the proper procedures were followed when dismissing Ms O'Connor. There will be a focus too on whether there was political interference by the Health Minister - something she categorically denies. While a structured mediation process between Ms O'Connor and the HSE is set to begin early next ",
+      ". The correspondence first published by The Irish Times contends the Minister for Health wanted to be able to directly intervene in managing the ",
       3,
-      ", some informal work is ",
+      " service. The letter claims chair of the HSE Board Ciarán Devane told Ms O'Connor that the ",
       4,
-      " taking place in the background in bid to draw a line under what has become a major political controversy."
+      " was \"dissatisfied\" that Derek Tierney, who is secretary general at the Department of Health, had not been appointed to the role."
     ]
   ],
   "questions": [
     {
-      "before": "… Jennifer Carroll MacNeill amid calls for the Health Minister to answer further ",
-      "after": " about the sacking of HSE boss Anne O'Connor.",
-      "irish": "ceisteanna",
-      "english": "questions",
-      "ga": "ceisteanna",
-      "en": "questions",
+      "before": "Labour ",
+      "after": " Ivana Bacik has accused the Minister for Health of a \"stitch-up\" over …",
+      "irish": "ceannaire",
+      "english": "leader",
+      "ga": "ceannaire",
+      "en": "leader",
       "options": [
-        "fostaíocht",
-        "múinteoirí",
-        "suntasach",
-        "ceisteanna"
+        "báisteach",
+        "iarratais",
+        "ceannaire",
+        "cuardaigh"
       ]
     },
     {
-      "before": "It is likely to be the dominant ",
-      "after": " issue again when the Dáil meets on Tuesday and the matter is …",
-      "irish": "polaitiúil",
-      "english": "political",
-      "ga": "polaitiúil",
-      "en": "political",
+      "before": "… has claimed that Minister Carroll MacNeill never wanted her to get the ",
+      "after": " as head of the HSE.",
+      "irish": "post",
+      "english": "job",
+      "ga": "post",
+      "en": "job",
       "options": [
-        "fiosrúchán",
-        "breitheamh",
-        "polaitiúil",
-        "teastaíonn"
+        "loch",
+        "post",
+        "spás",
+        "ardú"
       ]
     },
     {
-      "before": "… Dáil meets on Tuesday and the matter is down for a specific ",
-      "after": " on Wednesday.",
-      "irish": "díospóireacht",
-      "english": "debate",
-      "ga": "díospóireacht",
-      "en": "debate",
-      "options": [
-        "contúirteach",
-        "tuismitheoirí",
-        "infheistíocht",
-        "díospóireacht"
-      ]
-    },
-    {
-      "before": "… between Ms O'Connor and the HSE is set to begin early next ",
-      "after": ", some informal work is already taking place in the background in …",
+      "before": "… a letter sent by Ms O'Connor's legal team to HSE lawyers this ",
+      "after": ".",
       "irish": "seachtain",
       "english": "week",
       "ga": "seachtain",
       "en": "week",
       "options": [
-        "iarratais",
-        "cuardaigh",
-        "reifreann",
+        "pleananna",
+        "deisceart",
+        "leasuithe",
         "seachtain"
       ]
     },
     {
-      "before": "… HSE is set to begin early next week, some informal work is ",
-      "after": " taking place in the background in bid to draw a line under …",
-      "irish": "cheana féin",
-      "english": "already",
-      "ga": "cheana féin",
-      "en": "already",
+      "before": "… for Health wanted to be able to directly intervene in managing the ",
+      "after": " service.",
+      "irish": "sláinte",
+      "english": "health",
+      "ga": "sláinte",
+      "en": "health",
       "options": [
-        "ollmhargadh",
-        "a thuilleadh",
-        "aoi onóra",
-        "cheana féin"
+        "árachas",
+        "ealaín",
+        "sláinte",
+        "triail"
+      ]
+    },
+    {
+      "before": "… chair of the HSE Board Ciarán Devane told Ms O'Connor that the ",
+      "after": " was \"dissatisfied\" that Derek Tierney, who is secretary general at the Department …",
+      "irish": "aire",
+      "english": "minister",
+      "ga": "aire",
+      "en": "minister",
+      "options": [
+        "aire",
+        "cúil",
+        "molta",
+        "ráta"
       ]
     }
   ]
