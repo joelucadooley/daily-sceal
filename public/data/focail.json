@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T08:31:43.268Z",
+  "generated": "2026-12-01T08:39:23.599Z",
   "words": [
     {
       "ga": "cumas",
@@ -2585,10 +2585,6 @@
     }
   ],
   "days": {
-    "2026-11-29": {
-      "ga": "sraith",
-      "en": "league"
-    },
     "2026-11-30": {
       "ga": "athaontú",
       "en": "reunification"
@@ -2596,6 +2592,10 @@
     "2026-12-01": {
       "ga": "teastaíonn",
       "en": "wants"
+    },
+    "2026-12-02": {
+      "ga": "sonraí",
+      "en": "data"
     }
   }
 }
