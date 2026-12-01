@@ -19,14 +19,14 @@ export function scoreLink(results) {
   return results.length === 5 ? `${GAME_LINK}/${results.map(r => (r ? "1" : "0")).join("")}` : GAME_LINK;
 }
 
-/** The score and the day, and a shamrock or a cross per question: what is shared beside the link. */
+/** The score and the day, and a shamrock or a cross per question. shareText adds the link. */
 export function shareMessage(results, date) {
   const right = results.filter(Boolean).length;
   const day = gameDay(date);
   return `Bearnaí ${right}/${results.length}${day ? ` · ${day}` : ""}\n${results.map(r => (r ? "☘️" : "❌")).join("")}`;
 }
 
-/** What Copy gives: the message, then the link on its own line. */
+/** What Share and Copy give: the message, then the link on its own line. */
 export function shareText(results, date) {
   return `${shareMessage(results, date)}\n${scoreLink(results)}`;
 }
