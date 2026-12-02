@@ -1,94 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-01",
-  "from": "2026-11-30",
+  "date": "2026-12-02",
+  "from": "2026-12-01",
   "source": "auto",
-  "title": "Minister accused of 'stitch-up' over O'Connor dismissal",
-  "link": "https://www.rte.ie/news/ireland/2026/1128/1600999-anne-oconnor-hse/",
+  "title": "HSE apologises for 'unfair' manner of O'Connor dismissal",
+  "link": "https://www.rte.ie/news/2026/1201/1601233-ireland-politics/",
   "story": [
     [
-      "Labour ",
+      "The HSE Board has apologised to its former chief executive Anne O'Connor over her dismissal and said that the manner of the termination of her ",
       0,
-      " Ivana Bacik has accused the Minister for Health of a \"stitch-up\" over the dismissal of Anne O'Connor from the HSE. Ms O'Connor has claimed that Minister Carroll MacNeill never wanted her to get the ",
+      " was \"unfair\". It follows a confidential mediation process between the board and Ms O'Connor. The board said \"the matters between the HSE and Anne O'Connor have been resolved\". In a ",
       1,
-      " as head of the HSE. The claim was made in a letter sent by Ms O'Connor's legal team to HSE lawyers this ",
+      ", the board said its unanimous ",
       2,
-      ". The correspondence first published by The Irish Times contends the Minister for Health wanted to be able to directly intervene in managing the ",
+      " was taken in good faith and \"did not arise from any disciplinary process issue\". \"The HSE Board acknowledges the ",
       3,
-      " service. The letter claims chair of the HSE Board Ciarán Devane told Ms O'Connor that the ",
+      " contributions made by Anne O’Connor throughout her many years of dedicated service to the Irish Health Service. \"All ",
       4,
-      " was \"dissatisfied\" that Derek Tierney, who is secretary general at the Department of Health, had not been appointed to the role."
+      " of the HSE Board acknowledge Anne’s professional integrity and her commitment to her work over the three decades of her career to date,\" it added."
     ]
   ],
   "questions": [
     {
-      "before": "Labour ",
-      "after": " Ivana Bacik has accused the Minister for Health of a \"stitch-up\" over …",
-      "irish": "ceannaire",
-      "english": "leader",
-      "ga": "ceannaire",
-      "en": "leader",
+      "before": "… her dismissal and said that the manner of the termination of her ",
+      "after": " was \"unfair\".",
+      "irish": "fostaíocht",
+      "english": "employment",
+      "ga": "fostaíocht",
+      "en": "employment",
       "options": [
-        "báisteach",
-        "iarratais",
-        "ceannaire",
-        "cuardaigh"
+        "custaiméir",
+        "seachtain",
+        "tionscadail",
+        "fostaíocht"
       ]
     },
     {
-      "before": "… has claimed that Minister Carroll MacNeill never wanted her to get the ",
-      "after": " as head of the HSE.",
-      "irish": "post",
-      "english": "job",
-      "ga": "post",
-      "en": "job",
+      "before": "In a ",
+      "after": ", the board said its unanimous decision was taken in good faith …",
+      "irish": "ráiteas",
+      "english": "statement",
+      "ga": "ráiteas",
+      "en": "statement",
       "options": [
-        "loch",
-        "post",
-        "spás",
-        "ardú"
+        "ráiteas",
+        "díbirt",
+        "rabhadh",
+        "buiséad"
       ]
     },
     {
-      "before": "… a letter sent by Ms O'Connor's legal team to HSE lawyers this ",
-      "after": ".",
-      "irish": "seachtain",
-      "english": "week",
-      "ga": "seachtain",
-      "en": "week",
+      "before": "In a statement, the board said its unanimous ",
+      "after": " was taken in good faith and \"did not arise from any disciplinary …",
+      "irish": "cinneadh",
+      "english": "decision",
+      "ga": "cinneadh",
+      "en": "decision",
       "options": [
-        "pleananna",
-        "deisceart",
-        "leasuithe",
-        "seachtain"
+        "breithlá",
+        "cinneadh",
+        "oibrithe",
+        "traenáil"
       ]
     },
     {
-      "before": "… for Health wanted to be able to directly intervene in managing the ",
-      "after": " service.",
-      "irish": "sláinte",
-      "english": "health",
-      "ga": "sláinte",
-      "en": "health",
+      "before": "\"The HSE Board acknowledges the ",
+      "after": " contributions made by Anne O’Connor throughout her many years of dedicated service …",
+      "irish": "suntasach",
+      "english": "significant",
+      "ga": "suntasach",
+      "en": "significant",
       "options": [
-        "árachas",
-        "ealaín",
-        "sláinte",
-        "triail"
+        "deirfiúr",
+        "buaiteoir",
+        "urlabhraí",
+        "suntasach"
       ]
     },
     {
-      "before": "… chair of the HSE Board Ciarán Devane told Ms O'Connor that the ",
-      "after": " was \"dissatisfied\" that Derek Tierney, who is secretary general at the Department …",
-      "irish": "aire",
-      "english": "minister",
-      "ga": "aire",
-      "en": "minister",
+      "before": "\"All ",
+      "after": " of the HSE Board acknowledge Anne’s professional integrity and her commitment to …",
+      "irish": "baill",
+      "english": "members",
+      "ga": "baill",
+      "en": "members",
       "options": [
-        "aire",
-        "cúil",
-        "molta",
-        "ráta"
+        "stair",
+        "baill",
+        "finné",
+        "éirigh"
       ]
     }
   ]
