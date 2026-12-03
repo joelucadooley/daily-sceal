@@ -1,94 +1,96 @@
 {
   "v": 1,
-  "date": "2026-12-02",
-  "from": "2026-12-01",
-  "source": "auto",
-  "title": "HSE apologises for 'unfair' manner of O'Connor dismissal",
-  "link": "https://www.rte.ie/news/2026/1201/1601233-ireland-politics/",
+  "date": "2026-12-03",
+  "from": "2026-12-02",
+  "source": "post",
+  "title": "Pantone's Colour of the Year 2027 has been revealed",
+  "link": "https://www.rte.ie/lifestyle/fashion/2026/1201/1601299-pantones-colour-of-the-year-2027-has-been-revealed/",
   "story": [
     [
-      "The HSE Board has apologised to its former chief executive Anne O'Connor over her dismissal and said that the manner of the termination of her ",
-      0,
-      " was \"unfair\". It follows a confidential mediation process between the board and Ms O'Connor. The board said \"the matters between the HSE and Anne O'Connor have been resolved\". In a ",
+      "Pantone's Colour of the Year 2027 has been ",
+      0
+    ],
+    [
+      "While the 'pop of red' reigned supreme last ",
       1,
-      ", the board said its unanimous ",
+      ", 2027 could be the ",
       2,
-      " was taken in good faith and \"did not arise from any disciplinary process issue\". \"The HSE Board acknowledges the ",
+      " of the pop of aqua. Pantone has announced its Colour of the Year for 2027 as Aqua Splash (14-4812 TCX) – a bright, watery blue-green that evokes ",
       3,
-      " contributions made by Anne O’Connor throughout her many years of dedicated service to the Irish Health Service. \"All ",
+      ", tropical coastlines and the iridescent scales of a fish. The shade is a noticeable ",
       4,
-      " of the HSE Board acknowledge Anne’s professional integrity and her commitment to her work over the three decades of her career to date,\" it added."
+      " from 2026's understated Cloud Dancer white, suggesting there is a renewed appetite for bold colour and maximalism heading into 2027."
     ]
   ],
   "questions": [
     {
-      "before": "… her dismissal and said that the manner of the termination of her ",
-      "after": " was \"unfair\".",
-      "irish": "fostaíocht",
-      "english": "employment",
-      "ga": "fostaíocht",
-      "en": "employment",
+      "before": "Pantone's Colour of the Year 2027 has been ",
+      "after": "",
+      "irish": "nochtadh",
+      "english": "revealed",
+      "ga": "nochtadh",
+      "en": "revealed",
       "options": [
-        "custaiméir",
-        "seachtain",
-        "tionscadail",
-        "fostaíocht"
+        "traenáil",
+        "nochtadh",
+        "seirbhís",
+        "contúirt"
       ]
     },
     {
-      "before": "In a ",
-      "after": ", the board said its unanimous decision was taken in good faith …",
-      "irish": "ráiteas",
-      "english": "statement",
-      "ga": "ráiteas",
-      "en": "statement",
+      "before": "While the 'pop of red' reigned supreme last ",
+      "after": ", 2027 could be the year of the pop of aqua.",
+      "irish": "fómhar/geimhreadh",
+      "english": "autumn/winter",
+      "ga": "fómhar/geimhreadh",
+      "en": "autumn/winter",
       "options": [
-        "ráiteas",
-        "díbirt",
-        "rabhadh",
-        "buiséad"
+        "bochtaineacht",
+        "príomhchathair",
+        "infheistíocht",
+        "fómhar/geimhreadh"
       ]
     },
     {
-      "before": "In a statement, the board said its unanimous ",
-      "after": " was taken in good faith and \"did not arise from any disciplinary …",
-      "irish": "cinneadh",
-      "english": "decision",
-      "ga": "cinneadh",
-      "en": "decision",
+      "before": "… the 'pop of red' reigned supreme last autumn/winter, 2027 could be the ",
+      "after": " of the pop of aqua.",
+      "irish": "bliain",
+      "english": "year",
+      "ga": "bliain",
+      "en": "year",
       "options": [
-        "breithlá",
-        "cinneadh",
-        "oibrithe",
-        "traenáil"
+        "triail",
+        "suirbhé",
+        "bliain",
+        "dlíthe"
       ]
     },
     {
-      "before": "\"The HSE Board acknowledges the ",
-      "after": " contributions made by Anne O’Connor throughout her many years of dedicated service …",
-      "irish": "suntasach",
-      "english": "significant",
-      "ga": "suntasach",
-      "en": "significant",
+      "before": "… as Aqua Splash (14-4812 TCX) – a bright, watery blue-green that evokes ",
+      "after": ", tropical coastlines and the iridescent scales of a fish.",
+      "irish": "linnte snámha",
+      "english": "swimming pools",
+      "ga": "linnte snámha",
+      "en": "swimming pools",
       "options": [
-        "deirfiúr",
-        "buaiteoir",
-        "urlabhraí",
-        "suntasach"
+        "laistigh de",
+        "linnte snámha",
+        "cheana féin",
+        "costais iompair"
       ]
     },
     {
-      "before": "\"All ",
-      "after": " of the HSE Board acknowledge Anne’s professional integrity and her commitment to …",
-      "irish": "baill",
-      "english": "members",
-      "ga": "baill",
-      "en": "members",
+      "before": "The shade is a noticeable ",
+      "after": " from 2026's understated Cloud Dancer white, suggesting there is a renewed appetite …",
+      "irish": "athrú",
+      "english": "shift",
+      "ga": "athrú",
+      "en": "shift",
       "options": [
-        "stair",
-        "baill",
-        "finné",
-        "éirigh"
+        "oíche",
+        "coisí",
+        "athrú",
+        "gortú"
       ]
     }
   ]
