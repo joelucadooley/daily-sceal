@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-11-28",
+  "from": "2026-11-27",
+  "source": "post",
+  "title": "Meet the Irish entrepreneur selling gelato in winter",
+  "link": "https://www.rte.ie/lifestyle/food/2026/1127/1600760-meet-the-irish-entrepreneur-selling-gelato-in-winter/",
+  "story": [
+    [
+      "Meet the Irish ",
+      0,
+      " selling gelato in winter"
+    ],
+    [
+      "It's said that a good salesman could sell ",
+      1,
+      " to a fish, but a greater challenge may be selling frozen treats on the Wild Atlantic Way in the depths of winter. Thankfully, it seems Ronan Galvin is up for the ",
+      2,
+      ". Handcrafted in small ",
+      3,
+      " in Athenry and served at The Creamery in Salthill, Wild Churn is an artisanal brand bringing authentic Italian gelato to the Emerald Isle. \"Wild Churn was ",
+      4,
+      " as something from the West, bringing a bit of hominess,\" he says, noting that the logo incorporates the waves that decorate our coastline."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Meet the Irish ",
+      "after": " selling gelato in winter",
+      "irish": "fiontraí",
+      "english": "entrepreneur",
+      "ga": "fiontraí",
+      "en": "entrepreneur",
+      "options": [
+        "triomach",
+        "fiontraí",
+        "traenáil",
+        "fianaise"
+      ]
+    },
+    {
+      "before": "It's said that a good salesman could sell ",
+      "after": " to a fish, but a greater challenge may be selling frozen treats …",
+      "irish": "uisce",
+      "english": "water",
+      "ga": "uisce",
+      "en": "water",
+      "options": [
+        "meán",
+        "othar",
+        "aimsir",
+        "uisce"
+      ]
+    },
+    {
+      "before": "Thankfully, it seems Ronan Galvin is up for the ",
+      "after": ".",
+      "irish": "tasc",
+      "english": "task",
+      "ga": "tasc",
+      "en": "task",
+      "options": [
+        "iasc",
+        "goid",
+        "tasc",
+        "baill"
+      ]
+    },
+    {
+      "before": "Handcrafted in small ",
+      "after": " in Athenry and served at The Creamery in Salthill, Wild Churn is …",
+      "irish": "baisceanna",
+      "english": "batches",
+      "ga": "baisceanna",
+      "en": "batches",
+      "options": [
+        "achomharc",
+        "baisceanna",
+        "ballstáit",
+        "ríomhaire"
+      ]
+    },
+    {
+      "before": "\"Wild Churn was ",
+      "after": " as something from the West, bringing a bit of hominess,\" he says, …",
+      "irish": "cruthaíodh",
+      "english": "created",
+      "ga": "cruthaíodh",
+      "en": "created",
+      "options": [
+        "meicníocht",
+        "cruthaíodh",
+        "reáchtálann",
+        "miondealú"
+      ]
+    }
+  ]
+}

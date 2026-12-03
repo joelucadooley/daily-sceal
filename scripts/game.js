@@ -7,7 +7,7 @@
 //   node scripts/game.js                 today's game
 //   GAME_DATE=2026-11-20 node scripts/game.js
 
-import { readFileSync, writeFileSync, existsSync } from "fs";
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 
@@ -240,12 +240,32 @@ export async function makeGame(date = dublinDate(), { fetchPost = checkedPost, d
   return null;
 }
 
+/**
+ * Keeps a day's game for later: data/games/<date>.json, and data/games/index.json,
+ * every day's date and headline, newest first. The site and the apps list past
+ * games from the index and fetch each one when it is played.
+ */
+export function archiveGame(game, dir = join(DATA, "games")) {
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, `${game.date}.json`), JSON.stringify(game, null, 2) + "\n");
+  const indexPath = join(dir, "index.json");
+  let index = [];
+  try { index = JSON.parse(readFileSync(indexPath, "utf-8")); } catch { index = []; }
+  if (!Array.isArray(index)) index = [];
+  index = index.filter(e => e && e.date !== game.date);
+  index.push({ date: game.date, title: game.title });
+  index.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  writeFileSync(indexPath, JSON.stringify(index, null, 2) + "\n");
+  return index;
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const game = await makeGame(process.env.GAME_DATE || dublinDate());
   if (!game) {
     console.log("No game today: nothing usable, game.json left as it was");
   } else {
     writeFileSync(join(DATA, "game.json"), JSON.stringify(game, null, 2) + "\n");
+    archiveGame(game);
     console.log(`Game for ${game.date} from ${game.source === "post" ? "the checked post" : "yesterday's stories"}: ${game.title}`);
     for (const q of game.questions) console.log(`  ${q.irish} (${q.english})  [${q.options.join(", ")}]`);
   }

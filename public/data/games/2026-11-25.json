@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-11-25",
+  "from": "2026-11-24",
+  "source": "auto",
+  "title": "Martin to address O'Connor sacking amid call for clarity",
+  "link": "https://www.rte.ie/news/ireland/2026/1124/1600391-hse-removal-dail/",
+  "story": [
+    [
+      "Taoiseach Micheál Martin is expected to address the sudden removal of HSE Chief Executive Anne O'Connor from her role in the Dáil ",
+      0,
+      ". Opposition politicians are demanding greater clarity on the sacking of Ms O'Connor but Minister for Health Jennifer Carroll MacNeill insists the ",
+      1,
+      " was exclusively a matter for members of the HSE board, whom she said are independent but have her support. The Government is expected to face sustained questioning on the developments in the Dáil ",
+      2,
+      " Leaders' Questions - with the Green Party calling for time to be set aside for a special Dáil debate. Members of the Dáil's Committee of Public Accounts and the Oireachtas Health Committee will also consider their next steps throughout the day - as they ",
+      3,
+      " for greater scrutiny of the events leading to Ms O'Connor's sacking. Last ",
+      4,
+      ", Mr Martin met Tánaiste Simon Harris, the leader of Independent TDs in Government Sean Canney and Ms Carroll MacNeill."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "… of HSE Chief Executive Anne O'Connor from her role in the Dáil ",
+      "after": ".",
+      "irish": "inniu",
+      "english": "today",
+      "ga": "inniu",
+      "en": "today",
+      "options": [
+        "plean",
+        "inniu",
+        "staid",
+        "othar"
+      ]
+    },
+    {
+      "before": "… of Ms O'Connor but Minister for Health Jennifer Carroll MacNeill insists the ",
+      "after": " was exclusively a matter for members of the HSE board, whom she …",
+      "irish": "cinneadh",
+      "english": "decision",
+      "ga": "cinneadh",
+      "en": "decision",
+      "options": [
+        "ospidéil",
+        "feachtas",
+        "cinneadh",
+        "breithlá"
+      ]
+    },
+    {
+      "before": "… is expected to face sustained questioning on the developments in the Dáil ",
+      "after": " Leaders' Questions - with the Green Party calling for time to be …",
+      "irish": "le linn",
+      "english": "during",
+      "ga": "le linn",
+      "en": "during",
+      "options": [
+        "buiséad",
+        "le linn",
+        "amárach",
+        "le chéile"
+      ]
+    },
+    {
+      "before": "… will also consider their next steps throughout the day - as they ",
+      "after": " for greater scrutiny of the events leading to Ms O'Connor's sacking.",
+      "irish": "brú",
+      "english": "push",
+      "ga": "brú",
+      "en": "push",
+      "options": [
+        "tír",
+        "ráta",
+        "bia",
+        "brú"
+      ]
+    },
+    {
+      "before": "Last ",
+      "after": ", Mr Martin met Tánaiste Simon Harris, the leader of Independent TDs …",
+      "irish": "oíche",
+      "english": "night",
+      "ga": "oíche",
+      "en": "night",
+      "options": [
+        "staid",
+        "oíche",
+        "ciste",
+        "cumas"
+      ]
+    }
+  ]
+}

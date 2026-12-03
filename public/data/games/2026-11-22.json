@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-11-22",
+  "from": "2026-11-21",
+  "source": "auto",
+  "title": "COP31 enters extra day of talks amid fears over agreement",
+  "link": "https://www.rte.ie/news/environment/2026/1121/1600094-cop31-turkey/",
+  "story": [
+    [
+      "There are fears that the COP31 Climate ",
+      0,
+      " in Turkey could end without a deal as a ",
+      1,
+      " dispute over whether even to mention fossil fuels in the final agreement deepens. The talks in Antalya have now into gone into an extra day for negotiations, with the different sides as far apart as ever on fossil fuel inclusion. The draft text on the table this ",
+      2,
+      " is the one issued on Thursday, which dropped all explicit references to fossil fuels. Much of the frustration on the European side comes down to how little it is now asking of the countries opposing it to mention the transition away from fossil fuels. This frustration is being amplified also by the global acceptance now that warming is set to breach the 1.5 degrees Celsius limit set out in the Paris ",
+      3,
+      " in 2015. In Dubai three ",
+      4,
+      " ago, governments agreed to contribute to a global effort to move away from fossil fuels in their energy systems."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "There are fears that the COP31 Climate ",
+      "after": " in Turkey could end without a deal as a serious dispute over …",
+      "irish": "cainteanna",
+      "english": "talks",
+      "ga": "cainteanna",
+      "en": "talks",
+      "options": [
+        "bonneagar",
+        "scoileanna",
+        "cainteanna",
+        "feirmeoir"
+      ]
+    },
+    {
+      "before": "… COP31 Climate talks in Turkey could end without a deal as a ",
+      "after": " dispute over whether even to mention fossil fuels in the final agreement …",
+      "irish": "tromchúiseach",
+      "english": "serious",
+      "ga": "tromchúiseach",
+      "en": "serious",
+      "options": [
+        "tromchúiseach",
+        "custaiméirí",
+        "príomhchathair",
+        "príobháideach"
+      ]
+    },
+    {
+      "before": "The draft text on the table this ",
+      "after": " is the one issued on Thursday, which dropped all explicit references to …",
+      "irish": "maidin",
+      "english": "morning",
+      "ga": "maidin",
+      "en": "morning",
+      "options": [
+        "bainis",
+        "daoine",
+        "maidin",
+        "sheol"
+      ]
+    },
+    {
+      "before": "… to breach the 1.5 degrees Celsius limit set out in the Paris ",
+      "after": " in 2015.",
+      "irish": "comhaontú",
+      "english": "agreement",
+      "ga": "comhaontú",
+      "en": "agreement",
+      "options": [
+        "stairiúil",
+        "comhaontú",
+        "comhshaol",
+        "fadliosta"
+      ]
+    },
+    {
+      "before": "In Dubai three ",
+      "after": " ago, governments agreed to contribute to a global effort to move away …",
+      "irish": "blianta",
+      "english": "years",
+      "ga": "blianta",
+      "en": "years",
+      "options": [
+        "blianta",
+        "eachtra",
+        "Gaeilge",
+        "póilíní"
+      ]
+    }
+  ]
+}

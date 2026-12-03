@@ -5,9 +5,9 @@ import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync } from "fs";
 import { tmpdir } from "os";
 import { join } from "path";
-import { makeGame, split, choose, isSad, listed, storyPieces, QUESTIONS } from "../game.js";
+import { makeGame, split, choose, isSad, listed, storyPieces, QUESTIONS, archiveGame } from "../game.js";
 import { shareText, shareMessage, scoreLink, beforeGap, praise } from "../../src/gameText.js";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 let failed = 0, passed = 0;
 async function test(name, fn) {
@@ -156,6 +156,35 @@ await test("a or an before the gap: a(n) until answered, then agreeing", () => {
   assert.equal(beforeGap("He bought a ", "abhainn"), "He bought an ");
   assert.equal(beforeGap("An ", null), "A(n) ");
   assert.equal(beforeGap("The banana ", null), "The banana ");
+});
+
+await test("each day's game is kept, and the index lists every day newest first", () => {
+  const out = mkdtempSync(join(tmpdir(), "sceal-games-"));
+  const g = d => ({ date: d, title: `Game ${d}`, questions: [] });
+  archiveGame(g("2026-11-20"), out);
+  archiveGame(g("2026-11-22"), out);
+  archiveGame(g("2026-11-21"), out);
+  const idx = archiveGame({ ...g("2026-11-22"), title: "Rebuilt" }, out);   // a second run that day replaces it
+  assert.deepEqual(idx.map(e => e.date), ["2026-11-22", "2026-11-21", "2026-11-20"]);
+  assert.equal(idx[0].title, "Rebuilt");
+  assert.equal(JSON.parse(readFileSync(join(out, "2026-11-22.json"), "utf-8")).title, "Rebuilt");
+});
+
+await test("the published games: every one is in the index and playable", () => {
+  const dir = new URL("../../public/data/games/", import.meta.url);
+  const files = readdirSync(dir).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).map(f => f.slice(0, 10)).sort().reverse();
+  const index = JSON.parse(readFileSync(new URL("index.json", dir), "utf-8"));
+  assert.deepEqual(index.map(e => e.date), files, "index and files agree, newest first");
+  for (const d of files) {
+    const game = JSON.parse(readFileSync(new URL(`${d}.json`, dir), "utf-8"));
+    assert.equal(game.date, d, `${d}: date`);
+    assert.ok(game.questions.length >= 3, `${d}: questions`);
+    for (const q of game.questions) assert.ok(q.irish && q.options.includes(q.irish), `${d}: ${q.irish} is one of its tiles`);
+    assert.equal(index.find(e => e.date === d).title, game.title, `${d}: title`);
+  }
+  // Today's game is the newest kept one.
+  const today = JSON.parse(readFileSync(new URL("../../public/data/game.json", import.meta.url), "utf-8"));
+  assert.ok(files.includes(today.date), "game.json is kept");
 });
 
 console.log(`game: ${passed} passed, ${failed} failed`);

@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-11-20",
+  "from": "2026-11-19",
+  "source": "post",
+  "title": "Anthropic raises record $81 billion in IPO",
+  "link": "https://www.rte.ie/news/business/2026/1119/1599784-anthropic-raises-81-billion-in-ipo/",
+  "story": [
+    [
+      "Anthropic raises record $81 billion in IPO"
+    ],
+    [
+      "Anthropic has raised $81.3 ",
+      0,
+      " in the largest stock-market debut on record after upsizing its ",
+      1,
+      ", valuing the Claude chatbot maker at $1.5 trillion in a ",
+      2,
+      " that defies concerns about the AI trade and tech fundraising prospects. The first major frontier AI model developer to go public, Anthropic priced its ",
+      3,
+      " at $83 each, above its initial range of $70 to $78, in a sign of strong demand for the shares from investors. Reuters was first to report earlier ",
+      4,
+      " that the company increased the number of shares it was selling by about 19% to 980 million shares."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Anthropic has raised $81.3 ",
+      "after": " in the largest stock-market debut on record after upsizing its offering, valuing …",
+      "irish": "billiún",
+      "english": "billion",
+      "ga": "billiún",
+      "en": "billion",
+      "options": [
+        "billiún",
+        "polasaí",
+        "feachtas",
+        "cumainn"
+      ]
+    },
+    {
+      "before": "… $81.3 billion in the largest stock-market debut on record after upsizing its ",
+      "after": ", valuing the Claude chatbot maker at $1.5 trillion in a deal …",
+      "irish": "tairiscint",
+      "english": "offering",
+      "ga": "tairiscint",
+      "en": "offering",
+      "options": [
+        "tairiscint",
+        "praghsanna",
+        "príomhoide",
+        "taispeáint"
+      ]
+    },
+    {
+      "before": "… its offering, valuing the Claude chatbot maker at $1.5 trillion in a ",
+      "after": " that defies concerns about the AI trade and tech fundraising prospects.",
+      "irish": "margadh",
+      "english": "deal",
+      "ga": "margadh",
+      "en": "deal",
+      "options": [
+        "méadair",
+        "cánacha",
+        "margadh",
+        "Gaeilge"
+      ]
+    },
+    {
+      "before": "… first major frontier AI model developer to go public, Anthropic priced its ",
+      "after": " at $83 each, above its initial range of $70 to $78, in …",
+      "irish": "scaireanna",
+      "english": "shares",
+      "ga": "scaireanna",
+      "en": "shares",
+      "options": [
+        "geimhreadh",
+        "scaireanna",
+        "fadliosta",
+        "urlabhraí"
+      ]
+    },
+    {
+      "before": "Reuters was first to report earlier ",
+      "after": " that the company increased the number of shares it was selling by …",
+      "irish": "inné",
+      "english": "yesterday",
+      "ga": "inné",
+      "en": "yesterday",
+      "options": [
+        "inné",
+        "mór",
+        "beag",
+        "dúirt"
+      ]
+    }
+  ]
+}

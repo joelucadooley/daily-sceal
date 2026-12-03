@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-11-30",
+  "from": "2026-11-29",
+  "source": "auto",
+  "title": "Government reiterates confidence in minister",
+  "link": "https://www.rte.ie/news/politics/2026/1129/1601024-taoiseach-carroll-macneill/",
+  "story": [
+    [
+      "Taoiseach Micheál Martin and Tánaiste Simon Harris have reiterated their confidence in Jennifer Carroll MacNeill amid calls for the Health Minister to answer further ",
+      0,
+      " about the sacking of HSE boss Anne O'Connor. Those inside Government are bracing themselves for what some are anticipating will be a rough few days as the dismissal of Ms O'Connor continues to generate waves. It is likely to be the dominant ",
+      1,
+      " issue again when the Dáil meets on Tuesday and the matter is down for a specific ",
+      2,
+      " on Wednesday. Members of the HSE Board are due to appear in front of the Oireachtas Health Committee on Wednesday, when they are expected to face questions on whether all the proper procedures were followed when dismissing Ms O'Connor. There will be a focus too on whether there was political interference by the Health Minister - something she categorically denies. While a structured mediation process between Ms O'Connor and the HSE is set to begin early next ",
+      3,
+      ", some informal work is ",
+      4,
+      " taking place in the background in bid to draw a line under what has become a major political controversy."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "… Jennifer Carroll MacNeill amid calls for the Health Minister to answer further ",
+      "after": " about the sacking of HSE boss Anne O'Connor.",
+      "irish": "ceisteanna",
+      "english": "questions",
+      "ga": "ceisteanna",
+      "en": "questions",
+      "options": [
+        "fostaíocht",
+        "múinteoirí",
+        "suntasach",
+        "ceisteanna"
+      ]
+    },
+    {
+      "before": "It is likely to be the dominant ",
+      "after": " issue again when the Dáil meets on Tuesday and the matter is …",
+      "irish": "polaitiúil",
+      "english": "political",
+      "ga": "polaitiúil",
+      "en": "political",
+      "options": [
+        "fiosrúchán",
+        "breitheamh",
+        "polaitiúil",
+        "teastaíonn"
+      ]
+    },
+    {
+      "before": "… Dáil meets on Tuesday and the matter is down for a specific ",
+      "after": " on Wednesday.",
+      "irish": "díospóireacht",
+      "english": "debate",
+      "ga": "díospóireacht",
+      "en": "debate",
+      "options": [
+        "contúirteach",
+        "tuismitheoirí",
+        "infheistíocht",
+        "díospóireacht"
+      ]
+    },
+    {
+      "before": "… between Ms O'Connor and the HSE is set to begin early next ",
+      "after": ", some informal work is already taking place in the background in …",
+      "irish": "seachtain",
+      "english": "week",
+      "ga": "seachtain",
+      "en": "week",
+      "options": [
+        "iarratais",
+        "cuardaigh",
+        "reifreann",
+        "seachtain"
+      ]
+    },
+    {
+      "before": "… HSE is set to begin early next week, some informal work is ",
+      "after": " taking place in the background in bid to draw a line under …",
+      "irish": "cheana féin",
+      "english": "already",
+      "ga": "cheana féin",
+      "en": "already",
+      "options": [
+        "ollmhargadh",
+        "a thuilleadh",
+        "aoi onóra",
+        "cheana féin"
+      ]
+    }
+  ]
+}
