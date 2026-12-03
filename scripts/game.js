@@ -21,7 +21,7 @@ const WINDOW = 12;
 // The same sad-story filter as the apps' gap fill (Shared/Story.swift).
 const SAD_CATEGORIES = new Set(["Cúirt", "Coireacht"]);
 const SAD = /\b(murder\w*|manslaughter|homicide\w*|kill(s|ed|er|ers|ing|ings)?|rap(e|es|ed|ist|ists)|sexual\w*|sex (offen\w*|abuse\w*|attack\w*|crime\w*|assault\w*)|abus(e|es|ed|er|ers|ive)|paedophil\w*|pedophil\w*|child porn\w*|grooming|stab(s|bed|bing|bings)?|shot dead|shootings?|gunm[ae]n|assault\w*|massacre\w*|genocide|atrocit\w*|suicid\w*|self-harm|dead|deadly|deaths?|die(s|d)?|dying|fatal\w*|corpses?|human remains|inquests?|funerals?|terror\w*|bomb\w*|hostages?|wars?|missiles?|air ?strikes?|kidnap\w*|abduct\w*|traffick\w*|violen(t|ce)|harass\w*|arson|drown\w*|cancer\w*|victims?|prison\w*|jailed|sentenced|convicted|jury|trial told|court hears|missing (woman|man|girl|boy|teen\w*|child|person)|epstein|nikita hand|guilty|crash(es|ed)?|collisions?|seriously injured|injured in|hijack\w*|attackers?|(man|woman|boy|girl|teen\w*|child)['’]s body|bod(y|ies) (found|discovered|recovered))\b/i;
-const sadWord = en => ["attack", "disease"].includes(en.toLowerCase()) || SAD.test(en);
+export const sadWord = en => ["attack", "disease"].includes(en.toLowerCase()) || SAD.test(en);
 
 const MARKER = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
 const plain = s => s.replace(MARKER, "$2");

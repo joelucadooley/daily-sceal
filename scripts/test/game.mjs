@@ -6,6 +6,7 @@ import { mkdtempSync, mkdirSync, writeFileSync } from "fs";
 import { tmpdir } from "os";
 import { join } from "path";
 import { makeGame, split, choose, isSad, listed, storyPieces, QUESTIONS, archiveGame } from "../game.js";
+import { buildDecks, DECKS } from "../decks.js";
 import { shareText, shareMessage, scoreLink, beforeGap, praise } from "../../src/gameText.js";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 
@@ -185,6 +186,50 @@ await test("the published games: every one is in the index and playable", () => 
   // Today's game is the newest kept one.
   const today = JSON.parse(readFileSync(new URL("../../public/data/game.json", import.meta.url), "utf-8"));
   assert.ok(files.includes(today.date), "game.json is kept");
+});
+
+await test("topic folders: each section's own checked words, with a real sentence", () => {
+  const story = (section, text, title = "A story") => ({ section, title, levels: { 50: text } });
+  const day = (...stories) => ({ stories });
+  const days = [];
+  for (let i = 0; i < 4; i++) days.push(day(
+    story("sport", `The [[bainisteoir|manager]] named the [[foireann|team]] for the [[cluiche ceannais|final]] this [[bliain|year]].`, "Final team"),
+    story("sport", `Two [[imreoirí|players]] and a [[imreoir|player]] trained in [[Corcaigh|Cork]].`),
+    story("eire", `The [[aire|minister]] spoke about [[pá|pay]] this [[bliain|year]].`),
+    story("domhan", `The [[toghchán|election]] is next [[bliain|year]], said the [[uachtarán|president]].`),
+    story("eile", `The [[ceol|music]] [[féile|festival]] opens this [[bliain|year]].`),
+    story("sport", `The [[bainisteoir|manager]] was [[killed|killed]] in a crash.`),   // sad: left out
+    story("sport", `A [[focal|unchecked]] word.`),
+  ));
+  const checked = new Set(["bainisteoir|manager", "foireann|team", "cluiche ceannais|final", "bliain|year", "imreoirí|players",
+    "imreoir|player", "corcaigh|cork", "aire|minister", "pá|pay", "toghchán|election", "uachtarán|president", "ceol|music", "féile|festival"]);
+  const decks = buildDecks(days, { checked, placeNames: new Set(["cork", "corcaigh"]) });
+  assert.deepEqual(decks.map(d => d.id), DECKS.map(d => d.id));
+  const sport = decks.find(d => d.id === "sport").words;
+  const en = sport.map(w => w.en);
+  assert.ok(en.includes("manager") && en.includes("final") && en.includes("team"), en.join(", "));
+  assert.ok(!en.includes("year"), "year is used everywhere, so it isn't Spórt's");
+  assert.ok(!en.includes("cork"), "places are left out");
+  assert.ok(!en.includes("unchecked"), "only checked words");
+  assert.equal(en.filter(e => e.startsWith("player")).length, 1, "player and players are one word");
+  const manager = sport.find(w => w.en === "manager");
+  assert.equal(manager.context, "The manager named the team for the final this year.");
+  assert.equal(manager.title, "Final team");
+  assert.deepEqual(decks.find(d => d.id === "domhan").words.map(w => w.en).sort(), ["election", "president"]);
+});
+
+await test("the published topic folders: four, each full of checked words", () => {
+  const decks = JSON.parse(readFileSync(new URL("../../public/data/decks.json", import.meta.url), "utf-8"));
+  const focail = JSON.parse(readFileSync(new URL("../../public/data/focail.json", import.meta.url), "utf-8"));
+  const checked = new Set(focail.words.map(w => `${w.ga}|${w.en}`.toLowerCase()));
+  assert.deepEqual(decks.decks.map(d => d.id), DECKS.map(d => d.id));
+  for (const d of decks.decks) {
+    assert.ok(d.words.length >= 8, `${d.label}: ${d.words.length} words`);
+    for (const w of d.words) {
+      assert.ok(checked.has(`${w.ga}|${w.en}`.toLowerCase()), `${d.label}: ${w.ga} is checked`);
+      assert.ok(w.context.toLowerCase().includes(w.en.toLowerCase()), `${d.label}: ${w.en} is in its sentence`);
+    }
+  }
 });
 
 console.log(`game: ${passed} passed, ${failed} failed`);

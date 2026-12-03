@@ -57,6 +57,11 @@ jobs:
           FEEDS: ${{ github.event.inputs.feeds }}
         run: node scripts/generate.js
 
+      # The Focail folders in the apps, from every archived day. Never stops the stories.
+      - name: Build the topic folders
+        continue-on-error: true
+        run: node scripts/decks.js
+
       # Belt and braces: generate.js already refuses to write a thin day, but
       # check the file that is about to be committed actually looks like today.
       - name: Sanity check today.json
