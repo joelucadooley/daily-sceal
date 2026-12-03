@@ -176,7 +176,7 @@ export default function GameView({ onStories }) {
   const slotState = i => (i < picks.length ? (results[i] ? "right" : "wrong") : i === index ? "current" : "future");
 
   return (
-    <div style={{ padding: "22px 0 12px", maxWidth: 560, margin: "0 auto" }}>
+    <div className="bn-col" style={{ padding: "22px 0 12px", maxWidth: 560, margin: "0 auto" }}>
       <style>{CSS}</style>
 
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
@@ -234,7 +234,7 @@ export default function GameView({ onStories }) {
           background: "rgba(255,255,255,0.96)", backdropFilter: "blur(12px)", WebkitBackdropFilter: "blur(12px)",
           borderTop: `1px solid ${C.border}`,
         }}>
-          <div style={{ maxWidth: 560, margin: "0 auto" }}>
+          <div className="bn-col" style={{ maxWidth: 560, margin: "0 auto" }}>
           <p key={`p${index}`} className="bn-prompt" style={{ fontFamily: SANS, fontSize: "0.9rem", color: C.muted, textAlign: "center", margin: "0 0 10px" }}>
             Pick the Irish for <strong style={{ color: C.blue }}>{q.en || q.english}</strong>
           </p>

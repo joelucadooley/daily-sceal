@@ -462,7 +462,7 @@ function FocalCard() {
   return (
     <div className="ds-focal" style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 20, padding: "14px 16px 14px 18px", background: "#faf8f5", border: `1px solid ${C.border}`, borderRadius: 10, animation: "fadeIn 0.2s ease" }}>
       <div style={{ flex: 1, minWidth: 0 }}>
-        <div style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 5 }}>Focal an lae<Gloss of="Focal an lae" /></div>
+        <div className="ds-focal-label" style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 5 }}>Focal an lae<Gloss of="Focal an lae" /></div>
         <div style={{ display: "flex", alignItems: "baseline", gap: 10, flexWrap: "wrap" }}>
           <span style={{ fontFamily: "Georgia, serif", fontWeight: 700, fontSize: "1.35rem", color: C.navy }}>{word.ga}</span>
           <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9rem", color: C.muted }}>{word.en}</span>
@@ -693,10 +693,10 @@ function DayMenu({ days, today, current, label, onPick }) {
     return () => { document.removeEventListener("click", close); document.removeEventListener("keydown", onKey); };
   }, [open]);
   const style = { fontSize: "0.62rem", color: "rgba(255,255,255,0.4)", fontFamily: "system-ui, sans-serif", marginTop: 3, letterSpacing: "0.03em" };
-  if (!days.length) return <div style={style}>{label}</div>;
+  if (!days.length) return <div className="ds-date" style={style}>{label}</div>;
   return (
     <div style={{ position: "relative" }}>
-      <button onClick={e => { e.stopPropagation(); setOpen(o => !o); }} aria-haspopup="menu" aria-expanded={open}
+      <button className="ds-date" onClick={e => { e.stopPropagation(); setOpen(o => !o); }} aria-haspopup="menu" aria-expanded={open}
         aria-label={`${label}. Choose another day`}
         style={{ ...style, background: "none", border: "none", padding: 0, cursor: "pointer", display: "flex", alignItems: "center", gap: 4 }}>
         {label}<span aria-hidden="true" style={{ fontSize: "0.5rem", opacity: 0.8 }}>▾</span>
@@ -834,8 +834,8 @@ function SectionBar({ sections, active, onSelect }) {
                 padding: "13px 6px 11px", cursor: "pointer", position: "relative",
                 fontFamily: "system-ui, sans-serif", fontSize: "clamp(0.56rem,2.5vw,0.68rem)",
                 fontWeight: 700, letterSpacing: "0.04em", textTransform: "uppercase",
-                color: on ? C.navy : C.faint,
-                whiteSpace: "nowrap", transition: "color 0.15s",
+                color: C.amber, opacity: on ? 1 : 0.72,
+                whiteSpace: "nowrap", transition: "opacity 0.15s",
               }}>
               <span style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 1 }}>
                 {sec.label}
@@ -887,7 +887,7 @@ function StoryRow({ story, index, onClick, showSummary = true, noBorder = false,
     >
       <div className="ds-meta" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
         <span className="ds-cat" style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber }}>{displayCat(story)}<Gloss of={displayCat(story)} /></span>
-        <span style={{ color: C.faint, fontSize: "0.7rem", fontFamily: "system-ui, sans-serif" }}>{storyTimeAgo(story)}</span>
+        <span className="ds-ago" style={{ color: C.faint, fontSize: "0.7rem", fontFamily: "system-ui, sans-serif" }}>{storyTimeAgo(story)}</span>
       </div>
       <h3 style={{
         margin: "0 0 10px",
@@ -1601,9 +1601,9 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
 
       {/* Headline */}
       <div style={{ marginBottom: 24 }}>
-        <div style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 10 }}>{story.categoryIr}<Gloss of={story.categoryIr} /></div>
+        <div className="ds-label" style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 10 }}>{story.categoryIr}<Gloss of={story.categoryIr} /></div>
         <h1 style={{ margin: "0 0 8px", color: C.navy, fontSize: "clamp(1.3rem,4vw,1.75rem)", lineHeight: 1.2, fontFamily: "Georgia, serif", fontWeight: 700 }}>{story.title}</h1>
-        <div style={{ fontSize: "0.72rem", color: C.faint, fontFamily: "system-ui, sans-serif" }}>{storyTimeAgo(story)}</div>
+        <div className="ds-ago" style={{ fontSize: "0.72rem", color: C.faint, fontFamily: "system-ui, sans-serif" }}>{storyTimeAgo(story)}</div>
       </div>
      </div>
 
@@ -2928,6 +2928,17 @@ export default function DailySceal() {
         .ds-panel { display: none; }
 
         @media (min-width: 1000px) {
+          /* Everything a size up on a laptop, where the phone sizes read small
+             at arm's length. Text is set in rem, so this scales it all. */
+          html { font-size: 112.5%; }
+          .ds-date { font-size: 0.75rem !important; }
+          .ds-tagline { font-size: 0.85rem !important; }
+          .ds-meta .ds-cat, .ds-focal-label, .ds-read-head .ds-label { font-size: 0.74rem !important; }
+          .ds-ago { font-size: 0.78rem !important; }
+          .ds-summary { font-size: 0.9rem !important; }
+          /* Bearnaí's column widens to match its bigger text. */
+          .bn-col { max-width: 680px !important; }
+
           /* Fill the screen rather than sitting in a cream frame. Capped so it
              stops growing on very large monitors, where the white would
              otherwise run edge to edge. */
@@ -2954,7 +2965,7 @@ export default function DailySceal() {
              than as a narrow column with a gap beside it. */
           .ds-lead-title-wrap .ds-story h3 { margin-bottom: 18px; }
           .ds-lead-title-wrap .ds-summary {
-            font-size: 1.2rem; line-height: 1.62; color: ${C.muted};
+            font-size: 1.05rem !important; line-height: 1.62; color: ${C.muted};
             max-width: none; padding-bottom: 6px;
           }
           .ds-lead-title-wrap .ds-story { padding-bottom: 26px; }
@@ -2981,11 +2992,12 @@ export default function DailySceal() {
 
           /* Tabs sized for a big screen: the phone sizes read as a thin
              strip across a wide page. */
-          .ds-tabs { max-width: 880px !important; }
-          .ds-tab { font-size: 0.85rem !important; padding: 18px 14px 15px !important; }
+          .ds-tabs { max-width: 960px !important; }
+          .ds-tab { font-size: 1rem !important; padding: 20px 16px 16px !important; }
+          .ds-tab .ds-gloss { font-size: 0.8em !important; margin-top: 2px; }
           .ds-nav { max-width: 760px !important; }
           .ds-nav-icon { font-size: 1.3rem !important; }
-          .ds-nav-label { font-size: 0.72rem !important; }
+          .ds-nav-label { font-size: 0.75rem !important; }
 
           /* Same track count and same gap as the lead row above it. */
           .ds-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 28px; }
@@ -2996,7 +3008,7 @@ export default function DailySceal() {
           .ds-highlights .ds-grid { grid-template-columns: repeat(2, 1fr); column-gap: 50px; }
           .ds-highlights .ds-grid .ds-story { padding: 28px 0; }
           .ds-highlights .ds-grid .ds-story h3 { font-size: 1.5rem; line-height: 1.22; letter-spacing: -0.012em; }
-          .ds-highlights .ds-grid .ds-summary { display: -webkit-box; font-size: 0.95rem; line-height: 1.7; -webkit-line-clamp: 3; }
+          .ds-highlights .ds-grid .ds-summary { display: -webkit-box; font-size: 0.95rem !important; line-height: 1.7; -webkit-line-clamp: 3; }
           .ds-grid .ds-summary { display: none; }
 
           /* The article column is sized in characters rather than fractions, so
@@ -3004,7 +3016,7 @@ export default function DailySceal() {
              pair is centred inside it instead of stranded on the left. */
           .ds-read {
             display: grid;
-            grid-template-columns: minmax(0, 1fr) 288px;
+            grid-template-columns: minmax(0, 1fr) 320px;
             grid-template-areas: "head head" "body panel";
             column-gap: 56px; align-items: start;
           }
@@ -3030,7 +3042,7 @@ export default function DailySceal() {
           /* Longer measure and a little more air now the box is gone. */
           .ds-article .ds-body-card > div:nth-child(2) {
             font-size: 1.1rem !important;
-            line-height: 2.05 !important;
+            line-height: 1.95 !important;
           }
 
           /* A story page is prose, so the sheet narrows to fit it rather than
@@ -3070,7 +3082,7 @@ export default function DailySceal() {
             <DayMenu days={todayDate && !isExport ? recentDays(todayDate) : []} today={todayDate}
               current={onOther ? viewDay : todayDate} label={todayFmt} onPick={pickDay} />
           </div>
-          <div style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.7rem", color: "rgba(255,255,255,0.35)", letterSpacing: "0.03em" }}>Cad é an scéal?</div>
+          <div className="ds-tagline" style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.7rem", color: "rgba(255,255,255,0.35)", letterSpacing: "0.03em" }}>Cad é an scéal?</div>
         </div>
       </header>
 
