@@ -832,12 +832,14 @@ await test("X2: extra words never reach focail.json or verified.json", async () 
 
 await test("every Irish label the site shows has its English beside it", async () => {
   const { glossFinder } = await import("../../src/glossary.js");
-  const { REGIONS } = await import("../../src/helpers.js");
+  const { REGIONS, dayTabLabel } = await import("../../src/helpers.js");
   const { RTE_CAT } = await import("../categories.js");
   const places = JSON.parse(readFileSync(new URL("../places.json", import.meta.url), "utf-8"));
   const gloss = glossFinder(places);
   const labels = new Set([...Object.values(RTE_CAT).map(v => v[0]), ...REGIONS.map(r => r[0]).filter(Boolean),
-    "Inniu", "Éire", "Spórt", "Domhan", "Eile", "Nuacht", "Spórt eile", "Focal an lae"]);
+    "Inniu", "Éire", "Spórt", "Domhan", "Eile", "Nuacht", "Spórt eile", "Focal an lae",
+    // The first tab on an earlier day: Inné, then each weekday.
+    ...[1, 2, 3, 4, 5, 6, 7, 8].map(n => dayTabLabel(`2026-11-${String(30 - n).padStart(2, "0")}`, "2026-11-30"))]);
   const missing = [...labels].filter(l => !gloss(l));
   assert(!missing.length, `no English for ${missing.join(", ")}`);
   assert(gloss("Corcaigh") === "Cork" && gloss("Doire") === "Derry" && gloss("CLG") === "GAA", "places and categories");

@@ -6,6 +6,9 @@
 export const GLOSS_PAIRS = [
   // Section tabs and days
   ["Inniu", "Today"], ["Inné", "Yesterday"],
+  ["Dé Domhnaigh", "Sunday"], ["Dé Luain", "Monday"], ["Dé Máirt", "Tuesday"],
+  ["Dé Céadaoin", "Wednesday"], ["Déardaoin", "Thursday"], ["Dé hAoine", "Friday"],
+  ["Dé Sathairn", "Saturday"],
   ["Éire", "Ireland"], ["Spórt", "Sport"], ["Domhan", "World"], ["Eile", "Other"],
   ["Nuacht", "News"], ["Spórt eile", "Other sport"],
   ["Focal an lae", "Word of the day"],

@@ -837,7 +837,8 @@ function SectionBar({ sections, active, onSelect }) {
                 color: C.amber, opacity: on ? 1 : 0.72,
                 whiteSpace: "nowrap", transition: "opacity 0.15s",
               }}>
-              <span style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 1 }}>
+              {/* Top-aligned, so the Irish names share a line whatever sits under them. */}
+              <span style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "flex-start", gap: 1, height: "100%" }}>
                 {sec.label}
                 <Gloss of={sec.label} style={{ marginLeft: 0, fontSize: "clamp(0.52rem,2.2vw,0.62rem)" }} />
               </span>
