@@ -13,6 +13,7 @@ import {
   recentDays, dayLabel, dayTabLabel,
 } from "./helpers.js";
 import GameView from "./Game.jsx";
+import { glossFinder } from "./glossary.js";
 
 const C = {
   navy: "#0d2137",
@@ -85,6 +86,14 @@ const sectionOf = s => {
 // The county a text names, in Irish (helpers.js placeFinder), for the gold
 // labels and the export page's opening lines.
 const placeIn = placeFinder(places);
+
+// English for an Irish label, in small grey type beside it, as in the apps.
+const glossOf = glossFinder(places);
+function Gloss({ of, style }) {
+  const en = glossOf(of);
+  if (!en) return null;
+  return <span className="ds-gloss" style={{ color: C.faint, fontWeight: 400, textTransform: "none", letterSpacing: "normal", marginLeft: 6, ...style }}>{en}</span>;
+}
 
 // Gold label on the card. Prefer the freshly resolved category so older archive
 // stories show AN EORAIP rather than the generic NUACHT they were saved with,
@@ -453,7 +462,7 @@ function FocalCard() {
   return (
     <div className="ds-focal" style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 20, padding: "14px 16px 14px 18px", background: "#faf8f5", border: `1px solid ${C.border}`, borderRadius: 10, animation: "fadeIn 0.2s ease" }}>
       <div style={{ flex: 1, minWidth: 0 }}>
-        <div style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 5 }}>Focal an lae</div>
+        <div style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 5 }}>Focal an lae<Gloss of="Focal an lae" /></div>
         <div style={{ display: "flex", alignItems: "baseline", gap: 10, flexWrap: "wrap" }}>
           <span style={{ fontFamily: "Georgia, serif", fontWeight: 700, fontSize: "1.35rem", color: C.navy }}>{word.ga}</span>
           <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.9rem", color: C.muted }}>{word.en}</span>
@@ -828,7 +837,10 @@ function SectionBar({ sections, active, onSelect }) {
                 color: on ? C.navy : C.faint,
                 whiteSpace: "nowrap", transition: "color 0.15s",
               }}>
-              {sec.label}
+              <span style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 1 }}>
+                {sec.label}
+                <Gloss of={sec.label} style={{ marginLeft: 0, fontSize: "clamp(0.52rem,2.2vw,0.62rem)" }} />
+              </span>
             </button>
           );
         })}
@@ -874,7 +886,7 @@ function StoryRow({ story, index, onClick, showSummary = true, noBorder = false,
       onMouseLeave={e => e.currentTarget.querySelector("h3").style.color = C.text}
     >
       <div className="ds-meta" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
-        <span className="ds-cat" style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber }}>{displayCat(story)}</span>
+        <span className="ds-cat" style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber }}>{displayCat(story)}<Gloss of={displayCat(story)} /></span>
         <span style={{ color: C.faint, fontSize: "0.7rem", fontFamily: "system-ui, sans-serif" }}>{storyTimeAgo(story)}</span>
       </div>
       <h3 style={{
@@ -1028,7 +1040,7 @@ function FeedView({ stories, loading, onStoryClick, sectionLabel, sectionId = nu
                 {row.blocks.map((b, bi) => (
                   <section key={b.group.label || `group-${ri}-${bi}`} style={{ gridColumn: `span ${b.span}` }}
                     className={b.group.mixed || b.group.label === null ? "ds-group ds-group-mixed" : "ds-group"}>
-                    {b.group.label && <h2 className="ds-group-head">{b.group.label}</h2>}
+                    {b.group.label && <h2 className="ds-group-head">{b.group.label}<Gloss of={b.group.label} style={{ fontSize: "0.85em" }} /></h2>}
                     <div style={{ display: "grid", gridTemplateColumns: `repeat(${b.span}, minmax(0, 1fr))`, columnGap: 28 }}>
                       {b.group.items.map((s, i) => (
                         <StoryRow key={s.id} story={s} index={i + 1} onClick={onStoryClick} />
@@ -1589,7 +1601,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
 
       {/* Headline */}
       <div style={{ marginBottom: 24 }}>
-        <div style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 10 }}>{story.categoryIr}</div>
+        <div style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 10 }}>{story.categoryIr}<Gloss of={story.categoryIr} /></div>
         <h1 style={{ margin: "0 0 8px", color: C.navy, fontSize: "clamp(1.3rem,4vw,1.75rem)", lineHeight: 1.2, fontFamily: "Georgia, serif", fontWeight: 700 }}>{story.title}</h1>
         <div style={{ fontSize: "0.72rem", color: C.faint, fontFamily: "system-ui, sans-serif" }}>{storyTimeAgo(story)}</div>
       </div>

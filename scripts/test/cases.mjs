@@ -830,6 +830,20 @@ await test("X2: extra words never reach focail.json or verified.json", async () 
   assert(/verified\.json`, JSON\.stringify\(verifiedKeys\(DICT\)/.test(gen) && /\.\.\.focailLists\(DICT\)/.test(gen), "generate.js");
 });
 
+await test("every Irish label the site shows has its English beside it", async () => {
+  const { glossFinder } = await import("../../src/glossary.js");
+  const { REGIONS } = await import("../../src/helpers.js");
+  const { RTE_CAT } = await import("../categories.js");
+  const places = JSON.parse(readFileSync(new URL("../places.json", import.meta.url), "utf-8"));
+  const gloss = glossFinder(places);
+  const labels = new Set([...Object.values(RTE_CAT).map(v => v[0]), ...REGIONS.map(r => r[0]).filter(Boolean),
+    "Inniu", "Éire", "Spórt", "Domhan", "Eile", "Nuacht", "Spórt eile", "Focal an lae"]);
+  const missing = [...labels].filter(l => !gloss(l));
+  assert(!missing.length, `no English for ${missing.join(", ")}`);
+  assert(gloss("Corcaigh") === "Cork" && gloss("Doire") === "Derry" && gloss("CLG") === "GAA", "places and categories");
+  assert(gloss("An Clár") === "Clare" && gloss("nothing here") === null && gloss(undefined) === null, "edges");
+});
+
 if (net.blocked.length) { failed++; console.log(`FAIL network calls: ${net.blocked[0]}`); }
 console.log(`${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);
