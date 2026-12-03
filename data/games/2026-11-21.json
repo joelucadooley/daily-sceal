@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-11-21",
+  "from": "2026-11-20",
+  "source": "auto",
+  "title": "UK retail sales rise 0.7% in October, beating forecasts",
+  "link": "https://www.rte.ie/news/business/2026/1120/1599950-uk-retail-sales/",
+  "story": [
+    [
+      "British retail sales volumes unexpectedly rose 0.7% in October compared with September, official ",
+      0,
+      " show today. Economists polled by Reuters had a median ",
+      1,
+      " that sales volumes would be unchanged on the month. UK consumer sentiment had fallen sharply in October, according to Britain's longest-running measure of this, as rising fuel bills and borrowing ",
+      2,
+      " squeezed households, although November data showed ⁠a small recovery. Consumer price ",
+      3,
+      " rose to a one-year high of 3.6% in October and the Bank of England forecast it would reach close to 5% in the middle of next ‌year when it raised interest rates for the first time in three years ⁠this month. However, overall economic ",
+      4,
+      " has ‌been stronger than expected this year and recent updates from ⁠major ‌British retailers have been mixed."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "… retail sales volumes unexpectedly rose 0.7% in October compared with September, official ",
+      "after": " show today.",
+      "irish": "figiúirí",
+      "english": "figures",
+      "ga": "figiúirí",
+      "en": "figures",
+      "options": [
+        "foilsigh",
+        "agallamh",
+        "timpiste",
+        "figiúirí"
+      ]
+    },
+    {
+      "before": "Economists polled by Reuters had a median ",
+      "after": " that sales volumes would be unchanged on the month.",
+      "irish": "réamhaisnéis",
+      "english": "forecast",
+      "ga": "réamhaisnéis",
+      "en": "forecast",
+      "options": [
+        "réamhaisnéis",
+        "contúirteach",
+        "múinteoirí",
+        "neamhchiontach"
+      ]
+    },
+    {
+      "before": "… to Britain's longest-running measure of this, as rising fuel bills and borrowing ",
+      "after": " squeezed households, although November data showed ⁠a small recovery.",
+      "irish": "costais",
+      "english": "costs",
+      "ga": "costais",
+      "en": "costs",
+      "options": [
+        "billiún",
+        "costais",
+        "teideal",
+        "oighear"
+      ]
+    },
+    {
+      "before": "Consumer price ",
+      "after": " rose to a one-year high of 3.6% in October and the Bank …",
+      "irish": "boilsciú",
+      "english": "inflation",
+      "ga": "boilsciú",
+      "en": "inflation",
+      "options": [
+        "stáisiún",
+        "boilsciú",
+        "feachtas",
+        "oibrithe"
+      ]
+    },
+    {
+      "before": "However, overall economic ",
+      "after": " has ‌been stronger than expected this year and recent updates from ⁠major …",
+      "irish": "fás",
+      "english": "growth",
+      "ga": "fás",
+      "en": "growth",
+      "options": [
+        "scór",
+        "bua",
+        "beag",
+        "fás"
+      ]
+    }
+  ]
+}

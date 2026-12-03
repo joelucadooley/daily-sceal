@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-11-23",
+  "from": "2026-11-22",
+  "source": "auto",
+  "title": "Fossil fuels still absent in latest COP31 draft deal",
+  "link": "https://www.rte.ie/news/world/2026/1122/1600166-cop31-turkey/",
+  "story": [
+    [
+      "A new draft agreement at the COP31 climate ",
+      0,
+      " in Turkey still does not mention fossil fuels. Instead, its opening line recalls \"the United Arab Emirates Consensus in its entirety\" - a reference to the agreement reached in Dubai three years ago, when countries agreed to transition away from fossil fuels in their ",
+      1,
+      " systems. Whether those words are enough for Ireland, its EU partners and the countries that pressed for a stronger commitment is the question facing the summit this ",
+      2,
+      ". The closing plenary is due to resume at 9am in Antalya (6am Irish time). The talks are now in their second day of overtime and could still end without ",
+      3,
+      " on the main text. Yesterday evening, Minister for Climate Darragh O'Brien and European Climate Commissioner Wopke Hoekstra joined ministers and negotiators from the UK, small ",
+      4,
+      " states and developing countries who walked together to the COP presidency's offices."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "A new draft agreement at the COP31 climate ",
+      "after": " in Turkey still does not mention fossil fuels.",
+      "irish": "cainteanna",
+      "english": "talks",
+      "ga": "cainteanna",
+      "en": "talks",
+      "options": [
+        "cainteanna",
+        "custaiméir",
+        "taispeáint",
+        "ambasadóir"
+      ]
+    },
+    {
+      "before": "… ago, when countries agreed to transition away from fossil fuels in their ",
+      "after": " systems.",
+      "irish": "fuinneamh",
+      "english": "energy",
+      "ga": "fuinneamh",
+      "en": "energy",
+      "options": [
+        "geimhreadh",
+        "saibhreas",
+        "fuinneamh",
+        "fiosrúchán"
+      ]
+    },
+    {
+      "before": "… pressed for a stronger commitment is the question facing the summit this ",
+      "after": ".",
+      "irish": "maidin",
+      "english": "morning",
+      "ga": "maidin",
+      "en": "morning",
+      "options": [
+        "maidin",
+        "daoine",
+        "robáil",
+        "scrúdú"
+      ]
+    },
+    {
+      "before": "… now in their second day of overtime and could still end without ",
+      "after": " on the main text.",
+      "irish": "comhaontú",
+      "english": "agreement",
+      "ga": "comhaontú",
+      "en": "agreement",
+      "options": [
+        "bonneagar",
+        "galtoitín",
+        "comhaontú",
+        "uachtarán"
+      ]
+    },
+    {
+      "before": "… Climate Commissioner Wopke Hoekstra joined ministers and negotiators from the UK, small ",
+      "after": " states and developing countries who walked together to the COP presidency's offices.",
+      "irish": "oileán",
+      "english": "island",
+      "ga": "oileán",
+      "en": "island",
+      "options": [
+        "páiste",
+        "ioncam",
+        "ollmhór",
+        "oileán"
+      ]
+    }
+  ]
+}

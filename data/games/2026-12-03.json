@@ -1,0 +1,97 @@
+{
+  "v": 1,
+  "date": "2026-12-03",
+  "from": "2026-12-02",
+  "source": "post",
+  "title": "Pantone's Colour of the Year 2027 has been revealed",
+  "link": "https://www.rte.ie/lifestyle/fashion/2026/1201/1601299-pantones-colour-of-the-year-2027-has-been-revealed/",
+  "story": [
+    [
+      "Pantone's Colour of the Year 2027 has been ",
+      0
+    ],
+    [
+      "While the 'pop of red' reigned supreme last ",
+      1,
+      ", 2027 could be the ",
+      2,
+      " of the pop of aqua. Pantone has announced its Colour of the Year for 2027 as Aqua Splash (14-4812 TCX) – a bright, watery blue-green that evokes ",
+      3,
+      ", tropical coastlines and the iridescent scales of a fish. The shade is a noticeable ",
+      4,
+      " from 2026's understated Cloud Dancer white, suggesting there is a renewed appetite for bold colour and maximalism heading into 2027."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Pantone's Colour of the Year 2027 has been ",
+      "after": "",
+      "irish": "nochtadh",
+      "english": "revealed",
+      "ga": "nochtadh",
+      "en": "revealed",
+      "options": [
+        "traenáil",
+        "nochtadh",
+        "seirbhís",
+        "contúirt"
+      ]
+    },
+    {
+      "before": "While the 'pop of red' reigned supreme last ",
+      "after": ", 2027 could be the year of the pop of aqua.",
+      "irish": "fómhar/geimhreadh",
+      "english": "autumn/winter",
+      "ga": "fómhar/geimhreadh",
+      "en": "autumn/winter",
+      "options": [
+        "bochtaineacht",
+        "príomhchathair",
+        "infheistíocht",
+        "fómhar/geimhreadh"
+      ]
+    },
+    {
+      "before": "… the 'pop of red' reigned supreme last autumn/winter, 2027 could be the ",
+      "after": " of the pop of aqua.",
+      "irish": "bliain",
+      "english": "year",
+      "ga": "bliain",
+      "en": "year",
+      "options": [
+        "triail",
+        "suirbhé",
+        "bliain",
+        "dlíthe"
+      ]
+    },
+    {
+      "before": "… as Aqua Splash (14-4812 TCX) – a bright, watery blue-green that evokes ",
+      "after": ", tropical coastlines and the iridescent scales of a fish.",
+      "irish": "linnte snámha",
+      "english": "swimming pools",
+      "ga": "linnte snámha",
+      "en": "swimming pools",
+      "options": [
+        "laistigh de",
+        "linnte snámha",
+        "cheana féin",
+        "costais iompair"
+      ]
+    },
+    {
+      "before": "The shade is a noticeable ",
+      "after": " from 2026's understated Cloud Dancer white, suggesting there is a renewed appetite …",
+      "irish": "athrú",
+      "english": "shift",
+      "ga": "athrú",
+      "en": "shift",
+      "options": [
+        "oíche",
+        "coisí",
+        "athrú",
+        "gortú"
+      ]
+    }
+  ]
+}

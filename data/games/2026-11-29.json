@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-11-29",
+  "from": "2026-11-28",
+  "source": "auto",
+  "title": "DPD delivers operating profits of €28.9m, revenues rise",
+  "link": "https://www.rte.ie/news/business/2026/1127/1600918-dpd-annual-results/",
+  "story": [
+    [
+      "Ireland's largest dedicated parcel delivery firm DPD last year delivered an 8.5% ",
+      0,
+      " in operating profits to €28.9m. In another stellar year for the Athlone headquartered delivery firm, revenues at Interlink Ireland Ltd rose by 8% from €201.2m to €217.36m in the period to January 4, 2026. The operating profits of €28.9m last year follow operating profits of €26.6m in 2024 and on the back of strong profits over recent ",
+      1,
+      ", the firm paid a dividend of €11m in June of this year. The €11m dividend followed the ",
+      2,
+      " paying out a dividend of €70m in 2024. In only one other year, the firm has achieved ",
+      3,
+      " revenues when it recorded revenues of €220m in 2022. In their ",
+      4,
+      ", the directors state that turnover has continued to increase steadily from the previous period."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Ireland's largest dedicated parcel delivery firm DPD last year delivered an 8.5% ",
+      "after": " in operating profits to €28.9m.",
+      "irish": "méadú",
+      "english": "increase",
+      "ga": "méadú",
+      "en": "increase",
+      "options": [
+        "íseal",
+        "cúirt",
+        "méadú",
+        "scéim"
+      ]
+    },
+    {
+      "before": "… €26.6m in 2024 and on the back of strong profits over recent ",
+      "after": ", the firm paid a dividend of €11m in June of this …",
+      "irish": "blianta",
+      "english": "years",
+      "ga": "blianta",
+      "en": "years",
+      "options": [
+        "nóiméad",
+        "úrscéal",
+        "costais",
+        "blianta"
+      ]
+    },
+    {
+      "before": "The €11m dividend followed the ",
+      "after": " paying out a dividend of €70m in 2024.",
+      "irish": "comhlacht",
+      "english": "company",
+      "ga": "comhlacht",
+      "en": "company",
+      "options": [
+        "paisinéir",
+        "freagairt",
+        "comhlacht",
+        "achomharc"
+      ]
+    },
+    {
+      "before": "In only one other year, the firm has achieved ",
+      "after": " revenues when it recorded revenues of €220m in 2022.",
+      "irish": "níos airde",
+      "english": "higher",
+      "ga": "níos airde",
+      "en": "higher",
+      "options": [
+        "níos airde",
+        "in aghaidh",
+        "le linn",
+        "laistigh de"
+      ]
+    },
+    {
+      "before": "In their ",
+      "after": ", the directors state that turnover has continued to increase steadily from …",
+      "irish": "tuarascáil",
+      "english": "report",
+      "ga": "tuarascáil",
+      "en": "report",
+      "options": [
+        "éigeandáil",
+        "tuarascáil",
+        "paisinéir",
+        "teaghlaigh"
+      ]
+    }
+  ]
+}

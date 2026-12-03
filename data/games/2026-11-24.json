@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-11-24",
+  "from": "2026-11-23",
+  "source": "post",
+  "title": "U2 score 14th US top 10 album with Carnaval De Luz",
+  "link": "https://www.rte.ie/entertainment/2026/1123/1600249-u2-score-14th-us-top-10-album-with-carnaval-de-luz/",
+  "story": [
+    [
+      "U2 score 14th US top 10 album with Carnaval De Luz"
+    ],
+    [
+      "U2 have scored their 14th top 10 ",
+      0,
+      " in the US after their latest release, Carnaval De Luz, debuted at number four on the Billboard 200 ",
+      1,
+      ". It marks the Dublin band's first appearance in the US albums chart top 10 since Songs of Surrender reached ",
+      2,
+      " five in 2023. Released on 13 November, Carnaval De Luz is U2’s 16th ",
+      3,
+      " album and their first collection of new material in nine years. Produced by Dubliner Jacknife Lee, the 12-track record features a ",
+      4,
+      " with Dolly Parton on the closing song Torn."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "U2 have scored their 14th top 10 ",
+      "after": " in the US after their latest release, Carnaval De Luz, debuted at …",
+      "irish": "albam",
+      "english": "album",
+      "ga": "albam",
+      "en": "album",
+      "options": [
+        "agóid",
+        "fiord",
+        "spórt",
+        "albam"
+      ]
+    },
+    {
+      "before": "… release, Carnaval De Luz, debuted at number four on the Billboard 200 ",
+      "after": ".",
+      "irish": "cairt",
+      "english": "chart",
+      "ga": "cairt",
+      "en": "chart",
+      "options": [
+        "cumas",
+        "fiord",
+        "spórt",
+        "cairt"
+      ]
+    },
+    {
+      "before": "… in the US albums chart top 10 since Songs of Surrender reached ",
+      "after": " five in 2023.",
+      "irish": "uimhir",
+      "english": "number",
+      "ga": "uimhir",
+      "en": "number",
+      "options": [
+        "siopaí",
+        "uimhir",
+        "blianta",
+        "triail"
+      ]
+    },
+    {
+      "before": "Released on 13 November, Carnaval De Luz is U2’s 16th ",
+      "after": " album and their first collection of new material in nine years.",
+      "irish": "stiúideo",
+      "english": "studio",
+      "ga": "stiúideo",
+      "en": "studio",
+      "options": [
+        "stiúideo",
+        "tearmann",
+        "oscailte",
+        "imreoirí"
+      ]
+    },
+    {
+      "before": "Produced by Dubliner Jacknife Lee, the 12-track record features a ",
+      "after": " with Dolly Parton on the closing song Torn.",
+      "irish": "díséad",
+      "english": "duet",
+      "ga": "díséad",
+      "en": "duet",
+      "options": [
+        "riosca",
+        "díséad",
+        "éirigh",
+        "cabhair"
+      ]
+    }
+  ]
+}
