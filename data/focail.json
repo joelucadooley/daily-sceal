@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T08:31:40.043Z",
+  "generated": "2026-12-04T08:38:21.980Z",
   "words": [
     {
       "ga": "cumas",
@@ -2585,10 +2585,6 @@
     }
   ],
   "days": {
-    "2026-12-02": {
-      "ga": "sonraí",
-      "en": "data"
-    },
     "2026-12-03": {
       "ga": "breitheamh",
       "en": "judge"
@@ -2596,6 +2592,10 @@
     "2026-12-04": {
       "ga": "poitéinseal",
       "en": "potential"
+    },
+    "2026-12-05": {
+      "ga": "crann",
+      "en": "tree"
     }
   }
 }

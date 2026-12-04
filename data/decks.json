@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T22:47:10.630Z",
-  "days": 186,
+  "generated": "2026-12-04T08:38:22.219Z",
+  "days": 187,
   "decks": [
     {
       "id": "eire",
@@ -13,16 +13,16 @@
           "title": "Public sector strike suspended as unions agree pay deal"
         },
         {
-          "ga": "reachtaíocht",
-          "en": "legislation",
-          "context": "The Defence Committee's consideration of the legislation is continuing tonight, where Defence Minister Helen McEntee accused the Chairperson Rose Conway Walsh of failing to be impartial.",
-          "title": "Opposition stage Dáil walkout over Triple Lock debate"
-        },
-        {
           "ga": "oibrithe",
           "en": "workers",
           "context": "The Northern Secretary has repeatedly said there is sufficient funding and warned that a failure to agree a budget could soon lead to public sector workers not being paid.",
           "title": "NI leaders to meet Burnham over Stormont budget stalemate"
+        },
+        {
+          "ga": "reachtaíocht",
+          "en": "legislation",
+          "context": "The Defence Committee's consideration of the legislation is continuing tonight, where Defence Minister Helen McEntee accused the Chairperson Rose Conway Walsh of failing to be impartial.",
+          "title": "Opposition stage Dáil walkout over Triple Lock debate"
         },
         {
           "ga": "amárach",
@@ -37,16 +37,16 @@
           "title": "TV: See how sci-fi becomes science fact on Futureville Ireland"
         },
         {
+          "ga": "aire",
+          "en": "minister",
+          "context": "The minister has made direct contact with Ms Kearney and is seeking to meet her.",
+          "title": "Support for minister amid growing calls for resignation"
+        },
+        {
           "ga": "dlíthiúil",
           "en": "legal",
           "context": "At the time, HSI - which is heavily reliant on State funding - said this followed a substantial liability relating to the defence of a longstanding legal action.",
           "title": "Around 40 jobs to go as HSI set to be liquidated"
-        },
-        {
-          "ga": "aire",
-          "en": "minister",
-          "context": "Northern Ireland's First and deputy first minsters are due to travel to Scotland today for talks with British prime minister Andy Burnham to discuss the ongoing budget stalemate at Stormont.",
-          "title": "NI leaders to meet Burnham over Stormont budget stalemate"
         },
         {
           "ga": "páistí",
@@ -97,6 +97,12 @@
           "title": "New picture book aims to empower Traveller children"
         },
         {
+          "ga": "urlabhraí",
+          "en": "spokesperson",
+          "context": "A spokesperson for Taoiseach Micheál Martin has said that he has confidence in Minister for Health Jennifer Carroll MacNeill as she faces into a no confidence motion in the Dáil next week.",
+          "title": "Taoiseach expresses confidence in Minister for Health"
+        },
+        {
           "ga": "agóid",
           "en": "protest",
           "context": "The Opposition protest followed a decision to conclude the Triple Lock committee stage process this week.",
@@ -107,12 +113,6 @@
           "en": "treatment",
           "context": "Patients with Spinal Muscular Atrophy say they are unable to access an approved drug for the rare condition due to staffing shortages at the main treatment centre.",
           "title": "Rare disease patients cite staffing for drug access delay"
-        },
-        {
-          "ga": "urlabhraí",
-          "en": "spokesperson",
-          "context": "Speaking at the Fianna Fáil parliamentary party meeting this evening, the party's rural affairs spokesperson Peter 'Chap' Cleere said the increases were a \"disgrace\".",
-          "title": "Martin indicates Govt may review school transport hikes"
         },
         {
           "ga": "teaghlaigh",
@@ -135,14 +135,14 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "Katie McCabe's second-half penalty has the Girls in Green in the driving seat ahead of the Aviva Stadium return game in front of what is almost certainly going to be a record crowd for an Ireland women's international.",
-          "title": "Hayes: 'There's been a stage for men, it's now our time'"
+          "context": "However, now is not the time for complacency and Nina Patalon's side will be smarting after not getting anything from a game where they were the better team for large portions.",
+          "title": "Ireland v Poland: All You Need to Know"
         },
         {
           "ga": "imreoirí",
           "en": "players",
-          "context": "The Swiss failed to qualify this time around, as have fellow former champions England, Germany and Portugal, who went all the way last year, so the young Irish players have already achieved so much.",
-          "title": "Preview: Under-17s set for step up in class against Spain"
+          "context": "But he steadied himself, taking a scrappy third before knocking in 70 to send the players in level at the interval.",
+          "title": "Allen holds nerve to see off Higgins at UK Championship"
         },
         {
           "ga": "bua",
@@ -153,14 +153,14 @@
         {
           "ga": "cluiche ceannais",
           "en": "final",
-          "context": "Walshe also produced a strong performance in the 200m butterfly heats, as the Templeogue swimmer, clocked 2:04.18 to advance to tonight's final.",
-          "title": "Irish quartet into today's World Championships finals"
+          "context": "McSharry clocked 2:19.95 to finish eleventh, narrowly missing out on an automatic spot in the final by 0.28 seconds.",
+          "title": "McSharry and McCartney miss out on final in Beijing"
         },
         {
           "ga": "foireann",
           "en": "team",
-          "context": "That's the type of team we want to be.",
-          "title": "Hansen: Winning games will feed into World Cup confidence"
+          "context": "It was a tense, bruising encounter between Ireland and a Polish team that had learned a thing or two since Carla Ward's side last played them in April.",
+          "title": "Ireland v Poland: All You Need to Know"
         },
         {
           "ga": "cumann",
@@ -183,8 +183,8 @@
         {
           "ga": "cúl",
           "en": "goal",
-          "context": "It's not that we will but I feel like if you have somebody like that who just sees the goal so strongly, you'll just want to follow.",
-          "title": "The view from Poland: 'We're definitely on fire'"
+          "context": "It was always going to be tough for John Cotter's side and Ebrima Tunkara's goal in the fourth minute was enough to see Spain through.",
+          "title": "Ireland frustrate Spain but bow out of U17 World Cup"
         },
         {
           "ga": "peil",
@@ -219,14 +219,14 @@
         {
           "ga": "feachtas",
           "en": "campaign",
-          "context": "Considering how it all started - a hammering away for France in Paris, where Farrell questioned a lack of \"fight\" shown by his team on the night - finishing the campaign with four convincing wins leaves them in a good place, albeit with plenty still to improve on.",
-          "title": "Improved Ireland still have room to grow as RWC nears"
+          "context": "Featuring in the same heat as McSharry, McCartney brought her world championship campaign to a close with a time of 2:20.94, placing fourteenth in the world.",
+          "title": "McSharry and McCartney miss out on final in Beijing"
         },
         {
           "ga": "bhuaigh",
           "en": "won",
-          "context": "Allen – who won the Triple Crown event in 2022 – was given a warm welcome back as he walked down into the Barbican area.",
-          "title": "Allen makes winning return from mental health struggles"
+          "context": "While Leinster have won three URC games in a row to get up into the top six, the remining Irish provinces need to get their act together, with a combined three wins across their opening 15 games.",
+          "title": "United Rugby Championship Round 6: All You Need to Know"
         },
         {
           "ga": "contae",
@@ -237,8 +237,8 @@
         {
           "ga": "idirnáisiúnta",
           "en": "international",
-          "context": "Katie McCabe's second-half penalty has the Girls in Green in the driving seat ahead of the Aviva Stadium return game in front of what is almost certainly going to be a record crowd for an Ireland women's international.",
-          "title": "Hayes: 'There's been a stage for men, it's now our time'"
+          "context": "Former Ireland international Claire Melia has opened up about the hidden costs that came with representing her country on the international stage and the toll that it took.",
+          "title": "Melia shines light on cost of playing for Ireland"
         },
         {
           "ga": "buaiteoir",
@@ -295,16 +295,16 @@
           "title": "Neal to table resolution on US role in United Ireland"
         },
         {
+          "ga": "breitheamh",
+          "en": "judge",
+          "context": "In a decision in an Amagasaki court on 1 December, presiding judge Yasushiro Kurachi ordered the city to accept the pair's marriage certificate.",
+          "title": "Japan court recognises overseas same-sex marriage"
+        },
+        {
           "ga": "síocháin",
           "en": "peace",
           "context": "Pyongyang's diplomatic goal is to \"expand and develop foreign relations under the ideals of independence, peace and friendship on the principle of defending the national sovereignty and security\", Mr Kim said, according to the official Korean Central News Agency.",
           "title": "Kim highlights 'sovereignty' in ties after Trump no-show"
-        },
-        {
-          "ga": "aire",
-          "en": "minister",
-          "context": "Naftali Bennett, a right-wing former prime minister who controls a critical seven seats, said yesterday he would not back an Eisenkot government if its only way to top Netanyahu's bloc was through outside support of the largest of the two parties of Israel's Arab minority.",
-          "title": "Key ally throws doubt on Israeli Eisenkot's bid for power"
         },
         {
           "ga": "aslonnú",
@@ -313,10 +313,16 @@
           "title": "More than 1.6m urged to evacuate as typhoon nears Tokyo"
         },
         {
-          "ga": "breitheamh",
-          "en": "judge",
-          "context": "Ms Stevens' surprise came the same day a federal judge dismissed a US Justice Department lawsuit seeking to block certification of election results in Alaska if Republican incumbent Senator Dan S.",
-          "title": "Republicans, Democrats make closing pitches in midterms"
+          "ga": "dlíodóir",
+          "en": "lawyer",
+          "context": "\"We're ... seeing financial services firms negotiate 'pre-nup'-style employment agreements with senior staff to prevent them bringing claims, whereby they waive their rights under a settlement agreement before even joining,\" said Dan Pollard, a lawyer at Fisher Phillips in London, which represents employers.",
+          "title": "UK firms explore 'pre-nups' amid unfair dismissal reforms"
+        },
+        {
+          "ga": "aire",
+          "en": "minister",
+          "context": "Naftali Bennett, a right-wing former prime minister who controls a critical seven seats, said yesterday he would not back an Eisenkot government if its only way to top Netanyahu's bloc was through outside support of the largest of the two parties of Israel's Arab minority.",
+          "title": "Key ally throws doubt on Israeli Eisenkot's bid for power"
         },
         {
           "ga": "inimirce",
@@ -333,8 +339,8 @@
         {
           "ga": "dlí",
           "en": "law",
-          "context": "Mr Tusk, writing on ‌X, said his government was seeking to restore the rule of law, which the European Union had accused his predecessors - the Law and Justice Party - of ⁠subverting.",
-          "title": "Poland's president returns as court crisis escalates"
+          "context": "In some cases, particularly in the financial services sector, the impending legislation has led to a sharp increase in the usual end-of-year round of cuts among highly paid staff, six lawyers involved in employment law told Reuters.",
+          "title": "UK firms explore 'pre-nups' amid unfair dismissal reforms"
         },
         {
           "ga": "bhris",
@@ -371,12 +377,6 @@
           "en": "flights",
           "context": "Some 2,100 flights nationwide were cancelled and 9,400 were delayed yesterday, according to aviation data site FlightAware.",
           "title": "US air travel set to normalise after days of disruption"
-        },
-        {
-          "ga": "aerárthach",
-          "en": "aircraft",
-          "context": "Central Command (CENTCOM), which oversees US forces in the Middle East, said an American aircraft had fired \"precision munitions\" on Thursday into the Pacific Archer's stern after it attempted to run the blockade.",
-          "title": "US military says it fired on ship violating Iran blockade"
         }
       ]
     },
@@ -403,16 +403,16 @@
           "title": "Nvidia puts new compliance chief under CEO Huang"
         },
         {
-          "ga": "margadh",
-          "en": "market",
-          "context": "Rising demand for battery-operated electric vehicles continued to support growth in Europe's new-car market in October, offsetting another steep fall in petrol and diesel vehicle sales, data from the European Automobile Manufacturers' Association (ACEA) showed today.",
-          "title": "Battery EV surge continues to push Europe car sales"
-        },
-        {
           "ga": "billiún",
           "en": "billion",
-          "context": "China's approval was the last major regulatory clearance Nvidia needed to complete the $7 billion acquisition, which gave it technology that allows thousands of ‌processors to work together and helped it become a data center powerhouse.",
-          "title": "Nvidia agreed to Chinese demand to secure deal approval"
+          "context": "Almost €1.5 billion in such lending was advanced to firms in the three months, down 5.7% year-on-year.",
+          "title": "Amount borrowed through invoice financing fell in Q2"
+        },
+        {
+          "ga": "margadh",
+          "en": "market",
+          "context": "US job growth likely slowed in November after a sharp acceleration in the third quarter, but the moderation is not expected to signal a material shift in labour market conditions, with the unemployment ⁠rate forecast to hold steady at 4.1%.",
+          "title": "US job growth likely slowed in November"
         },
         {
           "ga": "praghsanna",
@@ -423,8 +423,8 @@
         {
           "ga": "scannán",
           "en": "film",
-          "context": "Below, Colin Farrell and Rachel Fleit discuss bringing Emma Fogarty's story to the screen and the heart-warming response to the film.",
-          "title": "Colin Farrell on opening hearts with The Slightest Touch"
+          "context": "Zooming in from his home in London, he’s sitting in front of a poster of the classic Boy’s Own film, The Great Escape (no chance of that Patrick!) and recalling how his own two boys, Milo (10) and James (8) were able to attend last year’s show and see their 'da’ do this Toy Show thing.",
+          "title": "Patrick Kielty answers Irish kids' questions about the Toy Show"
         },
         {
           "ga": "brabús",
@@ -433,16 +433,16 @@
           "title": "EasyJet's annual profit plunges on higher fuel costs"
         },
         {
+          "ga": "ealaín",
+          "en": "art",
+          "context": "These experiences broadened my artistic perspective and gave me the opportunity to explore different cultures, environments and approaches to making art.",
+          "title": "This is Art! Judge Holly Pereira on making a splash as an artist"
+        },
+        {
           "ga": "méadú",
           "en": "increase",
           "context": "The services sector enjoyed its strongest increase in employment since January, according to the latest purchasing managers index from AIB.",
           "title": "Growth in services sector accelerated in November - AIB"
-        },
-        {
-          "ga": "ealaín",
-          "en": "art",
-          "context": "From miniature bows and festive characters to shimmering metallics and three-dimensional nail art, the trend encourages experimentation rather than following any particular rules.",
-          "title": "7 whimsical nail designs to try for the festive season"
         },
         {
           "ga": "costais",
@@ -451,16 +451,16 @@
           "title": "ECB's gender gap set to widen further after Lagarde exit"
         },
         {
+          "ga": "le chéile",
+          "en": "together",
+          "context": "I love the way words, images, colour and composition can come together to transform a space and create a connection with the people who encounter it.",
+          "title": "This is Art! Judge Holly Pereira on making a splash as an artist"
+        },
+        {
           "ga": "gnó",
           "en": "business",
           "context": "It also serves as the main fundraiser for the BFC Foundation, which supports the British fashion industry through its focus on education, grant-giving, and business mentoring.",
           "title": "Irish stars dazzle at the British Fashion Awards 2026"
-        },
-        {
-          "ga": "le chéile",
-          "en": "together",
-          "context": "China's approval was the last major regulatory clearance Nvidia needed to complete the $7 billion acquisition, which gave it technology that allows thousands of ‌processors to work together and helped it become a data center powerhouse.",
-          "title": "Nvidia agreed to Chinese demand to secure deal approval"
         },
         {
           "ga": "féile",
@@ -487,16 +487,16 @@
           "title": "Mescal to produce film starring 13 intellectually disabled actors"
         },
         {
+          "ga": "banc",
+          "en": "bank",
+          "context": "Economists expect the US central bank to raise interest rates next Wednesday.",
+          "title": "US job growth likely slowed in November"
+        },
+        {
           "ga": "leabhair",
           "en": "books",
           "context": "That contribution is reflected in the performances, exhibitions, books and creative leadership that older people bring to communities across Ireland.",
           "title": "Why creativity has no expiry date"
-        },
-        {
-          "ga": "banc",
-          "en": "bank",
-          "context": "With winter beginning to bite, we’re all looking for ways to keep our homes toasty without breaking the bank.",
-          "title": "Is your home draughty? Here's how to keep the cold air out"
         },
         {
           "ga": "boilsciú",

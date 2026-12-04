@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-12-04",
+  "from": "2026-12-03",
+  "source": "auto",
+  "title": "Growth in services sector accelerated in November - AIB",
+  "link": "https://www.rte.ie/news/business/2026/1203/1601534-aib-services-pmi/",
+  "story": [
+    [
+      "The ",
+      0,
+      " sector enjoyed its strongest increase in employment since January, according to the latest purchasing managers index from AIB. That came as the ",
+      1,
+      " of job creation accelerated to its fastest pace in more than four years. The latest AIB Ireland Services Business Activity Index recorded a seventh successive ",
+      2,
+      " of expansion for the sector, with growth at its fastest in three months. The volume of new work picked up in the month, while services businesses also reported a slower ",
+      3,
+      " in average input prices. \"Input price inflation decelerated in November, albeit remained elevated compared to ",
+      4,
+      " trends,\" said AIB chief economist David McNamara, who authored the report."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "The ",
+      "after": " sector enjoyed its strongest increase in employment since January, according to the …",
+      "irish": "seirbhísí",
+      "english": "services",
+      "ga": "seirbhísí",
+      "en": "services",
+      "options": [
+        "comhairle",
+        "seachtain",
+        "dlíthiúil",
+        "seirbhísí"
+      ]
+    },
+    {
+      "before": "That came as the ",
+      "after": " of job creation accelerated to its fastest pace in more than four …",
+      "irish": "ráta",
+      "english": "rate",
+      "ga": "ráta",
+      "en": "rate",
+      "options": [
+        "post",
+        "beag",
+        "ráta",
+        "ardú"
+      ]
+    },
+    {
+      "before": "The latest AIB Ireland Services Business Activity Index recorded a seventh successive ",
+      "after": " of expansion for the sector, with growth at its fastest in three …",
+      "irish": "mí",
+      "english": "month",
+      "ga": "mí",
+      "en": "month",
+      "options": [
+        "mac",
+        "scoil",
+        "mí",
+        "sioc"
+      ]
+    },
+    {
+      "before": "… picked up in the month, while services businesses also reported a slower ",
+      "after": " in average input prices.",
+      "irish": "méadú",
+      "english": "increase",
+      "ga": "méadú",
+      "en": "increase",
+      "options": [
+        "athair",
+        "easpa",
+        "méadú",
+        "coisí"
+      ]
+    },
+    {
+      "before": "\"Input price inflation decelerated in November, albeit remained elevated compared to ",
+      "after": " trends,\" said AIB chief economist David McNamara, who authored the report.",
+      "irish": "stairiúil",
+      "english": "historic",
+      "ga": "stairiúil",
+      "en": "historic",
+      "options": [
+        "ollscoil",
+        "feirmeoirí",
+        "stairiúil",
+        "náisiúnta"
+      ]
+    }
+  ]
+}
