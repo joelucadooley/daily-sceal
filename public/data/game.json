@@ -1,96 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-03",
-  "from": "2026-12-02",
-  "source": "post",
-  "title": "Pantone's Colour of the Year 2027 has been revealed",
-  "link": "https://www.rte.ie/lifestyle/fashion/2026/1201/1601299-pantones-colour-of-the-year-2027-has-been-revealed/",
+  "date": "2026-12-04",
+  "from": "2026-12-03",
+  "source": "auto",
+  "title": "Growth in services sector accelerated in November - AIB",
+  "link": "https://www.rte.ie/news/business/2026/1203/1601534-aib-services-pmi/",
   "story": [
     [
-      "Pantone's Colour of the Year 2027 has been ",
-      0
-    ],
-    [
-      "While the 'pop of red' reigned supreme last ",
+      "The ",
+      0,
+      " sector enjoyed its strongest increase in employment since January, according to the latest purchasing managers index from AIB. That came as the ",
       1,
-      ", 2027 could be the ",
+      " of job creation accelerated to its fastest pace in more than four years. The latest AIB Ireland Services Business Activity Index recorded a seventh successive ",
       2,
-      " of the pop of aqua. Pantone has announced its Colour of the Year for 2027 as Aqua Splash (14-4812 TCX) – a bright, watery blue-green that evokes ",
+      " of expansion for the sector, with growth at its fastest in three months. The volume of new work picked up in the month, while services businesses also reported a slower ",
       3,
-      ", tropical coastlines and the iridescent scales of a fish. The shade is a noticeable ",
+      " in average input prices. \"Input price inflation decelerated in November, albeit remained elevated compared to ",
       4,
-      " from 2026's understated Cloud Dancer white, suggesting there is a renewed appetite for bold colour and maximalism heading into 2027."
+      " trends,\" said AIB chief economist David McNamara, who authored the report."
     ]
   ],
   "questions": [
     {
-      "before": "Pantone's Colour of the Year 2027 has been ",
-      "after": "",
-      "irish": "nochtadh",
-      "english": "revealed",
-      "ga": "nochtadh",
-      "en": "revealed",
+      "before": "The ",
+      "after": " sector enjoyed its strongest increase in employment since January, according to the …",
+      "irish": "seirbhísí",
+      "english": "services",
+      "ga": "seirbhísí",
+      "en": "services",
       "options": [
-        "traenáil",
-        "nochtadh",
-        "seirbhís",
-        "contúirt"
+        "comhairle",
+        "seachtain",
+        "dlíthiúil",
+        "seirbhísí"
       ]
     },
     {
-      "before": "While the 'pop of red' reigned supreme last ",
-      "after": ", 2027 could be the year of the pop of aqua.",
-      "irish": "fómhar/geimhreadh",
-      "english": "autumn/winter",
-      "ga": "fómhar/geimhreadh",
-      "en": "autumn/winter",
+      "before": "That came as the ",
+      "after": " of job creation accelerated to its fastest pace in more than four …",
+      "irish": "ráta",
+      "english": "rate",
+      "ga": "ráta",
+      "en": "rate",
       "options": [
-        "bochtaineacht",
-        "príomhchathair",
-        "infheistíocht",
-        "fómhar/geimhreadh"
+        "post",
+        "beag",
+        "ráta",
+        "ardú"
       ]
     },
     {
-      "before": "… the 'pop of red' reigned supreme last autumn/winter, 2027 could be the ",
-      "after": " of the pop of aqua.",
-      "irish": "bliain",
-      "english": "year",
-      "ga": "bliain",
-      "en": "year",
+      "before": "The latest AIB Ireland Services Business Activity Index recorded a seventh successive ",
+      "after": " of expansion for the sector, with growth at its fastest in three …",
+      "irish": "mí",
+      "english": "month",
+      "ga": "mí",
+      "en": "month",
       "options": [
-        "triail",
-        "suirbhé",
-        "bliain",
-        "dlíthe"
+        "mac",
+        "scoil",
+        "mí",
+        "sioc"
       ]
     },
     {
-      "before": "… as Aqua Splash (14-4812 TCX) – a bright, watery blue-green that evokes ",
-      "after": ", tropical coastlines and the iridescent scales of a fish.",
-      "irish": "linnte snámha",
-      "english": "swimming pools",
-      "ga": "linnte snámha",
-      "en": "swimming pools",
+      "before": "… picked up in the month, while services businesses also reported a slower ",
+      "after": " in average input prices.",
+      "irish": "méadú",
+      "english": "increase",
+      "ga": "méadú",
+      "en": "increase",
       "options": [
-        "laistigh de",
-        "linnte snámha",
-        "cheana féin",
-        "costais iompair"
+        "athair",
+        "easpa",
+        "méadú",
+        "coisí"
       ]
     },
     {
-      "before": "The shade is a noticeable ",
-      "after": " from 2026's understated Cloud Dancer white, suggesting there is a renewed appetite …",
-      "irish": "athrú",
-      "english": "shift",
-      "ga": "athrú",
-      "en": "shift",
+      "before": "\"Input price inflation decelerated in November, albeit remained elevated compared to ",
+      "after": " trends,\" said AIB chief economist David McNamara, who authored the report.",
+      "irish": "stairiúil",
+      "english": "historic",
+      "ga": "stairiúil",
+      "en": "historic",
       "options": [
-        "oíche",
-        "coisí",
-        "athrú",
-        "gortú"
+        "ollscoil",
+        "feirmeoirí",
+        "stairiúil",
+        "náisiúnta"
       ]
     }
   ]
