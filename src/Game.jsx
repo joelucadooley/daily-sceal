@@ -9,7 +9,7 @@ import { shareText, beforeGap, praise } from "./gameText.js";
 
 const C = {
   navy: "#0d2137", border: "#e8e2d9", text: "#111111", muted: "#6b6460", faint: "#a8a29a",
-  blue: "#2563eb", green: "#15803d", red: "#b91c1c", gold: "#e8951e",
+  green: "#15803d", red: "#b91c1c", gold: "#e8951e",
 };
 const SANS = "system-ui, sans-serif";
 const SERIF = "Georgia, serif";
@@ -22,11 +22,11 @@ const CSS = `
 .bn-slot { display: inline-block; padding: 0 .38em; margin: .12em 0; border-radius: 8px; line-height: 1.5; font-weight: 700;
   transition: background-color .25s, color .25s; }
 .bn-future { color: ${C.faint}; background: #f2ede6; font-weight: 600; }
-.bn-current { color: ${C.blue}; background: #eaf1fe; font-style: italic; font-weight: 600; animation: bnPulse 1.8s ease-in-out infinite; }
+.bn-current { color: ${C.navy}; background: rgba(13,33,55,.06); font-style: italic; font-weight: 600; animation: bnPulse 1.8s ease-in-out infinite; }
 .bn-right { color: ${C.green}; background: #e5f5ea; animation: bnPop .38s ease; }
 .bn-wrong { color: ${C.red}; background: #fdeaea; animation: bnPop .38s ease; }
-@keyframes bnPulse { 0%, 100% { box-shadow: inset 0 0 0 2px ${C.blue}, 0 0 0 0 rgba(37,99,235,.28); }
-  50% { box-shadow: inset 0 0 0 2px ${C.blue}, 0 0 0 6px rgba(37,99,235,0); } }
+@keyframes bnPulse { 0%, 100% { box-shadow: inset 0 0 0 2px ${C.navy}, 0 0 0 0 rgba(13,33,55,.24); }
+  50% { box-shadow: inset 0 0 0 2px ${C.navy}, 0 0 0 6px rgba(13,33,55,0); } }
 @keyframes bnPop { 0% { transform: scale(.82); } 60% { transform: scale(1.08); } 100% { transform: scale(1); } }
 @keyframes bnIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .bn-tile { min-height: 58px; padding: 8px 10px; border-radius: 14px; border: 1.5px solid #e2dbd0; box-shadow: 0 3px 0 #e2dbd0;
@@ -187,7 +187,7 @@ export default function GameView({ onStories }) {
             return <span key={i} style={{
               width: 11, height: 11, borderRadius: "50%", boxSizing: "border-box", transition: "background-color .25s",
               background: s === "right" ? C.green : s === "wrong" ? C.red : s === "current" ? "#fff" : C.border,
-              border: s === "current" ? `2px solid ${C.blue}` : "none",
+              border: s === "current" ? `2px solid ${C.navy}` : "none",
             }} />;
           })}
         </div>
@@ -236,7 +236,7 @@ export default function GameView({ onStories }) {
         }}>
           <div className="bn-col" style={{ maxWidth: 560, margin: "0 auto" }}>
           <p key={`p${index}`} className="bn-prompt" style={{ fontFamily: SANS, fontSize: "0.9rem", color: C.muted, textAlign: "center", margin: "0 0 10px" }}>
-            Pick the Irish for <strong style={{ color: C.blue }}>{q.en || q.english}</strong>
+            Pick the Irish for <strong style={{ color: C.navy }}>{q.en || q.english}</strong>
           </p>
           <div key={index} className="bn-tiles">
             {q.options.map((opt, k) => {
@@ -270,7 +270,7 @@ export default function GameView({ onStories }) {
             display: "block", width: "100%", minHeight: 52, borderRadius: 14, border: "none", background: C.navy,
             color: "#fff", WebkitTextFillColor: "#fff", fontFamily: SANS, fontWeight: 700, fontSize: "1rem", cursor: "pointer",
           }}>Share</button>
-          <div aria-live="polite" style={{ fontFamily: SANS, fontSize: "0.85rem", color: C.green, minHeight: 22, marginTop: 8 }}>
+          <div aria-live="polite" style={{ fontFamily: SANS, fontSize: "0.85rem", color: C.gold, minHeight: 22, marginTop: 8 }}>
             {shared === "copied" ? "Copied ✓" : ""}
           </div>
           {onStories && (

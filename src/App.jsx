@@ -24,8 +24,8 @@ const C = {
   text: "#111111",
   muted: "#6b6460",
   faint: "#a8a29a",
-  blue: "#2563eb",
-  blueLight: "#eff6ff",
+  // Tints of the two colours, for a picked level and an opened word.
+  navyLight: "rgba(13,33,55,0.06)",
   amberLight: "rgba(232,149,30,0.12)",
 };
 
@@ -390,9 +390,9 @@ const FALLBACK_STORIES = [
 const VISIBLE_LEVELS = ["10", "25", "50"];
 const SNAP_LEVELS = [10, 25, 50];
 const LEVELS_CONFIG = [
-  { pct: 10, label: "Beginner", color: "#16a34a", bg: "#f0fdf4", tip: "Key nouns only" },
-  { pct: 25, label: "Foundation", color: "#2563eb", bg: "#eff6ff", tip: "Nouns and verbs" },
-  { pct: 50, label: "Intermediate", color: "#d97706", bg: "#fffbeb", tip: "Most content words" },
+  { pct: 10, label: "Beginner", color: C.navy, bg: C.navyLight, tip: "Key nouns only" },
+  { pct: 25, label: "Foundation", color: C.navy, bg: C.navyLight, tip: "Nouns and verbs" },
+  { pct: 50, label: "Intermediate", color: C.navy, bg: C.navyLight, tip: "Most content words" },
 ];
 // Locked levels shown as funding goals (slider positions 3 and 4)
 const LOCKED_LEVELS = [
@@ -884,7 +884,7 @@ function StoryRow({ story, index, onClick, showSummary = true, noBorder = false,
         cursor: "pointer",
         animation: `fadeIn ${0.1 + index * 0.04}s ease`,
       }}
-      onMouseEnter={e => e.currentTarget.querySelector("h3").style.color = C.blue}
+      onMouseEnter={e => e.currentTarget.querySelector("h3").style.color = C.navy}
       onMouseLeave={e => e.currentTarget.querySelector("h3").style.color = C.text}
     >
       <div className="ds-meta" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
@@ -1613,7 +1613,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
       {/* Level selector */}
       <div style={{ background: C.card, borderRadius: 10, border: `1px solid ${C.border}`, padding: "16px 18px", marginBottom: 20 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }}>
-          <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.8rem", fontWeight: 700, color: locked ? "#9ca3af" : level.color }}>{pct === 100 ? "As Gaeilge" : pct === 75 ? "Advanced" : level.label}</span>
+          <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.8rem", fontWeight: 700, color: locked ? C.faint : level.color }}>{pct === 100 ? "As Gaeilge" : pct === 75 ? "Advanced" : level.label}</span>
           <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.72rem", color: C.faint }}>{locked ? "A funding goal" : level.tip}</span>
         </div>
         <div style={{ position: "relative", marginBottom: 10, display: "flex", alignItems: "center" }}>
@@ -1645,7 +1645,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
                 flex: "1 1 auto",
                 background: pct === l.pct ? l.bg : "transparent",
                 color: pct === l.pct ? l.color : C.faint,
-                border: `1px solid ${pct === l.pct ? l.color + "60" : C.border}`,
+                border: `1px solid ${pct === l.pct ? l.color : C.border}`,
                 borderRadius: 6, padding: "6px 4px", cursor: "pointer", whiteSpace: "nowrap",
                 fontFamily: "system-ui, sans-serif", fontSize: "0.62rem", fontWeight: 600,
                 transition: "all 0.12s",
@@ -2367,12 +2367,12 @@ function ExportView({ stories }) {
       <p style={{ color: C.muted, fontSize: "0.82rem", margin: "0 0 18px" }}>Private tool. Pick a story, check the text, then generate the three cards and their captions.</p>
 
       {/* Step 1: story + level */}
-      <div style={{ background: "#f8fafc", border: `1px solid ${C.border}`, borderRadius: 10, padding: "14px 16px", marginBottom: 16 }}>
+      <div style={{ background: "#faf8f5", border: `1px solid ${C.border}`, borderRadius: 10, padding: "14px 16px", marginBottom: 16 }}>
         <div style={{ fontWeight: 700, fontSize: "0.78rem", color: C.navy, marginBottom: 10 }}>1 · Pick the story</div>
         <div style={{ display: "flex", gap: 4, marginBottom: 12 }}>
           {LEVELS_CONFIG.map(l => (
             <button key={l.pct} onClick={() => setPct(l.pct)}
-              style={{ flex: "1 1 auto", background: pct === l.pct ? l.bg : "transparent", color: pct === l.pct ? l.color : C.faint, border: `1px solid ${pct === l.pct ? l.color + "60" : C.border}`, borderRadius: 6, padding: "7px 2px", cursor: "pointer", fontSize: "0.66rem", fontWeight: 600 }}>
+              style={{ flex: "1 1 auto", background: pct === l.pct ? l.bg : "transparent", color: pct === l.pct ? l.color : C.faint, border: `1px solid ${pct === l.pct ? l.color : C.border}`, borderRadius: 6, padding: "7px 2px", cursor: "pointer", fontSize: "0.66rem", fontWeight: 600 }}>
               {l.label}
             </button>
           ))}
@@ -2415,31 +2415,31 @@ function ExportView({ stories }) {
           them across two panels made the buttons look like they only applied
           to the story. */}
       {loaded && (
-        <div style={{ background: "#fffbeb", border: "1px solid #fde68a", borderRadius: 10, padding: "14px 16px", marginBottom: 16 }}>
-          <div style={{ fontWeight: 700, fontSize: "0.78rem", color: "#854d0e", marginBottom: 4 }}>2 · Check the translations</div>
-          <div style={{ fontSize: "0.72rem", color: "#a16207", marginBottom: 10 }}>Irish is added automatically. Copy both out to check them, then paste the corrected version back. Irish words use <code>[[irish|english]]</code>.</div>
+        <div style={{ background: "#faf8f5", border: `1px solid ${C.border}`, borderRadius: 10, padding: "14px 16px", marginBottom: 16 }}>
+          <div style={{ fontWeight: 700, fontSize: "0.78rem", color: C.navy, marginBottom: 4 }}>2 · Check the translations</div>
+          <div style={{ fontSize: "0.72rem", color: C.muted, marginBottom: 10 }}>Irish is added automatically. Copy both out to check them, then paste the corrected version back. Irish words use <code>[[irish|english]]</code>.</div>
 
           {/* Headline and story in one copy, blank line between them. */}
           <button onClick={copyBoth}
-            style={{ width: "100%", background: bothCopied ? "#16a34a" : C.navy, color: "#fff", border: "none", borderRadius: 8, padding: "11px", fontSize: "0.82rem", fontWeight: 700, cursor: "pointer", marginBottom: 6 }}>
+            style={{ width: "100%", background: bothCopied ? C.amber : C.navy, color: "#fff", border: "none", borderRadius: 8, padding: "11px", fontSize: "0.82rem", fontWeight: 700, cursor: "pointer", marginBottom: 6 }}>
             {bothCopied ? "Copied ✓" : "Copy headline + story"}
           </button>
 
           {/* Paste the corrected pair straight back into both boxes. */}
           <button onClick={() => navigator.clipboard?.readText().then(pasteBoth).catch(() => {})}
-            style={{ width: "100%", background: pasteOk ? "#16a34a" : "transparent", color: pasteOk ? "#fff" : "#854d0e", border: `1px solid ${pasteOk ? "#16a34a" : "#fde68a"}`, borderRadius: 8, padding: "9px", fontSize: "0.78rem", fontWeight: 600, cursor: "pointer", marginBottom: 14 }}>
+            style={{ width: "100%", background: pasteOk ? C.amber : "transparent", color: pasteOk ? "#fff" : C.navy, border: `1px solid ${pasteOk ? C.amber : C.border}`, borderRadius: 8, padding: "9px", fontSize: "0.78rem", fontWeight: 600, cursor: "pointer", marginBottom: 14 }}>
             {pasteOk ? "Pasted into both ✓" : "Paste corrected version back"}
           </button>
 
           {/* --- headline --- */}
-          <div style={{ fontSize: "0.68rem", fontWeight: 700, color: "#854d0e", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 5 }}>Headline · slide 1</div>
+          <div style={{ fontSize: "0.68rem", fontWeight: 700, color: C.navy, textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 5 }}>Headline · slide 1</div>
           {coverBusy ? (
             <div style={{ fontSize: "0.78rem", color: C.faint, padding: "8px 0" }}>Adding Irish to the headline...</div>
           ) : (
             <>
               <textarea value={coverHeadline} onChange={e => setCoverHeadline(e.target.value)}
                 rows={2}
-                style={{ width: "100%", padding: "10px", borderRadius: 8, border: "1px solid #fde68a", fontSize: "0.8rem", fontFamily: "monospace", marginBottom: 6, resize: "vertical", boxSizing: "border-box", background: "#fff" }} />
+                style={{ width: "100%", padding: "10px", borderRadius: 8, border: `1px solid ${C.border}`, fontSize: "0.8rem", fontFamily: "monospace", marginBottom: 6, resize: "vertical", boxSizing: "border-box", background: "#fff" }} />
               {(() => {
                 const irishWords = parseHeadlineParts(coverHeadline).filter(p => p.irish);
                 return irishWords.length > 0 ? (
@@ -2457,18 +2457,18 @@ function ExportView({ stories }) {
           )}
 
           {/* --- story --- */}
-          <div style={{ fontSize: "0.68rem", fontWeight: 700, color: "#854d0e", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 5 }}>Story · slide 2</div>
+          <div style={{ fontSize: "0.68rem", fontWeight: 700, color: C.navy, textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 5 }}>Story · slide 2</div>
           <textarea value={cardText} onChange={e => setCardText(e.target.value)}
             rows={8}
-            style={{ width: "100%", padding: "10px", borderRadius: 8, border: "1px solid #fde68a", fontSize: "0.78rem", fontFamily: "monospace", resize: "vertical", boxSizing: "border-box", background: "#fff" }} />
+            style={{ width: "100%", padding: "10px", borderRadius: 8, border: `1px solid ${C.border}`, fontSize: "0.78rem", fontFamily: "monospace", resize: "vertical", boxSizing: "border-box", background: "#fff" }} />
 
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: 8, gap: 10 }}>
             <a href="https://github.com/joelucadooley/daily-sceal/edit/main/scripts/overrides.json" target="_blank" rel="noopener noreferrer"
-              style={{ fontSize: "0.72rem", color: "#854d0e", fontWeight: 600, textDecoration: "none", borderBottom: "1px solid #fde68a" }}>
+              style={{ fontSize: "0.72rem", color: C.navy, fontWeight: 600, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>
               Add permanent fixes to overrides.json ↗
             </a>
             <button onClick={copyCheckText}
-              style={{ background: "none", border: "none", padding: 0, cursor: "pointer", fontSize: "0.72rem", color: textCopied ? "#16a34a" : "#a16207", fontWeight: 600 }}>
+              style={{ background: "none", border: "none", padding: 0, cursor: "pointer", fontSize: "0.72rem", color: textCopied ? C.amber : C.navy, fontWeight: 600 }}>
               {textCopied ? "Copied ✓" : "Copy story only"}
             </button>
           </div>
@@ -2477,7 +2477,7 @@ function ExportView({ stories }) {
 
       {/* Step 3: caption line + generate */}
       {loaded && (
-        <div style={{ background: "#f8fafc", border: `1px solid ${C.border}`, borderRadius: 10, padding: "14px 16px", marginBottom: 16 }}>
+        <div style={{ background: "#faf8f5", border: `1px solid ${C.border}`, borderRadius: 10, padding: "14px 16px", marginBottom: 16 }}>
           <div style={{ fontWeight: 700, fontSize: "0.78rem", color: C.navy, marginBottom: 4 }}>3 · Slide 1 caption line</div>
           <div style={{ fontSize: "0.72rem", color: C.muted, marginBottom: 8 }}>Auto-filled from the story. Edit to give it a hook, e.g. a question.</div>
           <input value={hook} onChange={e => setHook(e.target.value)}
@@ -2499,11 +2499,11 @@ function ExportView({ stories }) {
               Download ↓
             </a>
             <button onClick={() => copyCardCaption(card)}
-              style={{ flex: 1, background: copiedCard === card.id ? "#16a34a" : C.navy, color: "#fff", border: "none", borderRadius: 6, padding: "7px 0", fontSize: "0.76rem", fontWeight: 600, cursor: "pointer" }}>
+              style={{ flex: 1, background: copiedCard === card.id ? C.amber : C.navy, color: "#fff", border: "none", borderRadius: 6, padding: "7px 0", fontSize: "0.76rem", fontWeight: 600, cursor: "pointer" }}>
               {copiedCard === card.id ? "Copied ✓" : "Copy caption"}
             </button>
           </div>
-          <pre style={{ margin: "8px 0 0", background: "#f8fafc", border: `1px solid ${C.border}`, borderRadius: 8, padding: "10px", fontSize: "0.72rem", color: C.muted, whiteSpace: "pre-wrap", lineHeight: 1.5 }}>{card.caption}</pre>
+          <pre style={{ margin: "8px 0 0", background: "#faf8f5", border: `1px solid ${C.border}`, borderRadius: 8, padding: "10px", fontSize: "0.72rem", color: C.muted, whiteSpace: "pre-wrap", lineHeight: 1.5 }}>{card.caption}</pre>
         </div>
       ))}
 
@@ -2539,7 +2539,7 @@ function ExportView({ stories }) {
         {weekSuggestions.length > 0 && (
           <div style={{ border: `1px solid ${C.border}`, borderRadius: 8, padding: "10px 12px", marginBottom: 16, maxHeight: 320, overflowY: "auto" }}>
             <div style={{ fontSize: "0.72rem", color: C.muted, marginBottom: 8 }}>
-              Tick the words you want. <span style={{ color: "#16a34a", fontWeight: 700 }}>✓ verified</span> means it's from your trusted dictionary.
+              Tick the words you want. <span style={{ color: C.navy, fontWeight: 700 }}>✓ verified</span> means it's from your trusted dictionary.
             </div>
             {weekSuggestions.map((w, i) => {
               const key = w.irish.toLowerCase();
@@ -2553,7 +2553,7 @@ function ExportView({ stories }) {
                     <span style={{ color: C.muted }}> · {w.english}</span>
                   </span>
                   {w.verified
-                    ? <span style={{ fontSize: "0.66rem", color: "#16a34a", fontWeight: 700, whiteSpace: "nowrap" }}>✓ verified</span>
+                    ? <span style={{ fontSize: "0.66rem", color: C.navy, fontWeight: 700, whiteSpace: "nowrap" }}>✓ verified</span>
                     : <a href={`https://www.focloir.ie/en/dictionary/ei/${encodeURIComponent(w.english)}?q=${encodeURIComponent(w.english)}`} target="_blank" rel="noopener noreferrer" style={{ fontSize: "0.66rem", color: C.navy, fontWeight: 600, textDecoration: "none", whiteSpace: "nowrap" }}>check ↗</a>}
                 </label>
               );
