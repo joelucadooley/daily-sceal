@@ -884,8 +884,6 @@ function StoryRow({ story, index, onClick, showSummary = true, noBorder = false,
         cursor: "pointer",
         animation: `fadeIn ${0.1 + index * 0.04}s ease`,
       }}
-      onMouseEnter={e => e.currentTarget.querySelector("h3").style.color = C.navy}
-      onMouseLeave={e => e.currentTarget.querySelector("h3").style.color = C.text}
     >
       <div className="ds-meta" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
         <span className="ds-cat" style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber }}>{displayCat(story)}<Gloss of={displayCat(story)} /></span>
@@ -2920,6 +2918,14 @@ export default function DailySceal() {
         /* Keyboard focus shows; a tap or click on a story or word does not. */
         [role="link"]:focus:not(:focus-visible), [role="button"]:focus:not(:focus-visible) { outline: none; }
         a:hover { opacity: 0.75; }
+        /* A story under the mouse: its headline goes navy and underlined.
+           Navy alone barely differs from the headline's own colour. */
+        @media (hover: hover) {
+          .ds-story:hover h3 {
+            color: ${C.navy} !important; text-decoration: underline;
+            text-decoration-thickness: 2px; text-underline-offset: 4px;
+          }
+        }
 
         /* ------------------------------------------------------------------
            Desktop only. Everything below 1000px is left exactly as it was, so
