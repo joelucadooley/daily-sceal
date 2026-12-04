@@ -26,6 +26,7 @@ const C = {
   faint: "#a8a29a",
   blue: "#2563eb",
   blueLight: "#eff6ff",
+  amberLight: "rgba(232,149,30,0.12)",
 };
 
 // Toolbar sections. Each story falls into exactly one, which decides the tab
@@ -757,13 +758,13 @@ function WordChip({ part, active, onToggle }) {
         onPointerLeave={() => setHover(false)}
         style={{
         cursor: "pointer",
-        color: show ? "#1d4ed8" : C.blue,
+        color: C.amber,
         fontWeight: 600,
         textDecoration: "underline",
-        textDecorationColor: show ? "#1d4ed8" : "#93c5fd",
+        textDecorationColor: show ? C.amber : "rgba(232,149,30,0.45)",
         textDecorationThickness: "1.5px",
         textUnderlineOffset: "3px",
-        background: show ? C.blueLight : "transparent",
+        background: show ? C.amberLight : "transparent",
         borderRadius: 3,
         padding: "0 2px",
         transition: "all 0.1s",
@@ -792,7 +793,7 @@ function WordChip({ part, active, onToggle }) {
  * moves around between taps.
  */
 function SectionBar({ sections, active, onSelect }) {
-  // One amber line that slides to the tab you pick: placed under the active
+  // One navy line that slides to the tab you pick: placed under the active
   // tab's button, and moved there with a CSS transition. The first placing
   // and a resize jump straight there.
   const row = useRef(null);
@@ -848,7 +849,7 @@ function SectionBar({ sections, active, onSelect }) {
         {bar && <span aria-hidden="true" className={bar.animate ? "ds-tab-bar ds-tab-bar-move" : "ds-tab-bar"} style={{
           position: "absolute", bottom: 0, left: 0, width: bar.width,
           transform: `translateX(${bar.left}px)`,
-          height: 3, background: C.amber, borderRadius: "2px 2px 0 0",
+          height: 3, background: C.navy, borderRadius: "2px 2px 0 0",
         }} />}
       </div>
     </nav>
@@ -1681,7 +1682,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
               <div style={{ fontSize: "clamp(1rem,2.3vw,1.06rem)", lineHeight: 2, color: C.text, fontFamily: "Georgia, serif" }}>
                 {parseText((story.levels || {})[50] || story.summary || "").map((p, i) =>
                   p.t === "en" ? <span key={i}>{p.v}</span> :
-                    <span key={i} style={{ color: C.blue, fontWeight: 600 }}>{p.irish}</span>
+                    <span key={i} style={{ color: C.amber, fontWeight: 600 }}>{p.irish}</span>
                 )}
               </div>
             </div>
@@ -1700,7 +1701,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
               <div style={{ fontSize: "clamp(1rem,2.3vw,1.06rem)", lineHeight: 2, color: C.text, fontFamily: "Georgia, serif" }}>
                 {parseText((story.levels || {})[50] || story.summary || "").map((p, i) =>
                   p.t === "en" ? <span key={i}>{p.v}</span> :
-                    <span key={i} style={{ color: C.blue, fontWeight: 600 }}>{p.irish}</span>
+                    <span key={i} style={{ color: C.amber, fontWeight: 600 }}>{p.irish}</span>
                 )}
               </div>
             </div>
@@ -1712,7 +1713,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
           <div className="ds-body-card" style={{ background: C.card, borderRadius: 10, border: `1px solid ${C.border}`, padding: "22px 20px" }} key={pct}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 18, paddingBottom: 14, borderBottom: `1px solid ${C.border}` }}>
               <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.72rem", color: C.muted }}>
-                <span style={{ color: C.blue, fontWeight: 600 }}>{irishCount}</span> Irish {irishCount === 1 ? "word" : "words"} in this story
+                <span style={{ color: C.amber, fontWeight: 600 }}>{irishCount}</span> Irish {irishCount === 1 ? "word" : "words"} in this story
               </span>
               <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.68rem", color: C.faint, fontStyle: "italic" }}>focail Ghaeilge</span>
             </div>
@@ -1723,7 +1724,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
               )}
             </div>
             <div style={{ paddingTop: 14, borderTop: `1px solid ${C.border}`, fontFamily: "system-ui, sans-serif", fontSize: "0.73rem", color: C.faint }}>
-              Tap any <span style={{ color: C.blue, fontWeight: 600 }}>blue word</span> to see the English
+              Tap any <span style={{ color: C.amber, fontWeight: 600 }}>gold word</span> to see the English
             </div>
           </div>
           <button className="ds-share" onClick={handleShare} disabled={shareLoading}
@@ -1786,11 +1787,11 @@ function WordPanel({ words }) {
                 padding: "10px 16px",
                 borderBottom: i === words.length - 1 ? "none" : `1px solid ${C.border}`,
                 cursor: "pointer",
-                background: isOpen(i) ? C.blueLight : "transparent",
+                background: isOpen(i) ? C.amberLight : "transparent",
                 transition: "background 0.12s",
               }}>
               <div>
-                <span style={{ color: C.blue, fontWeight: 600, fontSize: "0.88rem", fontFamily: "Georgia, serif" }}>{w.irish}</span>
+                <span style={{ color: C.amber, fontWeight: 600, fontSize: "0.88rem", fontFamily: "Georgia, serif" }}>{w.irish}</span>
               </div>
               <div style={{ fontFamily: "system-ui, sans-serif", fontSize: isOpen(i) ? "0.78rem" : "0.72rem", color: isOpen(i) ? C.muted : C.faint, fontStyle: isOpen(i) ? "normal" : "italic", marginTop: 2 }}>
                 {isOpen(i) ? w.english : "click to reveal"}
@@ -1822,7 +1823,7 @@ function OutButton({ href, children, color = C.navy, internal = false }) {
 // a grey line under it. The blocks stack on a phone and sit three across on
 // desktop, so the page fills the sheet the way the other pages do.
 const ABOUT_ITEMS = [
-  { label: "Nuacht", title: "Real news from RTÉ", text: "Every morning, the day's stories with Irish words in the English. Tap a blue word to see what it means." },
+  { label: "Nuacht", title: "Real news from RTÉ", text: "Every morning, the day's stories with Irish words in the English. Tap a gold word to see what it means." },
   {
     label: "Leibhéal", title: "Read at your level",
     text: "Beginner marks key nouns, Foundation adds verbs, Intermediate most words. Your level stays set for the next story.",
@@ -2904,7 +2905,7 @@ export default function DailySceal() {
         .sceal-range { background: linear-gradient(to right, ${C.border} 0%, ${C.border} 80%, #ede8e0 80%, #f0ede8 100%) !important; }
         .sceal-sections::-webkit-scrollbar { display: none; }
         button:active { opacity: 0.7; }
-        /* Changing tab: the amber line slides, the stories come in from the
+        /* Changing tab: the navy line slides, the stories come in from the
            side of the tab picked. None of it with reduced motion. */
         .ds-tab-bar-move { transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), width 0.32s cubic-bezier(0.2, 0.8, 0.2, 1); }
         .ds-slide { overflow-x: hidden; overflow-x: clip; }
