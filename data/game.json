@@ -1,94 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-04",
-  "from": "2026-12-03",
-  "source": "auto",
-  "title": "Growth in services sector accelerated in November - AIB",
-  "link": "https://www.rte.ie/news/business/2026/1203/1601534-aib-services-pmi/",
+  "date": "2026-12-05",
+  "from": "2026-12-04",
+  "source": "post",
+  "title": "84 people due in court over theft from shops in Dublin",
+  "link": "https://www.rte.ie/news/ireland/2026/1204/1601674-retail-crime/",
   "story": [
     [
-      "The ",
+      "84 people due in ",
       0,
-      " sector enjoyed its strongest increase in employment since January, according to the latest purchasing managers index from AIB. That came as the ",
+      " over ",
       1,
-      " of job creation accelerated to its fastest pace in more than four years. The latest AIB Ireland Services Business Activity Index recorded a seventh successive ",
+      " from shops in Dublin"
+    ],
+    [
+      "A total of 84 ",
       2,
-      " of expansion for the sector, with growth at its fastest in three months. The volume of new work picked up in the month, while services businesses also reported a slower ",
+      " are due before the courts in the Dublin region this morning charged in connection with theft from shops. They are ",
       3,
-      " in average input prices. \"Input price inflation decelerated in November, albeit remained elevated compared to ",
+      " 95 people who were arrested by gardaí in the past four weeks as part of a crackdown on suspected retail crime. Gardaí said the arrests and subsequent court appearances are part of Operation Táirge which began last ",
       4,
-      " trends,\" said AIB chief economist David McNamara, who authored the report."
+      "."
     ]
   ],
   "questions": [
     {
-      "before": "The ",
-      "after": " sector enjoyed its strongest increase in employment since January, according to the …",
-      "irish": "seirbhísí",
-      "english": "services",
-      "ga": "seirbhísí",
-      "en": "services",
+      "before": "84 people due in ",
+      "after": " over theft from shops in Dublin",
+      "irish": "cúirt",
+      "english": "court",
+      "ga": "cúirt",
+      "en": "court",
       "options": [
-        "comhairle",
-        "seachtain",
-        "dlíthiúil",
-        "seirbhísí"
+        "sioc",
+        "gortú",
+        "alcól",
+        "cúirt"
       ]
     },
     {
-      "before": "That came as the ",
-      "after": " of job creation accelerated to its fastest pace in more than four …",
-      "irish": "ráta",
-      "english": "rate",
-      "ga": "ráta",
-      "en": "rate",
+      "before": "84 people due in court over ",
+      "after": " from shops in Dublin",
+      "irish": "goid",
+      "english": "theft",
+      "ga": "goid",
+      "en": "theft",
       "options": [
-        "post",
-        "beag",
-        "ráta",
-        "ardú"
+        "goid",
+        "ceol",
+        "brú",
+        "saor"
       ]
     },
     {
-      "before": "The latest AIB Ireland Services Business Activity Index recorded a seventh successive ",
-      "after": " of expansion for the sector, with growth at its fastest in three …",
+      "before": "A total of 84 ",
+      "after": " are due before the courts in the Dublin region this morning charged …",
+      "irish": "daoine",
+      "english": "people",
+      "ga": "daoine",
+      "en": "people",
+      "options": [
+        "curadh",
+        "daoine",
+        "chaill",
+        "fógair"
+      ]
+    },
+    {
+      "before": "They are ",
+      "after": " 95 people who were arrested by gardaí in the past four weeks …",
+      "irish": "i measc",
+      "english": "among",
+      "ga": "i measc",
+      "en": "among",
+      "options": [
+        "i measc",
+        "gach maidin",
+        "mac léinn",
+        "suirbhé"
+      ]
+    },
+    {
+      "before": "… and subsequent court appearances are part of Operation Táirge which began last ",
+      "after": ".",
       "irish": "mí",
       "english": "month",
       "ga": "mí",
       "en": "month",
       "options": [
-        "mac",
-        "scoil",
+        "óg",
+        "iasc",
         "mí",
-        "sioc"
-      ]
-    },
-    {
-      "before": "… picked up in the month, while services businesses also reported a slower ",
-      "after": " in average input prices.",
-      "irish": "méadú",
-      "english": "increase",
-      "ga": "méadú",
-      "en": "increase",
-      "options": [
-        "athair",
-        "easpa",
-        "méadú",
-        "coisí"
-      ]
-    },
-    {
-      "before": "\"Input price inflation decelerated in November, albeit remained elevated compared to ",
-      "after": " trends,\" said AIB chief economist David McNamara, who authored the report.",
-      "irish": "stairiúil",
-      "english": "historic",
-      "ga": "stairiúil",
-      "en": "historic",
-      "options": [
-        "ollscoil",
-        "feirmeoirí",
-        "stairiúil",
-        "náisiúnta"
+        "mór"
       ]
     }
   ]
