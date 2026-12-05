@@ -4,7 +4,7 @@
      gaps green for right and red for wrong (public/bearnai/11011.png). -->
 <html><body style="margin:0"><canvas id="c" width="1200" height="630"></canvas>
 <script>
-const W = 1200, H = 630, NAVY = "#0d2137", AMBER = "#e8951e", BLUE = "#2563eb", GREEN = "#15803d", RED = "#b91c1c", SERIF = "Georgia, serif";
+const W = 1200, H = 630, NAVY = "#0d2137", AMBER = "#e8951e", GREEN = "#15803d", RED = "#b91c1c", SERIF = "Georgia, serif";
 const r = new URLSearchParams(location.search).get("r") || "";
 const c = document.getElementById("c"), ctx = c.getContext("2d");
 function rr(x, y, w, h, rad) { ctx.beginPath(); ctx.moveTo(x + rad, y); ctx.arcTo(x + w, y, x + w, y + h, rad); ctx.arcTo(x + w, y + h, x, y + h, rad); ctx.arcTo(x, y + h, x, y, rad); ctx.arcTo(x, y, x + w, y, rad); ctx.closePath(); }
@@ -18,7 +18,7 @@ const gw = 100, gh = 50, gap = 18, total = 5 * gw + 4 * gap; let x = (W - total)
 for (let i = 0; i < 5; i++) {
   rr(x, y, gw, gh, 14);
   if (r) { ctx.fillStyle = r[i] === "1" ? GREEN : RED; ctx.fill(); }
-  else { ctx.fillStyle = i === 0 ? "#ffffff" : "rgba(255,255,255,0.45)"; ctx.fill(); if (i === 0) { ctx.lineWidth = 4; ctx.strokeStyle = BLUE; ctx.stroke(); } }
+  else { ctx.fillStyle = i === 0 ? "#ffffff" : "rgba(255,255,255,0.45)"; ctx.fill(); if (i === 0) { ctx.lineWidth = 4; ctx.strokeStyle = NAVY; ctx.stroke(); } }
   x += gw + gap;
 }
 // "A new game by Daily Scéal" in a navy box, the name in the logo's own colours.
