@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-12-05",
+  "from": "2026-12-04",
+  "source": "post",
+  "title": "84 people due in court over theft from shops in Dublin",
+  "link": "https://www.rte.ie/news/ireland/2026/1204/1601674-retail-crime/",
+  "story": [
+    [
+      "84 people due in ",
+      0,
+      " over ",
+      1,
+      " from shops in Dublin"
+    ],
+    [
+      "A total of 84 ",
+      2,
+      " are due before the courts in the Dublin region this morning charged in connection with theft from shops. They are ",
+      3,
+      " 95 people who were arrested by gardaí in the past four weeks as part of a crackdown on suspected retail crime. Gardaí said the arrests and subsequent court appearances are part of Operation Táirge which began last ",
+      4,
+      "."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "84 people due in ",
+      "after": " over theft from shops in Dublin",
+      "irish": "cúirt",
+      "english": "court",
+      "ga": "cúirt",
+      "en": "court",
+      "options": [
+        "sioc",
+        "gortú",
+        "alcól",
+        "cúirt"
+      ]
+    },
+    {
+      "before": "84 people due in court over ",
+      "after": " from shops in Dublin",
+      "irish": "goid",
+      "english": "theft",
+      "ga": "goid",
+      "en": "theft",
+      "options": [
+        "goid",
+        "ceol",
+        "brú",
+        "saor"
+      ]
+    },
+    {
+      "before": "A total of 84 ",
+      "after": " are due before the courts in the Dublin region this morning charged …",
+      "irish": "daoine",
+      "english": "people",
+      "ga": "daoine",
+      "en": "people",
+      "options": [
+        "curadh",
+        "daoine",
+        "chaill",
+        "fógair"
+      ]
+    },
+    {
+      "before": "They are ",
+      "after": " 95 people who were arrested by gardaí in the past four weeks …",
+      "irish": "i measc",
+      "english": "among",
+      "ga": "i measc",
+      "en": "among",
+      "options": [
+        "i measc",
+        "gach maidin",
+        "mac léinn",
+        "suirbhé"
+      ]
+    },
+    {
+      "before": "… and subsequent court appearances are part of Operation Táirge which began last ",
+      "after": ".",
+      "irish": "mí",
+      "english": "month",
+      "ga": "mí",
+      "en": "month",
+      "options": [
+        "óg",
+        "iasc",
+        "mí",
+        "mór"
+      ]
+    }
+  ]
+}
