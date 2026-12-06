@@ -1,97 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-05",
-  "from": "2026-12-04",
-  "source": "post",
-  "title": "84 people due in court over theft from shops in Dublin",
-  "link": "https://www.rte.ie/news/ireland/2026/1204/1601674-retail-crime/",
+  "date": "2026-12-06",
+  "from": "2026-12-05",
+  "source": "auto",
+  "title": "URC returns as provinces aim to kickstart seasons",
+  "link": "https://www.rte.ie/sport/united-rugby-championship/2026/1204/1601742-urc-returns-as-provinces-aim-to-kickstart-seasons/",
   "story": [
     [
-      "84 people due in ",
+      "As weekends go, round six of the BKT United Rugby Championship isn't the most glamorous for the Irish provinces, but for Ulster, Connacht and Munster, it's one of the most ",
       0,
-      " over ",
+      " so far this season. After five weeks stewing on their poor starts to the ",
       1,
-      " from shops in Dublin"
-    ],
-    [
-      "A total of 84 ",
+      ", a nine-week run of consecutive games will give us a real indication as to where these three stand, as we turn towards the pointy end of the season. Between them, the three provinces combined for just three wins from a combined 15 ",
       2,
-      " are due before the courts in the Dublin region this morning charged in connection with theft from shops. They are ",
+      ", Connacht recording two victories, Munster winning one, and Ulster yet to get off the mark, languishing 11th, 12th and 15th respectively. With all three still ",
       3,
-      " 95 people who were arrested by gardaí in the past four weeks as part of a crackdown on suspected retail crime. Gardaí said the arrests and subsequent court appearances are part of Operation Táirge which began last ",
+      " a bonus-point win of the play-off spots, there is no sense of panic just yet, but these teams all clashing with each other across December and January, maximising their return from the next two URC rounds has become vital. While there's a round of Champions and Challenge Cup games next ",
       4,
-      "."
+      ", the two URC weekends before Christmas represent a huge opportunity to climb the table before the Interpros come into focus."
     ]
   ],
   "questions": [
     {
-      "before": "84 people due in ",
-      "after": " over theft from shops in Dublin",
-      "irish": "cúirt",
-      "english": "court",
-      "ga": "cúirt",
-      "en": "court",
+      "before": "… provinces, but for Ulster, Connacht and Munster, it's one of the most ",
+      "after": " so far this season.",
+      "irish": "tábhachtach",
+      "english": "important",
+      "ga": "tábhachtach",
+      "en": "important",
       "options": [
-        "sioc",
-        "gortú",
-        "alcól",
-        "cúirt"
+        "tuaisceart",
+        "taispeántas",
+        "d'fhoilsigh",
+        "tábhachtach"
       ]
     },
     {
-      "before": "84 people due in court over ",
-      "after": " from shops in Dublin",
-      "irish": "goid",
-      "english": "theft",
-      "ga": "goid",
-      "en": "theft",
+      "before": "After five weeks stewing on their poor starts to the ",
+      "after": ", a nine-week run of consecutive games will give us a real …",
+      "irish": "feachtas",
+      "english": "campaign",
+      "ga": "feachtas",
+      "en": "campaign",
       "options": [
-        "goid",
-        "ceol",
-        "brú",
-        "saor"
+        "feachtas",
+        "tearmann",
+        "toghchán",
+        "réiteoir"
       ]
     },
     {
-      "before": "A total of 84 ",
-      "after": " are due before the courts in the Dublin region this morning charged …",
-      "irish": "daoine",
-      "english": "people",
-      "ga": "daoine",
-      "en": "people",
+      "before": "… the three provinces combined for just three wins from a combined 15 ",
+      "after": ", Connacht recording two victories, Munster winning one, and Ulster yet to …",
+      "irish": "cluichí",
+      "english": "games",
+      "ga": "cluichí",
+      "en": "games",
       "options": [
-        "curadh",
-        "daoine",
-        "chaill",
-        "fógair"
+        "árachas",
+        "cluichí",
+        "airgead",
+        "rabhadh"
       ]
     },
     {
-      "before": "They are ",
-      "after": " 95 people who were arrested by gardaí in the past four weeks …",
-      "irish": "i measc",
-      "english": "among",
-      "ga": "i measc",
-      "en": "among",
+      "before": "With all three still ",
+      "after": " a bonus-point win of the play-off spots, there is no sense of …",
+      "irish": "laistigh de",
+      "english": "within",
+      "ga": "laistigh de",
+      "en": "within",
       "options": [
-        "i measc",
-        "gach maidin",
-        "mac léinn",
-        "suirbhé"
+        "laistigh de",
+        "buille talún",
+        "tuairim phoiblí",
+        "aoi onóra"
       ]
     },
     {
-      "before": "… and subsequent court appearances are part of Operation Táirge which began last ",
-      "after": ".",
-      "irish": "mí",
-      "english": "month",
-      "ga": "mí",
-      "en": "month",
+      "before": "While there's a round of Champions and Challenge Cup games next ",
+      "after": ", the two URC weekends before Christmas represent a huge opportunity to …",
+      "irish": "seachtain",
+      "english": "week",
+      "ga": "seachtain",
+      "en": "week",
       "options": [
-        "óg",
-        "iasc",
-        "mí",
-        "mór"
+        "seachtain",
+        "seirbhísí",
+        "fuinneamh",
+        "uachtarán"
       ]
     }
   ]
