@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-12-07",
+  "from": "2026-12-06",
+  "source": "auto",
+  "title": "Eisenkot faces deadline in bid to end Netanyahu era",
+  "link": "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/",
+  "story": [
+    [
+      "Israel's ex-military chief Gadi Eisenkot, who is vying to unseat Prime Minister Benjamin Netanyahu, faces a deadline ",
+      0,
+      " to announce he has managed to form a new government or request another two weeks to try to do so. Mr Eisenkot, who said on Friday that he was working to form as broad a coalition as possible, was tapped to form a government after the 27 October ",
+      1,
+      " in which neither he and his allies nor Mr Netanyahu and his partners won a clear majority. If he fails to form a government ",
+      2,
+      ", Mr Eisenkot can request a 14-day extension from President Isaac Herzog. Mr Eisenkot has said that if he is not successful in forming a broad ruling coalition in the 120-seat Knesset, he will swear in an ",
+      3,
+      " minority government that would replace Mr Netanyahu's nationalist-religious cabinet and then work to expand it. If that fails too, Mr Eisenkot said he will call ",
+      4,
+      " elections."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "… who is vying to unseat Prime Minister Benjamin Netanyahu, faces a deadline ",
+      "after": " to announce he has managed to form a new government or request …",
+      "irish": "anocht",
+      "english": "tonight",
+      "ga": "anocht",
+      "en": "tonight",
+      "options": [
+        "cumann",
+        "sraith",
+        "anocht",
+        "siopaí"
+      ]
+    },
+    {
+      "before": "… as possible, was tapped to form a government after the 27 October ",
+      "after": " in which neither he and his allies nor Mr Netanyahu and his …",
+      "irish": "toghchán",
+      "english": "election",
+      "ga": "toghchán",
+      "en": "election",
+      "options": [
+        "timpiste",
+        "léiríonn",
+        "oscailte",
+        "toghchán"
+      ]
+    },
+    {
+      "before": "If he fails to form a government ",
+      "after": ", Mr Eisenkot can request a 14-day extension from President Isaac Herzog.",
+      "irish": "inniu",
+      "english": "today",
+      "ga": "inniu",
+      "en": "today",
+      "options": [
+        "stair",
+        "inniu",
+        "alcól",
+        "duais"
+      ]
+    },
+    {
+      "before": "… broad ruling coalition in the 120-seat Knesset, he will swear in an ",
+      "after": " minority government that would replace Mr Netanyahu's nationalist-religious cabinet and then work …",
+      "irish": "éigeandáil",
+      "english": "emergency",
+      "ga": "éigeandáil",
+      "en": "emergency",
+      "options": [
+        "scoileanna",
+        "tionscadal",
+        "éigeandáil",
+        "polaitiúil"
+      ]
+    },
+    {
+      "before": "If that fails too, Mr Eisenkot said he will call ",
+      "after": " elections.",
+      "irish": "nua",
+      "english": "new",
+      "ga": "nua",
+      "en": "new",
+      "options": [
+        "ceol",
+        "nua",
+        "fás",
+        "beag"
+      ]
+    }
+  ]
+}

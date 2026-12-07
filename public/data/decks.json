@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T08:38:23.604Z",
-  "days": 189,
+  "generated": "2026-12-07T08:38:00.225Z",
+  "days": 190,
   "decks": [
     {
       "id": "eire",
@@ -11,6 +11,12 @@
           "en": "pay",
           "context": "Plans for a public sector strike tomorrow have been suspended after trade unions agreed a new draft pay deal with the Government.",
           "title": "Public sector strike suspended as unions agree pay deal"
+        },
+        {
+          "ga": "aire",
+          "en": "minister",
+          "context": "The minister remains in the eye of a political storm as she fights to retain her position.",
+          "title": "Minister to address claims of treatment list interference"
         },
         {
           "ga": "oibrithe",
@@ -25,22 +31,16 @@
           "title": "Opposition stage Dáil walkout over Triple Lock debate"
         },
         {
-          "ga": "aire",
-          "en": "minister",
-          "context": "The latest is the devastating testimony of Cork University Hospital CEO Jennifer Kearney who said that she was threatened and intimidated by the minister after speaking out about patient safety.",
-          "title": "Another week of political turmoil awaits health minister"
+          "ga": "ospidéal",
+          "en": "hospital",
+          "context": "This is the third week of controversies surrounding Ms Carroll MacNeill as she faces allegations of interfering in a hospital treatment list.",
+          "title": "Minister to address claims of treatment list interference"
         },
         {
           "ga": "amárach",
           "en": "tomorrow",
           "context": "It comes as delegates arrive for two major EU Presidency meetings in the capital tomorrow and Friday.",
           "title": "Traffic restrictions set to ramp up ahead of EU meetings"
-        },
-        {
-          "ga": "ospidéal",
-          "en": "hospital",
-          "context": "However, to detractors, her steamrolling manner has led to her castigating many along the way including hospital bosses and consultants.",
-          "title": "Another week of political turmoil awaits health minister"
         },
         {
           "ga": "dlíthiúil",
@@ -51,8 +51,8 @@
         {
           "ga": "páistí",
           "en": "children",
-          "context": "Tusla is offering more mentoring supports and counselling for foster carers to try to ensure that the right people take up the challenge of caring for vulnerable children.",
-          "title": "Tusla urges more families to consider foster care"
+          "context": "Tánaiste and Minister for Finance Simon Harris has written to financial service providers telling them that the focus of financial education programmes in schools must be on educating children, not on marketing or selling financial products.",
+          "title": "Banks told not to engage in marketing in schools"
         },
         {
           "ga": "ceardchumainn",
@@ -63,8 +63,8 @@
         {
           "ga": "daoine óga",
           "en": "young people",
-          "context": "A stronger whole-of-Government response is needed to address the complex and often unmet needs of highly vulnerable children and young people, according to the Ombudsman for Children's Office.",
-          "title": "Call for joined-up response to help vulnerable children"
+          "context": "\"When a financial service provider comes into a classroom, the purpose must be to educate young people about money, not to market or sell financial products or services,\" Mr Harris said.",
+          "title": "Banks told not to engage in marketing in schools"
         },
         {
           "ga": "scéim",
@@ -85,22 +85,22 @@
           "title": "Possible data breach at Dublin crèche software provider"
         },
         {
-          "ga": "rabhadh",
-          "en": "warning",
-          "context": "The warning came into effect at 8pm last night and will remain in place until 10am today.",
-          "title": "Status Yellow fog warning in place for 14 counties"
-        },
-        {
           "ga": "scoileanna",
           "en": "schools",
-          "context": "The book has been sent to early years settings in recent weeks as part of the 'Early Start' programme which targets children and schools at risk of disadvantage.",
-          "title": "New picture book aims to empower Traveller children"
+          "context": "Tánaiste and Minister for Finance Simon Harris has written to financial service providers telling them that the focus of financial education programmes in schools must be on educating children, not on marketing or selling financial products.",
+          "title": "Banks told not to engage in marketing in schools"
         },
         {
           "ga": "urlabhraí",
           "en": "spokesperson",
-          "context": "A spokesperson for Taoiseach Micheál Martin has said that he has confidence in Minister for Health Jennifer Carroll MacNeill as she faces into a no confidence motion in the Dáil next week.",
-          "title": "Taoiseach expresses confidence in Minister for Health"
+          "context": "A spokesperson for the minister said they cannot comment on individual patient cases but they added that elected representatives very often make representations on behalf of people to obtain an update on treatment.",
+          "title": "Minister to address claims of treatment list interference"
+        },
+        {
+          "ga": "rabhadh",
+          "en": "warning",
+          "context": "The warning came into effect at 8pm last night and will remain in place until 10am today.",
+          "title": "Status Yellow fog warning in place for 14 counties"
         },
         {
           "ga": "teaghlaigh",
@@ -109,16 +109,16 @@
           "title": "Two held over alleged financial irregularities at Bóthar"
         },
         {
+          "ga": "cóireáil",
+          "en": "treatment",
+          "context": "Minister for Health Jennifer Carroll MacNeill faces further questions today about new allegations that she contacted former HSE chief Bernard Gloster to have an individual reinstated on a treatment list.",
+          "title": "Minister to address claims of treatment list interference"
+        },
+        {
           "ga": "othair",
           "en": "patients",
           "context": "To admirers, she is a reforming minister, refusing to bow to vested interests in the health service in a drive to get the best outcomes for patients while demanding efficiencies.",
           "title": "Another week of political turmoil awaits health minister"
-        },
-        {
-          "ga": "cóireáil",
-          "en": "treatment",
-          "context": "Patients with Spinal Muscular Atrophy say they are unable to access an approved drug for the rare condition due to staffing shortages at the main treatment centre.",
-          "title": "Rare disease patients cite staffing for drug access delay"
         },
         {
           "ga": "agóid",
@@ -135,20 +135,20 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "The tournament takes place from 24 June to 25 July 2027 in eight host cities – Rio de Janeiro, Belo Horizonte, Brasilia, Fortaleza, Porto Allegre, Recife, Salvador and Sao Paolo with the opening game and the final both slated for the iconic Maracanã Stadium in Rio.",
-          "title": "RTÉ to screen every game at the 2027 Women's World Cup"
+          "context": "Down's Charlie Smyth and Wicklow's Dan Whelan made history by becoming the first Irish players to face each other in an NFL game - and the bragging rights went the way of Whelan and the Green Bay Packers after a 33-20 win at New Orleans Saints.",
+          "title": "Irish pair Smyth and Whelan make NFL history"
         },
         {
           "ga": "imreoirí",
           "en": "players",
-          "context": "United looked like they may be unable to fulfil Saturday’s fixture against Coventry having been trapped at their Carrington training ground as protesters clad in black attempted to prevent the players leaving despite a plea from Pochettino.",
-          "title": "Pochettino hails Old Trafford's 'amazing' connection"
+          "context": "Down's Charlie Smyth and Wicklow's Dan Whelan made history by becoming the first Irish players to face each other in an NFL game - and the bragging rights went the way of Whelan and the Green Bay Packers after a 33-20 win at New Orleans Saints.",
+          "title": "Irish pair Smyth and Whelan make NFL history"
         },
         {
           "ga": "bua",
           "en": "victory",
-          "context": "The police helped the team coach finally get away after several aborted attempts and the 3pm kick-off finally got under way 97 minutes late, with the game ending in a much-needed 3-1 victory for struggling United.",
-          "title": "Pochettino hails Old Trafford's 'amazing' connection"
+          "context": "Indeed Madden, along with a youthful Dromintee, inflicted championship defeats on the Rangers but they bounced back to win the title and after a dramatic victory over Gowna, an excellent showing against Edendork and Sunday's fine performance against Scotstown, they were back on top in Ulster too.",
+          "title": "McConville: Cross had to come through dark places"
         },
         {
           "ga": "cluiche ceannais",
@@ -159,8 +159,8 @@
         {
           "ga": "foireann",
           "en": "team",
-          "context": "The police helped the team coach finally get away after several aborted attempts and the 3pm kick-off finally got under way 97 minutes late, with the game ending in a much-needed 3-1 victory for struggling United.",
-          "title": "Pochettino hails Old Trafford's 'amazing' connection"
+          "context": "\"In team meetings, up on that TV right there, we'd be showing a clip and (Ward) would just pause it, be like, 'Maz, stop!",
+          "title": "Ireland's Sheva stands still to move forward"
         },
         {
           "ga": "cumann",
@@ -183,8 +183,8 @@
         {
           "ga": "cúl",
           "en": "goal",
-          "context": "It was always going to be tough for John Cotter's side and Ebrima Tunkara's goal in the fourth minute was enough to see Spain through.",
-          "title": "Ireland frustrate Spain but bow out of U17 World Cup"
+          "context": "Isco gave Betis hope with a goal in the 39th minute as they trailed 2-1 at the interval at the Metropolitano Stadium, but 10 minutes into the second half they led 4-2 with Abde Ezzalzouli, Cucho Hernandez and Nelson Deossa.",
+          "title": "Late, late Troy show saves Betis in 11-goal thriller"
         },
         {
           "ga": "peil",
@@ -205,16 +205,16 @@
           "title": "Katie and Denise: Two great Irish journeys intertwined"
         },
         {
+          "ga": "craobh",
+          "en": "championship",
+          "context": "Indeed Madden, along with a youthful Dromintee, inflicted championship defeats on the Rangers but they bounced back to win the title and after a dramatic victory over Gowna, an excellent showing against Edendork and Sunday's fine performance against Scotstown, they were back on top in Ulster too.",
+          "title": "McConville: Cross had to come through dark places"
+        },
+        {
           "ga": "gortú",
           "en": "injury",
           "context": "They beat Poland twice in qualifying last April and Ward justifiably believes her team has since improved, albeit the loss of Chloe Mustaki to an ACL injury is undeniably a blow.",
           "title": "Preview: Girls in Green step into Gdansk's icy cauldron"
-        },
-        {
-          "ga": "craobh",
-          "en": "championship",
-          "context": "Alex Dunne won the feature race of the Qatar Grand Prix in Formula 2 to take the overall championship lead ahead of the season finale.",
-          "title": "Dunne wins in Qatar to take championship lead"
         },
         {
           "ga": "feachtas",
@@ -225,14 +225,14 @@
         {
           "ga": "bhuaigh",
           "en": "won",
-          "context": "The Shamrocks entered their 16th Leinster final having won 12 of their previous 15.",
-          "title": "Ballyhale driven on by final loss pain - Aylward"
+          "context": "But Trump held his nerve to wrap up his sixth 'triple crown' title, and his third at the Barbican venue, having won his first as an up-and-coming 22-year-old himself in 2011.",
+          "title": "Trump beats Wu to clinch his third UK Championship title"
         },
         {
           "ga": "contae",
           "en": "county",
-          "context": "In a different world, Laura Hayes could have the Los Angeles Olympics on her mind rather than the challenge of retaining the All-Ireland title with Cork, and attempting to propel St Catherine's to county success.",
-          "title": "Hayes happy to realise camogie rather than Olympic dreams"
+          "context": "Shane Lennon's side were by no means red-hot favourites to emerge from their own county, with Clann Eireann, in particular, holders Madden and Killeavy gaining plenty of traction.",
+          "title": "McConville: Cross had to come through dark places"
         },
         {
           "ga": "idirnáisiúnta",
@@ -243,14 +243,14 @@
         {
           "ga": "buaiteoir",
           "en": "winner",
-          "context": "The English World Cup winner brings an incredible track record in rugby with her to the role, and was capped 34 times by the Red Roses, winning the World Cup in 1994 before embarking on her coaching career.",
-          "title": "Leinster name Mather as new women's team head coach"
+          "context": "With four minutes remaining, Parrott finished neatly after doing very well to stay onside and with 99 minutes on the clock, Ezzalzouli scored a winner to cap off a La Liga classic.",
+          "title": "Late, late Troy show saves Betis in 11-goal thriller"
         },
         {
-          "ga": "teideal",
-          "en": "title",
-          "context": "18:10 \"I would've handed both awards back for one Leinster title.\"",
-          "title": "Wexford hero Forde talks toughest opponent and career"
+          "ga": "scór",
+          "en": "score",
+          "context": "The most important thing though was the score line.",
+          "title": "Ireland v Poland: All You Need to Know"
         }
       ]
     },
@@ -295,16 +295,16 @@
           "title": "France braces for more unrest amid fresh protests"
         },
         {
+          "ga": "síocháin",
+          "en": "peace",
+          "context": "\"When we speak on any level about (peace) negotiations or about how to do or how to stop or who didn't stop, or who can mediate.",
+          "title": "Russia aiming to 'destroy financial markets' - Zelensky"
+        },
+        {
           "ga": "breitheamh",
           "en": "judge",
           "context": "In a decision in an Amagasaki court on 1 December, presiding judge Yasushiro Kurachi ordered the city to accept the pair's marriage certificate.",
           "title": "Japan court recognises overseas same-sex marriage"
-        },
-        {
-          "ga": "síocháin",
-          "en": "peace",
-          "context": "Pyongyang's diplomatic goal is to \"expand and develop foreign relations under the ideals of independence, peace and friendship on the principle of defending the national sovereignty and security\", Mr Kim said, according to the official Korean Central News Agency.",
-          "title": "Kim highlights 'sovereignty' in ties after Trump no-show"
         },
         {
           "ga": "aslonnú",
@@ -387,20 +387,20 @@
         {
           "ga": "ceol",
           "en": "music",
-          "context": "The anniversary year comes 60 years after Project 67, a festival established by a group of artists featuring plays, readings, music and rallies addressing censorship in theatre and visual arts.",
-          "title": "Project Arts Centre marks 60 years with anniversary programme"
+          "context": "Working entirely through post and Zoom, we created a scent that was distributed alongside the music to carers across Ireland.",
+          "title": "The art of scent - Erin Quinn on memory, emotion and connection"
         },
         {
           "ga": "fás",
           "en": "growth",
-          "context": "The latest AIB Ireland Services Business Activity Index recorded a seventh successive month of expansion for the sector, with growth at its fastest in three months.",
-          "title": "Growth in services sector accelerated in November - AIB"
+          "context": "\"We think 23/5 is one step that helps further that trend and keeps that growth going.\"",
+          "title": "Wall Street never sleeps: US stocks begin 23-hour trading"
         },
         {
           "ga": "comhlacht",
           "en": "company",
-          "context": "The company did not respond to a request for comment seeking clarity on its decision to have all of them report to Huang, who is preparing to face congressional hearings after his turbulent departure and return.",
-          "title": "Nvidia puts new compliance chief under CEO Huang"
+          "context": "Nvidia shares slid 1%, extending losses after the company said it would delay its 10-Q filing, causing its shares to slump on Friday.",
+          "title": "Wall Street never sleeps: US stocks begin 23-hour trading"
         },
         {
           "ga": "billiún",
@@ -411,8 +411,8 @@
         {
           "ga": "margadh",
           "en": "market",
-          "context": "This is coming as the gap between regular consumers and the luxury market is getting bigger and bigger.",
-          "title": "Nothing Compares: The growth of luxury brand dupes"
+          "context": "The move is meant to help investors react more quickly to news that breaks outside US market hours, though many on Wall Street remain sceptical it will gain traction.",
+          "title": "Wall Street never sleeps: US stocks begin 23-hour trading"
         },
         {
           "ga": "praghsanna",
@@ -435,8 +435,8 @@
         {
           "ga": "ealaín",
           "en": "art",
-          "context": "Dublin's Project Arts Centre is to mark its 60th anniversary with a year-long programme of events celebrating six decades of contemporary art, performance and experimental work.",
-          "title": "Project Arts Centre marks 60 years with anniversary programme"
+          "context": "Award‑winning Irish‑Canadian multidisciplinary artist Erin Quinn talks about her creative journey from fine art photography to perfumery, and how she uses scent as a creative tool.",
+          "title": "The art of scent - Erin Quinn on memory, emotion and connection"
         },
         {
           "ga": "méadú",
@@ -453,8 +453,8 @@
         {
           "ga": "scéal",
           "en": "story",
-          "context": "Take the Claddagh ring, for example: to a historian, such as myself, it is a piece of jewellery that has quite an uncertain origin story, courtesy of the myth and folklore attached to it.",
-          "title": "The history of Irish iconography and how it became fashionable"
+          "context": "Settle in with an original short story from Emily Hourican, browse a host of giveaways and competitions, including a chance to win a stay at Dublin's Marker Hotel, and tackle the ever-popular Big GAA Quiz with lots of prizes up for grabs.",
+          "title": "The Christmas RTÉ Guide 2026 has dropped"
         },
         {
           "ga": "gnó",
@@ -477,14 +477,20 @@
         {
           "ga": "bia",
           "en": "food",
-          "context": "She talks to Janice Butler about making brave decisions and falling back in love with food.",
-          "title": "Clodagh McKenna on how she prepares for Christmas"
+          "context": "Every December, the double issue becomes a staple of Irish households thanks to the all-important two-week TV and radio listings (from 19 December - 1 January), 14-day Christmas TV and movie planners, exclusive celebrity interviews, Christmas food recipes, fashion, puzzles, competitions and plenty more.",
+          "title": "The Christmas RTÉ Guide 2026 has dropped"
         },
         {
           "ga": "léiríonn",
           "en": "show",
           "context": "Mary is Missing is an Oscar-qualified Irish short film that features an ensemble of Irish intellectually disabled performers, including award-winning Irish actor and theatre maker Mark Smith – known for his semi-autobiographical one-man stage show Making a Mark – as well as Derek McSweeney, Eoghan Ashe, Ella-Jane Moore, Jackie O’Hagan, John Egan, Keith Foley, Maurice Coll, Neil Coffey, Teresa Flood, Wesley Fairbrother, Lucy Smith and Conor Begley.",
           "title": "Mescal to produce film starring 13 intellectually disabled actors"
+        },
+        {
+          "ga": "leabhair",
+          "en": "books",
+          "context": "His bestselling books include How to Catch a Star, Lost and Found, Here We Are and The Day the Crayons Quit, many of which topped lists and won major awards.",
+          "title": "The Christmas RTÉ Guide 2026 has dropped"
         },
         {
           "ga": "banc",
@@ -497,12 +503,6 @@
           "en": "theatre",
           "context": "The anniversary year comes 60 years after Project 67, a festival established by a group of artists featuring plays, readings, music and rallies addressing censorship in theatre and visual arts.",
           "title": "Project Arts Centre marks 60 years with anniversary programme"
-        },
-        {
-          "ga": "leabhair",
-          "en": "books",
-          "context": "That contribution is reflected in the performances, exhibitions, books and creative leadership that older people bring to communities across Ireland.",
-          "title": "Why creativity has no expiry date"
         }
       ]
     }

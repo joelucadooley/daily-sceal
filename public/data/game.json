@@ -1,94 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-06",
-  "from": "2026-12-05",
+  "date": "2026-12-07",
+  "from": "2026-12-06",
   "source": "auto",
-  "title": "URC returns as provinces aim to kickstart seasons",
-  "link": "https://www.rte.ie/sport/united-rugby-championship/2026/1204/1601742-urc-returns-as-provinces-aim-to-kickstart-seasons/",
+  "title": "Eisenkot faces deadline in bid to end Netanyahu era",
+  "link": "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/",
   "story": [
     [
-      "As weekends go, round six of the BKT United Rugby Championship isn't the most glamorous for the Irish provinces, but for Ulster, Connacht and Munster, it's one of the most ",
+      "Israel's ex-military chief Gadi Eisenkot, who is vying to unseat Prime Minister Benjamin Netanyahu, faces a deadline ",
       0,
-      " so far this season. After five weeks stewing on their poor starts to the ",
+      " to announce he has managed to form a new government or request another two weeks to try to do so. Mr Eisenkot, who said on Friday that he was working to form as broad a coalition as possible, was tapped to form a government after the 27 October ",
       1,
-      ", a nine-week run of consecutive games will give us a real indication as to where these three stand, as we turn towards the pointy end of the season. Between them, the three provinces combined for just three wins from a combined 15 ",
+      " in which neither he and his allies nor Mr Netanyahu and his partners won a clear majority. If he fails to form a government ",
       2,
-      ", Connacht recording two victories, Munster winning one, and Ulster yet to get off the mark, languishing 11th, 12th and 15th respectively. With all three still ",
+      ", Mr Eisenkot can request a 14-day extension from President Isaac Herzog. Mr Eisenkot has said that if he is not successful in forming a broad ruling coalition in the 120-seat Knesset, he will swear in an ",
       3,
-      " a bonus-point win of the play-off spots, there is no sense of panic just yet, but these teams all clashing with each other across December and January, maximising their return from the next two URC rounds has become vital. While there's a round of Champions and Challenge Cup games next ",
+      " minority government that would replace Mr Netanyahu's nationalist-religious cabinet and then work to expand it. If that fails too, Mr Eisenkot said he will call ",
       4,
-      ", the two URC weekends before Christmas represent a huge opportunity to climb the table before the Interpros come into focus."
+      " elections."
     ]
   ],
   "questions": [
     {
-      "before": "… provinces, but for Ulster, Connacht and Munster, it's one of the most ",
-      "after": " so far this season.",
-      "irish": "tábhachtach",
-      "english": "important",
-      "ga": "tábhachtach",
-      "en": "important",
+      "before": "… who is vying to unseat Prime Minister Benjamin Netanyahu, faces a deadline ",
+      "after": " to announce he has managed to form a new government or request …",
+      "irish": "anocht",
+      "english": "tonight",
+      "ga": "anocht",
+      "en": "tonight",
       "options": [
-        "tuaisceart",
-        "taispeántas",
-        "d'fhoilsigh",
-        "tábhachtach"
+        "cumann",
+        "sraith",
+        "anocht",
+        "siopaí"
       ]
     },
     {
-      "before": "After five weeks stewing on their poor starts to the ",
-      "after": ", a nine-week run of consecutive games will give us a real …",
-      "irish": "feachtas",
-      "english": "campaign",
-      "ga": "feachtas",
-      "en": "campaign",
+      "before": "… as possible, was tapped to form a government after the 27 October ",
+      "after": " in which neither he and his allies nor Mr Netanyahu and his …",
+      "irish": "toghchán",
+      "english": "election",
+      "ga": "toghchán",
+      "en": "election",
       "options": [
-        "feachtas",
-        "tearmann",
-        "toghchán",
-        "réiteoir"
+        "timpiste",
+        "léiríonn",
+        "oscailte",
+        "toghchán"
       ]
     },
     {
-      "before": "… the three provinces combined for just three wins from a combined 15 ",
-      "after": ", Connacht recording two victories, Munster winning one, and Ulster yet to …",
-      "irish": "cluichí",
-      "english": "games",
-      "ga": "cluichí",
-      "en": "games",
+      "before": "If he fails to form a government ",
+      "after": ", Mr Eisenkot can request a 14-day extension from President Isaac Herzog.",
+      "irish": "inniu",
+      "english": "today",
+      "ga": "inniu",
+      "en": "today",
       "options": [
-        "árachas",
-        "cluichí",
-        "airgead",
-        "rabhadh"
+        "stair",
+        "inniu",
+        "alcól",
+        "duais"
       ]
     },
     {
-      "before": "With all three still ",
-      "after": " a bonus-point win of the play-off spots, there is no sense of …",
-      "irish": "laistigh de",
-      "english": "within",
-      "ga": "laistigh de",
-      "en": "within",
+      "before": "… broad ruling coalition in the 120-seat Knesset, he will swear in an ",
+      "after": " minority government that would replace Mr Netanyahu's nationalist-religious cabinet and then work …",
+      "irish": "éigeandáil",
+      "english": "emergency",
+      "ga": "éigeandáil",
+      "en": "emergency",
       "options": [
-        "laistigh de",
-        "buille talún",
-        "tuairim phoiblí",
-        "aoi onóra"
+        "scoileanna",
+        "tionscadal",
+        "éigeandáil",
+        "polaitiúil"
       ]
     },
     {
-      "before": "While there's a round of Champions and Challenge Cup games next ",
-      "after": ", the two URC weekends before Christmas represent a huge opportunity to …",
-      "irish": "seachtain",
-      "english": "week",
-      "ga": "seachtain",
-      "en": "week",
+      "before": "If that fails too, Mr Eisenkot said he will call ",
+      "after": " elections.",
+      "irish": "nua",
+      "english": "new",
+      "ga": "nua",
+      "en": "new",
       "options": [
-        "seachtain",
-        "seirbhísí",
-        "fuinneamh",
-        "uachtarán"
+        "ceol",
+        "nua",
+        "fás",
+        "beag"
       ]
     }
   ]
