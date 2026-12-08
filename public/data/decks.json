@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T08:38:00.225Z",
-  "days": 190,
+  "generated": "2026-12-08T08:31:34.377Z",
+  "days": 191,
   "decks": [
     {
       "id": "eire",
@@ -15,14 +15,14 @@
         {
           "ga": "aire",
           "en": "minister",
-          "context": "The minister remains in the eye of a political storm as she fights to retain her position.",
-          "title": "Minister to address claims of treatment list interference"
+          "context": "After a lengthy meeting last night, Government leaders look to have agreed to support the embattled minister in today's vote.",
+          "title": "Minister for Health faces confidence motion in Dáil"
         },
         {
           "ga": "oibrithe",
           "en": "workers",
-          "context": "The Northern Secretary has repeatedly said there is sufficient funding and warned that a failure to agree a budget could soon lead to public sector workers not being paid.",
-          "title": "NI leaders to meet Burnham over Stormont budget stalemate"
+          "context": "Mr Burke's plans stop short of some opposition calls for a greater period of leave in the event of a miscarriage, with the Labour Party looking to give workers up to 20 days of paid leave to recover from a miscarriage and up to ten days off for IVF treatment.",
+          "title": "Paid leave for early miscarriage to be provided next year"
         },
         {
           "ga": "reachtaíocht",
@@ -51,20 +51,20 @@
         {
           "ga": "páistí",
           "en": "children",
-          "context": "Tánaiste and Minister for Finance Simon Harris has written to financial service providers telling them that the focus of financial education programmes in schools must be on educating children, not on marketing or selling financial products.",
-          "title": "Banks told not to engage in marketing in schools"
+          "context": "The report found that children want technology platforms and policymakers to introduce stronger age-appropriate protections, greater transparency around online content, as well as more control over feeds and recommendations.",
+          "title": "Report finds young people want safer online spaces"
+        },
+        {
+          "ga": "daoine óga",
+          "en": "young people",
+          "context": "Many young people do not always feel able to trust or control what they encounter online and do not always seek support when something goes wrong, according to new research from Barnardos.",
+          "title": "Report finds young people want safer online spaces"
         },
         {
           "ga": "ceardchumainn",
           "en": "unions",
           "context": "Plans for a public sector strike tomorrow have been suspended after trade unions agreed a new draft pay deal with the Government.",
           "title": "Public sector strike suspended as unions agree pay deal"
-        },
-        {
-          "ga": "daoine óga",
-          "en": "young people",
-          "context": "\"When a financial service provider comes into a classroom, the purpose must be to educate young people about money, not to market or sell financial products or services,\" Mr Harris said.",
-          "title": "Banks told not to engage in marketing in schools"
         },
         {
           "ga": "scéim",
@@ -79,22 +79,28 @@
           "title": "Gazans granted study visas on appeal due in Ireland"
         },
         {
+          "ga": "scoileanna",
+          "en": "schools",
+          "context": "State ICT funding due to primary, post primary and special schools, as well as grants for maintenance works at primary level will be released to schools this month, after Minister for Education Hildegarde Naughton brings a memo to the Cabinet on the matter.",
+          "title": "Schools to receive ICT and maintenance grants"
+        },
+        {
           "ga": "iarratas",
           "en": "application",
           "context": "Little Vista, a Dublin-based childcare management software operator that describes itself as an \"all-in-one\" childcare management application, informed affected organisations of the breach, that it said resulted in unauthorised access to data.",
           "title": "Possible data breach at Dublin crèche software provider"
         },
         {
-          "ga": "scoileanna",
-          "en": "schools",
-          "context": "Tánaiste and Minister for Finance Simon Harris has written to financial service providers telling them that the focus of financial education programmes in schools must be on educating children, not on marketing or selling financial products.",
-          "title": "Banks told not to engage in marketing in schools"
-        },
-        {
           "ga": "urlabhraí",
           "en": "spokesperson",
           "context": "A spokesperson for the minister said they cannot comment on individual patient cases but they added that elected representatives very often make representations on behalf of people to obtain an update on treatment.",
           "title": "Minister to address claims of treatment list interference"
+        },
+        {
+          "ga": "cóireáil",
+          "en": "treatment",
+          "context": "Mr Burke's plans stop short of some opposition calls for a greater period of leave in the event of a miscarriage, with the Labour Party looking to give workers up to 20 days of paid leave to recover from a miscarriage and up to ten days off for IVF treatment.",
+          "title": "Paid leave for early miscarriage to be provided next year"
         },
         {
           "ga": "rabhadh",
@@ -107,12 +113,6 @@
           "en": "families",
           "context": "The overseas aid charity was set up to help farmers and low-income families in developing countries through donations of dairy cattle, goats and other animals.",
           "title": "Two held over alleged financial irregularities at Bóthar"
-        },
-        {
-          "ga": "cóireáil",
-          "en": "treatment",
-          "context": "Minister for Health Jennifer Carroll MacNeill faces further questions today about new allegations that she contacted former HSE chief Bernard Gloster to have an individual reinstated on a treatment list.",
-          "title": "Minister to address claims of treatment list interference"
         },
         {
           "ga": "othair",
@@ -135,8 +135,8 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "Down's Charlie Smyth and Wicklow's Dan Whelan made history by becoming the first Irish players to face each other in an NFL game - and the bragging rights went the way of Whelan and the Green Bay Packers after a 33-20 win at New Orleans Saints.",
-          "title": "Irish pair Smyth and Whelan make NFL history"
+          "context": "Leinster's sole game at the Laya Arena came back in October as they eased to a 29-5 victory over Cardiff and Keenan is eager for a return to home soil.",
+          "title": "Keenan ready for Christmas home comforts with Leinster"
         },
         {
           "ga": "imreoirí",
@@ -147,8 +147,8 @@
         {
           "ga": "bua",
           "en": "victory",
-          "context": "Indeed Madden, along with a youthful Dromintee, inflicted championship defeats on the Rangers but they bounced back to win the title and after a dramatic victory over Gowna, an excellent showing against Edendork and Sunday's fine performance against Scotstown, they were back on top in Ulster too.",
-          "title": "McConville: Cross had to come through dark places"
+          "context": "Ireland secured their place at the 2027 World Cup with a famous play-off victory over Poland in front of more than 50,000 supporters at the Aviva Stadium.",
+          "title": "Missing Ireland's last World Cup spurred Stapleton on"
         },
         {
           "ga": "cluiche ceannais",
@@ -159,14 +159,14 @@
         {
           "ga": "foireann",
           "en": "team",
-          "context": "\"In team meetings, up on that TV right there, we'd be showing a clip and (Ward) would just pause it, be like, 'Maz, stop!",
-          "title": "Ireland's Sheva stands still to move forward"
+          "context": "Carla Ward will be in place to see who Ireland get and what her team needs to focus on in the build-up.",
+          "title": "A look at Ireland's potential World Cup opponents"
         },
         {
           "ga": "cumann",
           "en": "club",
-          "context": "A club statement released at 2.09pm read: \"Due to unforeseen circumstances, today’s kick-off is delayed.",
-          "title": "Manchester United v Coventry delayed after protest"
+          "context": "Holders Manchester City will begin the defence of the last trophy Pep Guardiola won with the club away to League Two Exeter.",
+          "title": "Man United drawn away at Chelsea in FA Cup"
         },
         {
           "ga": "bainisteoir",
@@ -177,8 +177,8 @@
         {
           "ga": "curaidh",
           "en": "champions",
-          "context": "Following their dramatic extra-time triumph at the expense of Cork's Aghada last weekend, the Monaghan and Ulster champions will lock horns with Kilmacud Crokes in what promises to be a compelling battle at Croke Park.",
-          "title": "Courtney hoping to break Croke Park duck against Crokes"
+          "context": "They'll also have gone up against top opposition in the run up to the tournament with a Nations League group that includes world champions Spain, Norway and Switzerland.",
+          "title": "A look at Ireland's potential World Cup opponents"
         },
         {
           "ga": "cúl",
@@ -219,8 +219,8 @@
         {
           "ga": "feachtas",
           "en": "campaign",
-          "context": "After five weeks stewing on their poor starts to the campaign, a nine-week run of consecutive games will give us a real indication as to where these three stand, as we turn towards the pointy end of the season.",
-          "title": "URC returns as provinces aim to kickstart seasons"
+          "context": "Stapleton was on the fringes of the Ireland set-up during the last World Cup qualifying campaign and missed out on both the Scotland play-off and the tournament in Australia and New Zealand.",
+          "title": "Missing Ireland's last World Cup spurred Stapleton on"
         },
         {
           "ga": "bhuaigh",
@@ -237,8 +237,8 @@
         {
           "ga": "idirnáisiúnta",
           "en": "international",
-          "context": "I haven't really got to race on the international stage, so I just wanted to go out there and have a bit of fun.",
-          "title": "Walshe and Shortt make World finals in Beijing"
+          "context": "Leinster have been on the road a load of late but with four of their next five match being played at home, the Ireland international is looking forward to performing in front of his own fans.",
+          "title": "Keenan ready for Christmas home comforts with Leinster"
         },
         {
           "ga": "buaiteoir",
@@ -325,16 +325,16 @@
           "title": "Key ally throws doubt on Israeli Eisenkot's bid for power"
         },
         {
-          "ga": "inimirce",
-          "en": "immigration",
-          "context": "Mr Trump compared Mr Miller, an immigration hardliner, favourably to Vice President JD Vance and Secretary of State Marco Rubio, who stood behind them on the podium.",
-          "title": "Trump proposes Miller as a presidential candidate in 2028"
-        },
-        {
           "ga": "tonn teasa",
           "en": "heatwave",
           "context": "France is bracing for its fourth major heatwave of the year, as soaring temperatures and tinder-dry conditions add to pressure on crews battling a giant wildfire near Bordeaux.",
           "title": "Bordeaux braced for heatwave as wildfire battle continues"
+        },
+        {
+          "ga": "inimirce",
+          "en": "immigration",
+          "context": "Mr Trump compared Mr Miller, an immigration hardliner, favourably to Vice President JD Vance and Secretary of State Marco Rubio, who stood behind them on the podium.",
+          "title": "Trump proposes Miller as a presidential candidate in 2028"
         },
         {
           "ga": "dlí",
@@ -355,12 +355,6 @@
           "title": "US passes sanctions bill targeting Russia"
         },
         {
-          "ga": "mionlach",
-          "en": "minority",
-          "context": "A key ally of Israeli prime ministerial hopeful Gadi Eisenkot threw doubt on his bid to unseat Benjamin Netanyahu by ruling out a minority government reliant on the largest Israeli-Arab party.",
-          "title": "Key ally throws doubt on Israeli Eisenkot's bid for power"
-        },
-        {
           "ga": "ollscoil",
           "en": "university",
           "context": "A growing number of public school districts, college and university campuses announced they were suspending classes today, or shifting to online-only instruction for the day.",
@@ -377,6 +371,12 @@
           "en": "birthday",
           "context": "Mr White's UFC staged a bloody cage fight on the White House South Lawn on Mr Trump's 80th birthday in June, and he appeared on stage with Mr Trump during his re-election victory speech in 2024.",
           "title": "Trump 'only kidding' over press role offer to UFC boss"
+        },
+        {
+          "ga": "eitiltí",
+          "en": "flights",
+          "context": "Some 2,100 flights nationwide were cancelled and 9,400 were delayed yesterday, according to aviation data site FlightAware.",
+          "title": "US air travel set to normalise after days of disruption"
         }
       ]
     },
@@ -405,14 +405,14 @@
         {
           "ga": "billiún",
           "en": "billion",
-          "context": "Almost €1.5 billion in such lending was advanced to firms in the three months, down 5.7% year-on-year.",
-          "title": "Amount borrowed through invoice financing fell in Q2"
+          "context": "The proposals will not mention any country, but implicitly focus on China, which has a trade surplus with the EU of over €1 billion ($1.1 billion) per day and is the object of the vast majority of EU trade investigations.",
+          "title": "EU plans to curb reliance on China for critical supplies"
         },
         {
           "ga": "margadh",
           "en": "market",
-          "context": "The move is meant to help investors react more quickly to news that breaks outside US market hours, though many on Wall Street remain sceptical it will gain traction.",
-          "title": "Wall Street never sleeps: US stocks begin 23-hour trading"
+          "context": "France and Germany said in a joint paper in October that \"systemic and persistent market distortions\" called for urgent EU action and said the bloc needed to step up action in fields where dependencies were being or could be weaponised.",
+          "title": "EU plans to curb reliance on China for critical supplies"
         },
         {
           "ga": "praghsanna",
@@ -423,8 +423,8 @@
         {
           "ga": "scannán",
           "en": "film",
-          "context": "Zooming in from his home in London, he’s sitting in front of a poster of the classic Boy’s Own film, The Great Escape (no chance of that Patrick!) and recalling how his own two boys, Milo (10) and James (8) were able to attend last year’s show and see their 'da’ do this Toy Show thing.",
-          "title": "Patrick Kielty answers Irish kids' questions about the Toy Show"
+          "context": "The film stars a predominantly Irish cast including Daryl McCormack, Lola Petticrew and Anthony Boyle, all of whom were at the awards ceremony, dressed to the nines.",
+          "title": "Irish stars walk red carpet at British Independent Film Awards"
         },
         {
           "ga": "brabús",
@@ -445,16 +445,16 @@
           "title": "Growth in services sector accelerated in November - AIB"
         },
         {
+          "ga": "scéal",
+          "en": "story",
+          "context": "It was a particularly exciting night for Irish filmmaking talent as I See Buildings Fall Like Lightning, Clio Bernard's story of five friends from a working class community in Birmingham - with a script written by Irish playwright Enda Walsh - nabbed the prize for Best British Independent Film.",
+          "title": "Irish stars walk red carpet at British Independent Film Awards"
+        },
+        {
           "ga": "féile",
           "en": "festival",
           "context": "When Juan Trippe, the then President of Pan American Airlines, first suggested the idea of an Irish nationwide tourism festival based on the 1951 ‘Festival of Britain’, the idea was embraced the Irish government, together with Bord Fáilte Eireann (the Irish Tourist Board).",
           "title": "How Irish tweed and Avoca Mills influenced couturier Schiaparelli"
-        },
-        {
-          "ga": "scéal",
-          "en": "story",
-          "context": "Settle in with an original short story from Emily Hourican, browse a host of giveaways and competitions, including a chance to win a stay at Dublin's Marker Hotel, and tackle the ever-popular Big GAA Quiz with lots of prizes up for grabs.",
-          "title": "The Christmas RTÉ Guide 2026 has dropped"
         },
         {
           "ga": "gnó",

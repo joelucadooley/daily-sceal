@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T08:37:59.978Z",
+  "generated": "2026-12-08T08:31:34.210Z",
   "words": [
     {
       "ga": "cumas",
@@ -2585,10 +2585,6 @@
     }
   ],
   "days": {
-    "2026-12-06": {
-      "ga": "costas",
-      "en": "cost"
-    },
     "2026-12-07": {
       "ga": "ioncam",
       "en": "income"
@@ -2596,6 +2592,10 @@
     "2026-12-08": {
       "ga": "sábháilte",
       "en": "safe"
+    },
+    "2026-12-09": {
+      "ga": "otharcharr",
+      "en": "ambulance"
     }
   }
 }
