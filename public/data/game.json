@@ -1,96 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-08",
-  "from": "2026-12-07",
-  "source": "post",
-  "title": "Wall Street never sleeps: US stocks begin 23-hour trading",
-  "link": "https://www.rte.ie/news/business/2026/1207/1601914-23-hour-trade/",
+  "date": "2026-12-09",
+  "from": "2026-12-08",
+  "source": "auto",
+  "title": "Minister for Health faces confidence motion in Dáil",
+  "link": "https://www.rte.ie/news/2026/1208/1602076-ireland-politics/",
   "story": [
     [
-      "Wall Street never sleeps: US ",
+      "The Minister for Health is expected to win a confidence motion which will be debated and voted on in the Dáil later. Jennifer Carroll MacNeill has been in the eye of a political ",
       0,
-      " begin 23-hour ",
-      1
-    ],
-    [
-      "US stocks opened for their first 23-hour ",
+      " for more than a fortnight after a ",
+      1,
+      " of controversies. After a lengthy ",
       2,
-      " today in Asia, ushering in a new era of round-the-clock trading in the world's biggest stock markets. The move is meant to help ",
+      " last night, Government leaders look to have agreed to support the embattled minister in today's vote. The coalition is expected to have 92 votes to draw on compared to the Opposition's 79. However, such is the unease ",
       3,
-      " react more quickly to news that breaks outside US market hours, though many on Wall Street remain sceptical it will gain traction. Market participants say the ",
+      " some Fianna Fáil TDs that the prospect of someone breaking ranks is not being entirely discounted. The Dáil schedule has been altered to allow the ",
       4,
-      " from 16 hours a day previously, including pre- and post-market sessions, is likely to herald a global shift towards always-on, 24/7 stock trading."
+      " to get under way just after 2pm as the Government seeks to draw a line under the many issues in which the minister has become embroiled in."
     ]
   ],
   "questions": [
     {
-      "before": "Wall Street never sleeps: US ",
-      "after": " begin 23-hour trading",
-      "irish": "stoic",
-      "english": "stocks",
-      "ga": "stoic",
-      "en": "stocks",
+      "before": "Jennifer Carroll MacNeill has been in the eye of a political ",
+      "after": " for more than a fortnight after a series of controversies.",
+      "irish": "stoirm",
+      "english": "storm",
+      "ga": "stoirm",
+      "en": "storm",
       "options": [
-        "fómhar",
-        "stoic",
-        "dúnta",
-        "féile"
+        "áitiúil",
+        "costas",
+        "tithe",
+        "stoirm"
       ]
     },
     {
-      "before": "Wall Street never sleeps: US stocks begin 23-hour ",
-      "after": "",
-      "irish": "trádáil",
-      "english": "trading",
-      "ga": "trádáil",
-      "en": "trading",
+      "before": "… eye of a political storm for more than a fortnight after a ",
+      "after": " of controversies.",
+      "irish": "sraith",
+      "english": "series",
+      "ga": "sraith",
+      "en": "series",
       "options": [
-        "trádáil",
-        "cluichí",
-        "teanga",
-        "áitiúil"
+        "aimsir",
+        "sraith",
+        "daonra",
+        "soilse"
       ]
     },
     {
-      "before": "US stocks opened for their first 23-hour ",
-      "after": " today in Asia, ushering in a new era of round-the-clock trading in …",
-      "irish": "seisiún",
-      "english": "session",
-      "ga": "seisiún",
-      "en": "session",
+      "before": "After a lengthy ",
+      "after": " last night, Government leaders look to have agreed to support the embattled …",
+      "irish": "cruinniú",
+      "english": "meeting",
+      "ga": "cruinniú",
+      "en": "meeting",
       "options": [
-        "captaen",
-        "eitleán",
-        "rabhadh",
-        "seisiún"
-      ]
-    },
-    {
-      "before": "The move is meant to help ",
-      "after": " react more quickly to news that breaks outside US market hours, though …",
-      "irish": "infheisteoirí",
-      "english": "investors",
-      "ga": "infheisteoirí",
-      "en": "investors",
-      "options": [
-        "dífhostaíocht",
-        "gníomhaireacht",
-        "infheisteoirí",
-        "ceardchumann"
-      ]
-    },
-    {
-      "before": "Market participants say the ",
-      "after": " from 16 hours a day previously, including pre- and post-market sessions, is …",
-      "irish": "leathnú",
-      "english": "expansion",
-      "ga": "leathnú",
-      "en": "expansion",
-      "options": [
-        "leathnú",
+        "cruinniú",
+        "bliantúil",
         "amárach",
-        "crainn",
-        "torthaí"
+        "stáisiún"
+      ]
+    },
+    {
+      "before": "However, such is the unease ",
+      "after": " some Fianna Fáil TDs that the prospect of someone breaking ranks is …",
+      "irish": "i measc",
+      "english": "among",
+      "ga": "i measc",
+      "en": "among",
+      "options": [
+        "amárach",
+        "go gairid",
+        "cathair",
+        "i measc"
+      ]
+    },
+    {
+      "before": "The Dáil schedule has been altered to allow the ",
+      "after": " to get under way just after 2pm as the Government seeks to …",
+      "irish": "díospóireacht",
+      "english": "debate",
+      "ga": "díospóireacht",
+      "en": "debate",
+      "options": [
+        "réasúnaíocht",
+        "gníomhaireacht",
+        "díospóireacht",
+        "bainisteoir"
       ]
     }
   ]

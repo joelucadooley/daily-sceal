@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-12-09",
+  "from": "2026-12-08",
+  "source": "auto",
+  "title": "Minister for Health faces confidence motion in Dáil",
+  "link": "https://www.rte.ie/news/2026/1208/1602076-ireland-politics/",
+  "story": [
+    [
+      "The Minister for Health is expected to win a confidence motion which will be debated and voted on in the Dáil later. Jennifer Carroll MacNeill has been in the eye of a political ",
+      0,
+      " for more than a fortnight after a ",
+      1,
+      " of controversies. After a lengthy ",
+      2,
+      " last night, Government leaders look to have agreed to support the embattled minister in today's vote. The coalition is expected to have 92 votes to draw on compared to the Opposition's 79. However, such is the unease ",
+      3,
+      " some Fianna Fáil TDs that the prospect of someone breaking ranks is not being entirely discounted. The Dáil schedule has been altered to allow the ",
+      4,
+      " to get under way just after 2pm as the Government seeks to draw a line under the many issues in which the minister has become embroiled in."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Jennifer Carroll MacNeill has been in the eye of a political ",
+      "after": " for more than a fortnight after a series of controversies.",
+      "irish": "stoirm",
+      "english": "storm",
+      "ga": "stoirm",
+      "en": "storm",
+      "options": [
+        "áitiúil",
+        "costas",
+        "tithe",
+        "stoirm"
+      ]
+    },
+    {
+      "before": "… eye of a political storm for more than a fortnight after a ",
+      "after": " of controversies.",
+      "irish": "sraith",
+      "english": "series",
+      "ga": "sraith",
+      "en": "series",
+      "options": [
+        "aimsir",
+        "sraith",
+        "daonra",
+        "soilse"
+      ]
+    },
+    {
+      "before": "After a lengthy ",
+      "after": " last night, Government leaders look to have agreed to support the embattled …",
+      "irish": "cruinniú",
+      "english": "meeting",
+      "ga": "cruinniú",
+      "en": "meeting",
+      "options": [
+        "cruinniú",
+        "bliantúil",
+        "amárach",
+        "stáisiún"
+      ]
+    },
+    {
+      "before": "However, such is the unease ",
+      "after": " some Fianna Fáil TDs that the prospect of someone breaking ranks is …",
+      "irish": "i measc",
+      "english": "among",
+      "ga": "i measc",
+      "en": "among",
+      "options": [
+        "amárach",
+        "go gairid",
+        "cathair",
+        "i measc"
+      ]
+    },
+    {
+      "before": "The Dáil schedule has been altered to allow the ",
+      "after": " to get under way just after 2pm as the Government seeks to …",
+      "irish": "díospóireacht",
+      "english": "debate",
+      "ga": "díospóireacht",
+      "en": "debate",
+      "options": [
+        "réasúnaíocht",
+        "gníomhaireacht",
+        "díospóireacht",
+        "bainisteoir"
+      ]
+    }
+  ]
+}

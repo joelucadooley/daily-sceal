@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T08:31:34.377Z",
-  "days": 191,
+  "generated": "2026-12-09T08:31:34.574Z",
+  "days": 192,
   "decks": [
     {
       "id": "eire",
@@ -43,16 +43,16 @@
           "title": "Traffic restrictions set to ramp up ahead of EU meetings"
         },
         {
+          "ga": "páistí",
+          "en": "children",
+          "context": "Accidental transfer from the skin to others, especially children, can lead to Peripheral Precocious Puberty, which means there are signs of early puberty because of the exposure to external oestrogen.",
+          "title": "Warnings over accidental exposure of HRT to children"
+        },
+        {
           "ga": "dlíthiúil",
           "en": "legal",
           "context": "At the time, HSI - which is heavily reliant on State funding - said this followed a substantial liability relating to the defence of a longstanding legal action.",
           "title": "Around 40 jobs to go as HSI set to be liquidated"
-        },
-        {
-          "ga": "páistí",
-          "en": "children",
-          "context": "The report found that children want technology platforms and policymakers to introduce stronger age-appropriate protections, greater transparency around online content, as well as more control over feeds and recommendations.",
-          "title": "Report finds young people want safer online spaces"
         },
         {
           "ga": "daoine óga",
@@ -67,6 +67,12 @@
           "title": "Public sector strike suspended as unions agree pay deal"
         },
         {
+          "ga": "scoileanna",
+          "en": "schools",
+          "context": "More than 40% of children in some mainstream primary schools require special education provision, according to the findings of a landmark longitudinal study, which has been examining how children are faring in their schools.",
+          "title": "Over 40% in some primary schools need special education"
+        },
+        {
           "ga": "scéim",
           "en": "scheme",
           "context": "The IHREC said the government failed to provide a clear rationale for the six-month eligibility threshold, despite concerns being raised during the development of the scheme.",
@@ -77,12 +83,6 @@
           "en": "students",
           "context": "The first of more than 50 students from Gaza, who were granted Irish study visas last week on appeal following High Court proceedings, are due to arrive in Ireland this morning.",
           "title": "Gazans granted study visas on appeal due in Ireland"
-        },
-        {
-          "ga": "scoileanna",
-          "en": "schools",
-          "context": "State ICT funding due to primary, post primary and special schools, as well as grants for maintenance works at primary level will be released to schools this month, after Minister for Education Hildegarde Naughton brings a memo to the Cabinet on the matter.",
-          "title": "Schools to receive ICT and maintenance grants"
         },
         {
           "ga": "iarratas",
@@ -109,22 +109,22 @@
           "title": "Status Yellow fog warning in place for 14 counties"
         },
         {
+          "ga": "othair",
+          "en": "patients",
+          "context": "The Health Products Regulatory Authority (HPRA) has issued guidance to doctors to advise patients on the safe use of HRT sprays and gels, following \"recent national reports of unintentional secondary exposure\".",
+          "title": "Warnings over accidental exposure of HRT to children"
+        },
+        {
           "ga": "teaghlaigh",
           "en": "families",
           "context": "The overseas aid charity was set up to help farmers and low-income families in developing countries through donations of dairy cattle, goats and other animals.",
           "title": "Two held over alleged financial irregularities at Bóthar"
         },
         {
-          "ga": "othair",
-          "en": "patients",
-          "context": "To admirers, she is a reforming minister, refusing to bow to vested interests in the health service in a drive to get the best outcomes for patients while demanding efficiencies.",
-          "title": "Another week of political turmoil awaits health minister"
-        },
-        {
-          "ga": "agóid",
-          "en": "protest",
-          "context": "The Opposition protest followed a decision to conclude the Triple Lock committee stage process this week.",
-          "title": "Opposition stage Dáil walkout over Triple Lock debate"
+          "ga": "deisceart",
+          "en": "south",
+          "context": "Dry with some sunny spells but patches of light rain or drizzle will develop in the south and east of the country with highest temperature ranging from 5C to 10C.",
+          "title": "Status Yellow fog warning in place for 14 counties"
         }
       ]
     },
@@ -135,8 +135,8 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "Leinster's sole game at the Laya Arena came back in October as they eased to a 29-5 victory over Cardiff and Keenan is eager for a return to home soil.",
-          "title": "Keenan ready for Christmas home comforts with Leinster"
+          "context": "Describing Ireland's qualification for a second World Cup finals as \"momentous\", Lizzie Kent, head of women & girls' football at the FAI, hopes the knockout effect can help to grow the domestic game even more.",
+          "title": "World Cup qualification and enhancing the domestic space"
         },
         {
           "ga": "imreoirí",
@@ -189,8 +189,8 @@
         {
           "ga": "peil",
           "en": "football",
-          "context": "If the football is not good, we aren’t playing well, we have to give everything.\"",
-          "title": "United's Shaw questions his team-mates after another loss"
+          "context": "Describing Ireland's qualification for a second World Cup finals as \"momentous\", Lizzie Kent, head of women & girls' football at the FAI, hopes the knockout effect can help to grow the domestic game even more.",
+          "title": "World Cup qualification and enhancing the domestic space"
         },
         {
           "ga": "sraith",
@@ -219,8 +219,8 @@
         {
           "ga": "feachtas",
           "en": "campaign",
-          "context": "Stapleton was on the fringes of the Ireland set-up during the last World Cup qualifying campaign and missed out on both the Scotland play-off and the tournament in Australia and New Zealand.",
-          "title": "Missing Ireland's last World Cup spurred Stapleton on"
+          "context": "Protest organisers RetroReds1878 warned that Saturday \"is not the end of this campaign\" but in the build-up to Tuesday’s match posted on X that \"there are no protests planned at Carrington today\".",
+          "title": "Pochettino: Utd will adapt as needed following protests"
         },
         {
           "ga": "bhuaigh",
@@ -237,8 +237,8 @@
         {
           "ga": "idirnáisiúnta",
           "en": "international",
-          "context": "Leinster have been on the road a load of late but with four of their next five match being played at home, the Ireland international is looking forward to performing in front of his own fans.",
-          "title": "Keenan ready for Christmas home comforts with Leinster"
+          "context": "Involved in football at all levels from grassroots to League of Ireland and on to international level where she spent four years as assistant coach of the women's U-19 national side, Kent assumed her current role at the start of the year.",
+          "title": "World Cup qualification and enhancing the domestic space"
         },
         {
           "ga": "buaiteoir",
@@ -283,16 +283,16 @@
           "title": "Spaniards vote in national election dominated by housing"
         },
         {
+          "ga": "póilíní",
+          "en": "police",
+          "context": "British police have charged a British-Iranian man after he allegedly spied on foreign ministry staff for Iran.",
+          "title": "UK police charge man with spying for Iran"
+        },
+        {
           "ga": "reifreann",
           "en": "referendum",
           "context": "British Prime Minister Andy Burnham came under criticism in August when he told the media in Belfast that a referendum on a United Ireland was \"off the table\".",
           "title": "Neal to table resolution on US role in United Ireland"
-        },
-        {
-          "ga": "póilíní",
-          "en": "police",
-          "context": "France will deploy a 70,000-strong police presence to contain expected unrest in the latest nationwide protests.",
-          "title": "France braces for more unrest amid fresh protests"
         },
         {
           "ga": "síocháin",
@@ -457,12 +457,6 @@
           "title": "How Irish tweed and Avoca Mills influenced couturier Schiaparelli"
         },
         {
-          "ga": "gnó",
-          "en": "business",
-          "context": "It also serves as the main fundraiser for the BFC Foundation, which supports the British fashion industry through its focus on education, grant-giving, and business mentoring.",
-          "title": "Irish stars dazzle at the British Fashion Awards 2026"
-        },
-        {
           "ga": "costais",
           "en": "costs",
           "context": "\"Without calling for strict parity at all costs, we are far from where we should be.\"",
@@ -471,8 +465,14 @@
         {
           "ga": "le chéile",
           "en": "together",
-          "context": "I love the way words, images, colour and composition can come together to transform a space and create a connection with the people who encounter it.",
-          "title": "This is Art! Judge Holly Pereira on making a splash as an artist"
+          "context": "She said: \"After more than 20 years, a lot of love, and plenty of growing up together, Carey and I have decided to end our marriage.",
+          "title": "Pink announces end of marriage to Carey Hart"
+        },
+        {
+          "ga": "gnó",
+          "en": "business",
+          "context": "It also serves as the main fundraiser for the BFC Foundation, which supports the British fashion industry through its focus on education, grant-giving, and business mentoring.",
+          "title": "Irish stars dazzle at the British Fashion Awards 2026"
         },
         {
           "ga": "bia",
@@ -487,16 +487,16 @@
           "title": "Mescal to produce film starring 13 intellectually disabled actors"
         },
         {
+          "ga": "banc",
+          "en": "bank",
+          "context": "The bank said the increases of up to 0.5% will give customers a higher return when they open a new Fixed Term Deposit or reinvest at maturity.",
+          "title": "AIB increases Fixed Term Deposit by up to 0.5%"
+        },
+        {
           "ga": "leabhair",
           "en": "books",
           "context": "His bestselling books include How to Catch a Star, Lost and Found, Here We Are and The Day the Crayons Quit, many of which topped lists and won major awards.",
           "title": "The Christmas RTÉ Guide 2026 has dropped"
-        },
-        {
-          "ga": "banc",
-          "en": "bank",
-          "context": "Economists expect the US central bank to raise interest rates next Wednesday.",
-          "title": "US job growth likely slowed in November"
         },
         {
           "ga": "amharclann",
