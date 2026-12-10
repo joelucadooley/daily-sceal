@@ -1,0 +1,97 @@
+{
+  "v": 1,
+  "date": "2026-12-10",
+  "from": "2026-12-09",
+  "source": "post",
+  "title": "Shoppers reminded of drone regulations ahead of Christmas",
+  "link": "https://www.rte.ie/news/2026/1209/1602213-drones-christmas/",
+  "story": [
+    [
+      0,
+      " reminded of drone ",
+      1,
+      " ahead of Christmas"
+    ],
+    [
+      "Christmas shoppers planning to buy ",
+      2,
+      " as gifts are being reminded of the ",
+      3,
+      " and regulations governing their use. The Irish Aviation Authority (IAA) is highlighting that drone operator ",
+      4,
+      " is required for drones weighing 250g or more, or for drones weighing under 250g if they are equipped with a camera or sensor, the exception being toy drones."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "",
+      "after": " reminded of drone regulations ahead of Christmas",
+      "irish": "Siopadóirí",
+      "english": "Shoppers",
+      "ga": "siopadóirí",
+      "en": "shoppers",
+      "options": [
+        "Deartháir",
+        "Tuaisceart",
+        "Iarratais",
+        "Siopadóirí"
+      ]
+    },
+    {
+      "before": "Shoppers reminded of drone ",
+      "after": " ahead of Christmas",
+      "irish": "rialacháin",
+      "english": "regulations",
+      "ga": "rialacháin",
+      "en": "regulations",
+      "options": [
+        "cainteanna",
+        "dheimhnigh",
+        "daonlathas",
+        "rialacháin"
+      ]
+    },
+    {
+      "before": "Christmas shoppers planning to buy ",
+      "after": " as gifts are being reminded of the rules and regulations governing their …",
+      "irish": "dróin",
+      "english": "drones",
+      "ga": "dróin",
+      "en": "drones",
+      "options": [
+        "tithe",
+        "iníon",
+        "feirm",
+        "dróin"
+      ]
+    },
+    {
+      "before": "… shoppers planning to buy drones as gifts are being reminded of the ",
+      "after": " and regulations governing their use.",
+      "irish": "rialacha",
+      "english": "rules",
+      "ga": "rialacha",
+      "en": "rules",
+      "options": [
+        "leabhair",
+        "píolóta",
+        "rialacha",
+        "iarratas"
+      ]
+    },
+    {
+      "before": "The Irish Aviation Authority (IAA) is highlighting that drone operator ",
+      "after": " is required for drones weighing 250g or more, or for drones weighing …",
+      "irish": "clárú",
+      "english": "registration",
+      "ga": "clárú",
+      "en": "registration",
+      "options": [
+        "clárú",
+        "alcól",
+        "roinn",
+        "cósta"
+      ]
+    }
+  ]
+}

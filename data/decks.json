@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T08:31:34.574Z",
-  "days": 192,
+  "generated": "2026-12-10T08:38:53.650Z",
+  "days": 193,
   "decks": [
     {
       "id": "eire",
@@ -9,14 +9,8 @@
         {
           "ga": "pá",
           "en": "pay",
-          "context": "Plans for a public sector strike tomorrow have been suspended after trade unions agreed a new draft pay deal with the Government.",
-          "title": "Public sector strike suspended as unions agree pay deal"
-        },
-        {
-          "ga": "aire",
-          "en": "minister",
-          "context": "After a lengthy meeting last night, Government leaders look to have agreed to support the embattled minister in today's vote.",
-          "title": "Minister for Health faces confidence motion in Dáil"
+          "context": "INTO General Secretary John Boyle said the provision of pay certainty until March 2029 was very important to his members.",
+          "title": "Two more unions vote to accept new public sector pay deal"
         },
         {
           "ga": "oibrithe",
@@ -25,10 +19,16 @@
           "title": "Paid leave for early miscarriage to be provided next year"
         },
         {
+          "ga": "aire",
+          "en": "minister",
+          "context": "After a lengthy meeting last night, Government leaders look to have agreed to support the embattled minister in today's vote.",
+          "title": "Minister for Health faces confidence motion in Dáil"
+        },
+        {
           "ga": "reachtaíocht",
           "en": "legislation",
-          "context": "The Defence Committee's consideration of the legislation is continuing tonight, where Defence Minister Helen McEntee accused the Chairperson Rose Conway Walsh of failing to be impartial.",
-          "title": "Opposition stage Dáil walkout over Triple Lock debate"
+          "context": "The Dáil has passed legislation which will end the requirement for UN approval for peacekeeping missions.",
+          "title": "Dáil passes legislation to remove Triple Lock"
         },
         {
           "ga": "ospidéal",
@@ -57,8 +57,8 @@
         {
           "ga": "daoine óga",
           "en": "young people",
-          "context": "Many young people do not always feel able to trust or control what they encounter online and do not always seek support when something goes wrong, according to new research from Barnardos.",
-          "title": "Report finds young people want safer online spaces"
+          "context": "The reforms are intended to support public health, particularly the protection of young people, while ensuring a more consistent approach across the EU Single Market.",
+          "title": "EU ministers to discuss tax on vapes, nicotine products"
         },
         {
           "ga": "ceardchumainn",
@@ -69,20 +69,20 @@
         {
           "ga": "scoileanna",
           "en": "schools",
-          "context": "More than 40% of children in some mainstream primary schools require special education provision, according to the findings of a landmark longitudinal study, which has been examining how children are faring in their schools.",
-          "title": "Over 40% in some primary schools need special education"
+          "context": "He warned however, that funding for schools and special education was a significant issue for INTO members.",
+          "title": "Two more unions vote to accept new public sector pay deal"
+        },
+        {
+          "ga": "mic léinn",
+          "en": "students",
+          "context": "They will also criticise a lack of rigour in the redesigning of senior cycle education Maths education experts are expected to express concern that a current draft maths curriculum is likely to exacerbate inequity, and lead to a further decline in mathematical standards among students.",
+          "title": "Maths education experts seek pause on LC changes"
         },
         {
           "ga": "scéim",
           "en": "scheme",
           "context": "The IHREC said the government failed to provide a clear rationale for the six-month eligibility threshold, despite concerns being raised during the development of the scheme.",
           "title": "Govt must remove 'unfair' 180-day rule on redress - IHREC"
-        },
-        {
-          "ga": "mic léinn",
-          "en": "students",
-          "context": "The first of more than 50 students from Gaza, who were granted Irish study visas last week on appeal following High Court proceedings, are due to arrive in Ireland this morning.",
-          "title": "Gazans granted study visas on appeal due in Ireland"
         },
         {
           "ga": "iarratas",
@@ -121,10 +121,10 @@
           "title": "Two held over alleged financial irregularities at Bóthar"
         },
         {
-          "ga": "deisceart",
-          "en": "south",
-          "context": "Dry with some sunny spells but patches of light rain or drizzle will develop in the south and east of the country with highest temperature ranging from 5C to 10C.",
-          "title": "Status Yellow fog warning in place for 14 counties"
+          "ga": "múinteoirí",
+          "en": "teachers",
+          "context": "Maths and science teachers and academics will call for a pause to the development of a new Leaving Certificate Maths curriculum when they address an Oireachtas committee this morning.",
+          "title": "Maths education experts seek pause on LC changes"
         }
       ]
     },
@@ -135,8 +135,8 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "Describing Ireland's qualification for a second World Cup finals as \"momentous\", Lizzie Kent, head of women & girls' football at the FAI, hopes the knockout effect can help to grow the domestic game even more.",
-          "title": "World Cup qualification and enhancing the domestic space"
+          "context": "\"We deserved to win the game but you have to finish it, you have to get the result.",
+          "title": "Liverpool's Porto defeat 'difficult to accept' for Iraola"
         },
         {
           "ga": "imreoirí",
@@ -147,32 +147,32 @@
         {
           "ga": "bua",
           "en": "victory",
-          "context": "Ireland secured their place at the 2027 World Cup with a famous play-off victory over Poland in front of more than 50,000 supporters at the Aviva Stadium.",
-          "title": "Missing Ireland's last World Cup spurred Stapleton on"
+          "context": "Liverpool's 2-1 Champions League defeat at home to Porto was difficult to accept for head coach Andoni Iraola but he admitted their failure to take their chances was instrumental in the Portuguese side’s first victory on English soil.",
+          "title": "Liverpool's Porto defeat 'difficult to accept' for Iraola"
         },
         {
           "ga": "cluiche ceannais",
           "en": "final",
-          "context": "The tournament takes place from 24 June to 25 July 2027 in eight host cities – Rio de Janeiro, Belo Horizonte, Brasilia, Fortaleza, Porto Allegre, Recife, Salvador and Sao Paolo with the opening game and the final both slated for the iconic Maracanã Stadium in Rio.",
-          "title": "RTÉ to screen every game at the 2027 Women's World Cup"
+          "context": "Tasked with taking on the six-in-a-row seeking side in their own backyard for a place in the final, most neutrals expected the hosts to progress to another decider.",
+          "title": "Crokes looking for final push to seal memorable journey"
         },
         {
           "ga": "foireann",
           "en": "team",
-          "context": "Carla Ward will be in place to see who Ireland get and what her team needs to focus on in the build-up.",
-          "title": "A look at Ireland's potential World Cup opponents"
+          "context": "Pepe’s shot deflected in off the unfortunate Trey Nyoni with 10 minutes to go before Borja Sainz’s goal provoked wild celebrations among the Porto team, officials and fans – some of whom were reduced to tears – as, after 25 visits to these shores, they finally left with a win having lost the last six in a row.",
+          "title": "Late Liverpool collapse lets Porto take all three points"
         },
         {
           "ga": "cumann",
           "en": "club",
-          "context": "Holders Manchester City will begin the defence of the last trophy Pep Guardiola won with the club away to League Two Exeter.",
-          "title": "Man United drawn away at Chelsea in FA Cup"
+          "context": "While the Antrim champions are set for their first-ever appearance in the senior decider – indeed it would represent a maiden All-Ireland for the club should they prevail with the hurlers having lost all five finals they have played in - this is normal business resumed for the Galway club.",
+          "title": "Renewed hunger driving Sarsfields' latest All-Ireland bid"
         },
         {
           "ga": "bainisteoir",
           "en": "manager",
-          "context": "Ballyhale manager Mark Aylward said that the pain of last year's Leinster final loss to St Martin's was a key driving force behind their dominant provincial final win over Shelmaliers at Croke Park on Saturday.",
-          "title": "Ballyhale driven on by final loss pain - Aylward"
+          "context": "Republic of Ireland midfielder Jamie Finn has said she is eagerly anticipating next year's FIFA Women's World Cup in Brazil, having been omitted from the squad last time out by former manager Vera Pauw.",
+          "title": "Finn motivated by chance to finally stake World Cup claim"
         },
         {
           "ga": "curaidh",
@@ -183,8 +183,8 @@
         {
           "ga": "cúl",
           "en": "goal",
-          "context": "Isco gave Betis hope with a goal in the 39th minute as they trailed 2-1 at the interval at the Metropolitano Stadium, but 10 minutes into the second half they led 4-2 with Abde Ezzalzouli, Cucho Hernandez and Nelson Deossa.",
-          "title": "Late, late Troy show saves Betis in 11-goal thriller"
+          "context": "Clonberne fought back into the contest, but Niamh Cotter’s 44th-minute goal proved crucial.",
+          "title": "Crokes looking for final push to seal memorable journey"
         },
         {
           "ga": "peil",
@@ -201,14 +201,14 @@
         {
           "ga": "captaen",
           "en": "captain",
-          "context": "\"It was during the inter-provincials when I was representing Leinster and she was with Munster,\" the Republic of Ireland captain said ahead of this evening's World Cup play-off second leg against Poland.",
-          "title": "Katie and Denise: Two great Irish journeys intertwined"
+          "context": "Even when the pair were introduced they failed to improve the situation and some questionable defending – captain Virgil van Dijk was given the night off with the visit of Leeds to come – proved calamitous.",
+          "title": "Late Liverpool collapse lets Porto take all three points"
         },
         {
           "ga": "craobh",
           "en": "championship",
-          "context": "Indeed Madden, along with a youthful Dromintee, inflicted championship defeats on the Rangers but they bounced back to win the title and after a dramatic victory over Gowna, an excellent showing against Edendork and Sunday's fine performance against Scotstown, they were back on top in Ulster too.",
-          "title": "McConville: Cross had to come through dark places"
+          "context": "Since then, they are unbeaten in the Leinster championship, with the recent victory over Longford Slashers sealing a provincial five-in-a-row.",
+          "title": "Crokes looking for final push to seal memorable journey"
         },
         {
           "ga": "gortú",
@@ -219,20 +219,20 @@
         {
           "ga": "feachtas",
           "en": "campaign",
-          "context": "Protest organisers RetroReds1878 warned that Saturday \"is not the end of this campaign\" but in the build-up to Tuesday’s match posted on X that \"there are no protests planned at Carrington today\".",
-          "title": "Pochettino: Utd will adapt as needed following protests"
+          "context": "Mikel Arteta said Arsenal's horror 4-2 defeat to Real Madrid which leaves their Champions League campaign hanging in the balance was \"impossible to imagine\".",
+          "title": "Arteta reeling after Arsenal's Real reality check"
+        },
+        {
+          "ga": "contae",
+          "en": "county",
+          "context": "A little over four years ago, they took down Thomas Davis at Parnell Park to secure a first ever county title.",
+          "title": "Crokes looking for final push to seal memorable journey"
         },
         {
           "ga": "bhuaigh",
           "en": "won",
           "context": "But Trump held his nerve to wrap up his sixth 'triple crown' title, and his third at the Barbican venue, having won his first as an up-and-coming 22-year-old himself in 2011.",
           "title": "Trump beats Wu to clinch his third UK Championship title"
-        },
-        {
-          "ga": "contae",
-          "en": "county",
-          "context": "Shane Lennon's side were by no means red-hot favourites to emerge from their own county, with Clann Eireann, in particular, holders Madden and Killeavy gaining plenty of traction.",
-          "title": "McConville: Cross had to come through dark places"
         },
         {
           "ga": "idirnáisiúnta",
@@ -243,8 +243,8 @@
         {
           "ga": "buaiteoir",
           "en": "winner",
-          "context": "With four minutes remaining, Parrott finished neatly after doing very well to stay onside and with 99 minutes on the clock, Ezzalzouli scored a winner to cap off a La Liga classic.",
-          "title": "Late, late Troy show saves Betis in 11-goal thriller"
+          "context": "But defensive lapses saw Pepe’s shot deflect in off Trey Nyoni with 10 minutes to go before Borja Sainz’s landmark winner.",
+          "title": "Liverpool's Porto defeat 'difficult to accept' for Iraola"
         },
         {
           "ga": "scór",
@@ -267,8 +267,8 @@
         {
           "ga": "parlaimint",
           "en": "parliament",
-          "context": "Mr Eisenkot's Yashar party and his allies in the so-called 'Change Bloc' of left, centrist and right-wing factions command 47 seats in parliament.",
-          "title": "Eisenkot faces deadline in bid to end Netanyahu era"
+          "context": "The Israeli parliament is scheduled to convene this afternoon to approve a government put forward by Mr Eisenkot, who has enough votes to win, barring last-minute defections and has already named a cabinet.",
+          "title": "Eisenkot on course to become Israel's prime minister"
         },
         {
           "ga": "sos cogaidh",
@@ -321,8 +321,8 @@
         {
           "ga": "aire",
           "en": "minister",
-          "context": "Naftali Bennett, a right-wing former prime minister who controls a critical seven seats, said yesterday he would not back an Eisenkot government if its only way to top Netanyahu's bloc was through outside support of the largest of the two parties of Israel's Arab minority.",
-          "title": "Key ally throws doubt on Israeli Eisenkot's bid for power"
+          "context": "Former army chief Gadi Eisenkot looks on course to become Israel's prime minister, ending the long, divisive tenure of Benjamin Netanyahu after weeks of coalition building.",
+          "title": "Eisenkot on course to become Israel's prime minister"
         },
         {
           "ga": "tonn teasa",
@@ -335,6 +335,12 @@
           "en": "immigration",
           "context": "Mr Trump compared Mr Miller, an immigration hardliner, favourably to Vice President JD Vance and Secretary of State Marco Rubio, who stood behind them on the podium.",
           "title": "Trump proposes Miller as a presidential candidate in 2028"
+        },
+        {
+          "ga": "mionlach",
+          "en": "minority",
+          "context": "After inconclusive elections on 27 October, Mr Eisenkot cobbled together a diverse coalition that ranges from left to right, includes secular and ultra-Orthodox Jews and enjoys outside support from Israel's Arab minority.",
+          "title": "Eisenkot on course to become Israel's prime minister"
         },
         {
           "ga": "dlí",
@@ -371,12 +377,6 @@
           "en": "birthday",
           "context": "Mr White's UFC staged a bloody cage fight on the White House South Lawn on Mr Trump's 80th birthday in June, and he appeared on stage with Mr Trump during his re-election victory speech in 2024.",
           "title": "Trump 'only kidding' over press role offer to UFC boss"
-        },
-        {
-          "ga": "eitiltí",
-          "en": "flights",
-          "context": "Some 2,100 flights nationwide were cancelled and 9,400 were delayed yesterday, according to aviation data site FlightAware.",
-          "title": "US air travel set to normalise after days of disruption"
         }
       ]
     },
@@ -387,8 +387,8 @@
         {
           "ga": "ceol",
           "en": "music",
-          "context": "Working entirely through post and Zoom, we created a scent that was distributed alongside the music to carers across Ireland.",
-          "title": "The art of scent - Erin Quinn on memory, emotion and connection"
+          "context": "From being named among the original 2FM Rising acts in 2018 to topping the Irish and UK album charts with their fifth studio album, Dopamine Chamber, in October, Fontaines D.C. have become one of Ireland’s biggest international music success stories.",
+          "title": "RTÉ 2FM to host Fontaines D.C. takeover"
         },
         {
           "ga": "fás",
@@ -403,15 +403,15 @@
           "title": "Wall Street never sleeps: US stocks begin 23-hour trading"
         },
         {
+          "ga": "margadh",
+          "en": "market",
+          "context": "In the 13 December Tang on Abbey Street will be transformed into a Christmas market celebrating some of the most fabulous independent Irish producers and sellers in the city.",
+          "title": "Things to do in Dublin this weekend (December 11-13)"
+        },
+        {
           "ga": "billiún",
           "en": "billion",
           "context": "The proposals will not mention any country, but implicitly focus on China, which has a trade surplus with the EU of over €1 billion ($1.1 billion) per day and is the object of the vast majority of EU trade investigations.",
-          "title": "EU plans to curb reliance on China for critical supplies"
-        },
-        {
-          "ga": "margadh",
-          "en": "market",
-          "context": "France and Germany said in a joint paper in October that \"systemic and persistent market distortions\" called for urgent EU action and said the bloc needed to step up action in fields where dependencies were being or could be weaponised.",
           "title": "EU plans to curb reliance on China for critical supplies"
         },
         {
@@ -423,8 +423,8 @@
         {
           "ga": "scannán",
           "en": "film",
-          "context": "The film stars a predominantly Irish cast including Daryl McCormack, Lola Petticrew and Anthony Boyle, all of whom were at the awards ceremony, dressed to the nines.",
-          "title": "Irish stars walk red carpet at British Independent Film Awards"
+          "context": "Throughout 2026, support was provided to an extensive range of literary and film festivals, art and photography exhibitions and cultural experiences spanning theatre, literature, visual arts, opera, dance, film, music and Irish-language arts.",
+          "title": "RTÉ Supporting the Arts celebrates record year"
         },
         {
           "ga": "brabús",
@@ -435,8 +435,8 @@
         {
           "ga": "ealaín",
           "en": "art",
-          "context": "Award‑winning Irish‑Canadian multidisciplinary artist Erin Quinn talks about her creative journey from fine art photography to perfumery, and how she uses scent as a creative tool.",
-          "title": "The art of scent - Erin Quinn on memory, emotion and connection"
+          "context": "Following a record busy year, the programme will finish on a high note, with 30 events receiving support throughout the month of December from seasonal Christmas concerts to theatre productions of festive favourites and a host of photography and art exhibitions.",
+          "title": "RTÉ Supporting the Arts celebrates record year"
         },
         {
           "ga": "méadú",
@@ -489,20 +489,20 @@
         {
           "ga": "banc",
           "en": "bank",
-          "context": "The bank said the increases of up to 0.5% will give customers a higher return when they open a new Fixed Term Deposit or reinvest at maturity.",
-          "title": "AIB increases Fixed Term Deposit by up to 0.5%"
+          "context": "The US central bank last night raised its rates range to between 4% and 4.25% as consumer inflation remained well above target.",
+          "title": "Fed raises rates, signals more increases in 2027"
+        },
+        {
+          "ga": "amharclann",
+          "en": "theatre",
+          "context": "Following a record busy year, the programme will finish on a high note, with 30 events receiving support throughout the month of December from seasonal Christmas concerts to theatre productions of festive favourites and a host of photography and art exhibitions.",
+          "title": "RTÉ Supporting the Arts celebrates record year"
         },
         {
           "ga": "leabhair",
           "en": "books",
           "context": "His bestselling books include How to Catch a Star, Lost and Found, Here We Are and The Day the Crayons Quit, many of which topped lists and won major awards.",
           "title": "The Christmas RTÉ Guide 2026 has dropped"
-        },
-        {
-          "ga": "amharclann",
-          "en": "theatre",
-          "context": "The anniversary year comes 60 years after Project 67, a festival established by a group of artists featuring plays, readings, music and rallies addressing censorship in theatre and visual arts.",
-          "title": "Project Arts Centre marks 60 years with anniversary programme"
         }
       ]
     }
