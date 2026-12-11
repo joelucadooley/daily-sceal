@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T08:38:53.435Z",
+  "generated": "2026-12-11T08:38:41.451Z",
   "words": [
     {
       "ga": "cumas",
@@ -2585,10 +2585,6 @@
     }
   ],
   "days": {
-    "2026-12-09": {
-      "ga": "otharcharr",
-      "en": "ambulance"
-    },
     "2026-12-10": {
       "ga": "dúirt",
       "en": "said"
@@ -2596,6 +2592,10 @@
     "2026-12-11": {
       "ga": "iasacht",
       "en": "loan"
+    },
+    "2026-12-12": {
+      "ga": "dochtúirí",
+      "en": "doctors"
     }
   }
 }

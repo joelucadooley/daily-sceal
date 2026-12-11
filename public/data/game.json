@@ -1,96 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-10",
-  "from": "2026-12-09",
+  "date": "2026-12-11",
+  "from": "2026-12-10",
   "source": "post",
-  "title": "Shoppers reminded of drone regulations ahead of Christmas",
-  "link": "https://www.rte.ie/news/2026/1209/1602213-drones-christmas/",
+  "title": "Three arrested after drugs worth €9m seized in Laois",
+  "link": "https://www.rte.ie/news/regional/2026/1209/1602298-laois-drugs-seizure/",
   "story": [
     [
+      "Three arrested after ",
       0,
-      " reminded of drone ",
-      1,
-      " ahead of Christmas"
+      " worth €9m seized in Laois"
     ],
     [
-      "Christmas shoppers planning to buy ",
+      "Three men have been arrested after almost €9 ",
+      1,
+      " worth of drugs was seized in Co Laois. Officers from the Garda National Drugs and Organised Crime Bureau, along with Revenue's Customs Service, found the drugs during a planned operation ",
       2,
-      " as gifts are being reminded of the ",
+      ". During the operation, 46kg of suspected ",
       3,
-      " and regulations governing their use. The Irish Aviation Authority (IAA) is highlighting that drone operator ",
+      " along with 309kg of suspected herbal cannabis, with a combined estimated value of over €8.9m, were found. It is understood the drugs were seized at a ",
       4,
-      " is required for drones weighing 250g or more, or for drones weighing under 250g if they are equipped with a camera or sensor, the exception being toy drones."
+      " in Vicarstown."
     ]
   ],
   "questions": [
     {
-      "before": "",
-      "after": " reminded of drone regulations ahead of Christmas",
-      "irish": "Siopadóirí",
-      "english": "Shoppers",
-      "ga": "siopadóirí",
-      "en": "shoppers",
+      "before": "Three arrested after ",
+      "after": " worth €9m seized in Laois",
+      "irish": "drugaí",
+      "english": "drugs",
+      "ga": "drugaí",
+      "en": "drugs",
       "options": [
-        "Deartháir",
-        "Tuaisceart",
-        "Iarratais",
-        "Siopadóirí"
+        "dlíthe",
+        "traein",
+        "drugaí",
+        "chaill"
       ]
     },
     {
-      "before": "Shoppers reminded of drone ",
-      "after": " ahead of Christmas",
-      "irish": "rialacháin",
-      "english": "regulations",
-      "ga": "rialacháin",
-      "en": "regulations",
+      "before": "Three men have been arrested after almost €9 ",
+      "after": " worth of drugs was seized in Co Laois.",
+      "irish": "milliún",
+      "english": "million",
+      "ga": "milliún",
+      "en": "million",
       "options": [
-        "cainteanna",
-        "dheimhnigh",
-        "daonlathas",
-        "rialacháin"
+        "tromlach",
+        "milliún",
+        "suirbhé",
+        "margadh"
       ]
     },
     {
-      "before": "Christmas shoppers planning to buy ",
-      "after": " as gifts are being reminded of the rules and regulations governing their …",
-      "irish": "dróin",
-      "english": "drones",
-      "ga": "dróin",
-      "en": "drones",
+      "before": "… along with Revenue's Customs Service, found the drugs during a planned operation ",
+      "after": ".",
+      "irish": "inné",
+      "english": "yesterday",
+      "ga": "inné",
+      "en": "yesterday",
       "options": [
-        "tithe",
-        "iníon",
-        "feirm",
-        "dróin"
+        "fear",
+        "meáin",
+        "gnó",
+        "inné"
       ]
     },
     {
-      "before": "… shoppers planning to buy drones as gifts are being reminded of the ",
-      "after": " and regulations governing their use.",
-      "irish": "rialacha",
-      "english": "rules",
-      "ga": "rialacha",
-      "en": "rules",
+      "before": "During the operation, 46kg of suspected ",
+      "after": " along with 309kg of suspected herbal cannabis, with a combined estimated value …",
+      "irish": "cócaon",
+      "english": "cocaine",
+      "ga": "cócaon",
+      "en": "cocaine",
       "options": [
-        "leabhair",
-        "píolóta",
-        "rialacha",
-        "iarratas"
+        "imeacht",
+        "cócaon",
+        "ealaín",
+        "domhan"
       ]
     },
     {
-      "before": "The Irish Aviation Authority (IAA) is highlighting that drone operator ",
-      "after": " is required for drones weighing 250g or more, or for drones weighing …",
-      "irish": "clárú",
-      "english": "registration",
-      "ga": "clárú",
-      "en": "registration",
+      "before": "It is understood the drugs were seized at a ",
+      "after": " in Vicarstown.",
+      "irish": "áitreabh",
+      "english": "premises",
+      "ga": "áitreabh",
+      "en": "premises",
       "options": [
-        "clárú",
-        "alcól",
-        "roinn",
-        "cósta"
+        "tiománaí",
+        "áitreabh",
+        "síocháin",
+        "saorphoc"
       ]
     }
   ]
