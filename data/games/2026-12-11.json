@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-12-11",
+  "from": "2026-12-10",
+  "source": "post",
+  "title": "Three arrested after drugs worth €9m seized in Laois",
+  "link": "https://www.rte.ie/news/regional/2026/1209/1602298-laois-drugs-seizure/",
+  "story": [
+    [
+      "Three arrested after ",
+      0,
+      " worth €9m seized in Laois"
+    ],
+    [
+      "Three men have been arrested after almost €9 ",
+      1,
+      " worth of drugs was seized in Co Laois. Officers from the Garda National Drugs and Organised Crime Bureau, along with Revenue's Customs Service, found the drugs during a planned operation ",
+      2,
+      ". During the operation, 46kg of suspected ",
+      3,
+      " along with 309kg of suspected herbal cannabis, with a combined estimated value of over €8.9m, were found. It is understood the drugs were seized at a ",
+      4,
+      " in Vicarstown."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Three arrested after ",
+      "after": " worth €9m seized in Laois",
+      "irish": "drugaí",
+      "english": "drugs",
+      "ga": "drugaí",
+      "en": "drugs",
+      "options": [
+        "dlíthe",
+        "traein",
+        "drugaí",
+        "chaill"
+      ]
+    },
+    {
+      "before": "Three men have been arrested after almost €9 ",
+      "after": " worth of drugs was seized in Co Laois.",
+      "irish": "milliún",
+      "english": "million",
+      "ga": "milliún",
+      "en": "million",
+      "options": [
+        "tromlach",
+        "milliún",
+        "suirbhé",
+        "margadh"
+      ]
+    },
+    {
+      "before": "… along with Revenue's Customs Service, found the drugs during a planned operation ",
+      "after": ".",
+      "irish": "inné",
+      "english": "yesterday",
+      "ga": "inné",
+      "en": "yesterday",
+      "options": [
+        "fear",
+        "meáin",
+        "gnó",
+        "inné"
+      ]
+    },
+    {
+      "before": "During the operation, 46kg of suspected ",
+      "after": " along with 309kg of suspected herbal cannabis, with a combined estimated value …",
+      "irish": "cócaon",
+      "english": "cocaine",
+      "ga": "cócaon",
+      "en": "cocaine",
+      "options": [
+        "imeacht",
+        "cócaon",
+        "ealaín",
+        "domhan"
+      ]
+    },
+    {
+      "before": "It is understood the drugs were seized at a ",
+      "after": " in Vicarstown.",
+      "irish": "áitreabh",
+      "english": "premises",
+      "ga": "áitreabh",
+      "en": "premises",
+      "options": [
+        "tiománaí",
+        "áitreabh",
+        "síocháin",
+        "saorphoc"
+      ]
+    }
+  ]
+}
