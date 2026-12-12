@@ -1,97 +1,96 @@
 {
   "v": 1,
-  "date": "2026-12-11",
-  "from": "2026-12-10",
+  "date": "2026-12-12",
+  "from": "2026-12-11",
   "source": "post",
-  "title": "Three arrested after drugs worth €9m seized in Laois",
-  "link": "https://www.rte.ie/news/regional/2026/1209/1602298-laois-drugs-seizure/",
+  "title": "Drones, darts, elephants: Tiger evades capture in India",
+  "link": "https://www.rte.ie/news/world/2026/1211/1602554-runaway-tiger-india/",
   "story": [
     [
-      "Three arrested after ",
       0,
-      " worth €9m seized in Laois"
+      ", darts, elephants: Tiger evades capture in India"
     ],
     [
-      "Three men have been arrested after almost €9 ",
+      "A ",
       1,
-      " worth of drugs was seized in Co Laois. Officers from the Garda National Drugs and Organised Crime Bureau, along with Revenue's Customs Service, found the drugs during a planned operation ",
+      " that escaped from an Indian zoo dodged pursuers today even after being hit by a tranquiliser dart, as officials doubled down on a massive search operation that has gripped the nation. It has been almost a ",
       2,
-      ". During the operation, 46kg of suspected ",
+      " since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna Zoological Park in Tamil Nadu state in southern India. ",
       3,
-      " along with 309kg of suspected herbal cannabis, with a combined estimated value of over €8.9m, were found. It is understood the drugs were seized at a ",
+      " have deployed thermal-imaging drones, surveillance cameras, sniffer dogs and baited cages - with no success so far. Chief Conservator of Forests K. Rajkumar said ",
       4,
-      " in Vicarstown."
+      " that there was an attempt to tranquilise the animal."
     ]
   ],
   "questions": [
     {
-      "before": "Three arrested after ",
-      "after": " worth €9m seized in Laois",
-      "irish": "drugaí",
-      "english": "drugs",
-      "ga": "drugaí",
-      "en": "drugs",
+      "before": "",
+      "after": ", darts, elephants: Tiger evades capture in India",
+      "irish": "Dróin",
+      "english": "Drones",
+      "ga": "dróin",
+      "en": "drones",
       "options": [
-        "dlíthe",
-        "traein",
-        "drugaí",
-        "chaill"
+        "Uisce",
+        "Cósta",
+        "Dróin",
+        "Maith"
       ]
     },
     {
-      "before": "Three men have been arrested after almost €9 ",
-      "after": " worth of drugs was seized in Co Laois.",
-      "irish": "milliún",
-      "english": "million",
-      "ga": "milliún",
-      "en": "million",
+      "before": "A ",
+      "after": " that escaped from an Indian zoo dodged pursuers today even after being …",
+      "irish": "tíogar",
+      "english": "tiger",
+      "ga": "tíogar",
+      "en": "tiger",
       "options": [
-        "tromlach",
-        "milliún",
-        "suirbhé",
-        "margadh"
-      ]
-    },
-    {
-      "before": "… along with Revenue's Customs Service, found the drugs during a planned operation ",
-      "after": ".",
-      "irish": "inné",
-      "english": "yesterday",
-      "ga": "inné",
-      "en": "yesterday",
-      "options": [
-        "fear",
         "meáin",
-        "gnó",
-        "inné"
+        "drugaí",
+        "aimsir",
+        "tíogar"
       ]
     },
     {
-      "before": "During the operation, 46kg of suspected ",
-      "after": " along with 309kg of suspected herbal cannabis, with a combined estimated value …",
-      "irish": "cócaon",
-      "english": "cocaine",
-      "ga": "cócaon",
-      "en": "cocaine",
+      "before": "It has been almost a ",
+      "after": " since the 12-year-old male tiger known as T37 broke out of its …",
+      "irish": "seachtain",
+      "english": "week",
+      "ga": "seachtain",
+      "en": "week",
       "options": [
-        "imeacht",
-        "cócaon",
-        "ealaín",
-        "domhan"
+        "ceannaire",
+        "achomharc",
+        "seachtain",
+        "reifreann"
       ]
     },
     {
-      "before": "It is understood the drugs were seized at a ",
-      "after": " in Vicarstown.",
-      "irish": "áitreabh",
-      "english": "premises",
-      "ga": "áitreabh",
-      "en": "premises",
+      "before": "",
+      "after": " have deployed thermal-imaging drones, surveillance cameras, sniffer dogs and baited cages - …",
+      "irish": "Údaráis",
+      "english": "Authorities",
+      "ga": "údaráis",
+      "en": "authorities",
       "options": [
-        "tiománaí",
-        "áitreabh",
-        "síocháin",
-        "saorphoc"
+        "Rialtas",
+        "Deontas",
+        "Trádáil",
+        "Údaráis"
+      ]
+    },
+    {
+      "before": "Rajkumar said ",
+      "after": " that there was an attempt to tranquilise the animal.",
+      "irish": "inniu",
+      "english": "today",
+      "ga": "inniu",
+      "en": "today",
+      "options": [
+        "inniu",
+        "obair",
+        "siopa",
+        "eitilt"
       ]
     }
   ]
