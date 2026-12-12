@@ -1,0 +1,97 @@
+{
+  "v": 1,
+  "date": "2026-12-12",
+  "from": "2026-12-11",
+  "source": "post",
+  "title": "Drones, darts, elephants: Tiger evades capture in India",
+  "link": "https://www.rte.ie/news/world/2026/1211/1602554-runaway-tiger-india/",
+  "story": [
+    [
+      0,
+      ", darts, elephants: Tiger evades capture in India"
+    ],
+    [
+      "A ",
+      1,
+      " that escaped from an Indian zoo dodged pursuers today even after being hit by a tranquiliser dart, as officials doubled down on a massive search operation that has gripped the nation. It has been almost a ",
+      2,
+      " since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna Zoological Park in Tamil Nadu state in southern India. ",
+      3,
+      " have deployed thermal-imaging drones, surveillance cameras, sniffer dogs and baited cages - with no success so far. Chief Conservator of Forests K. Rajkumar said ",
+      4,
+      " that there was an attempt to tranquilise the animal."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "",
+      "after": ", darts, elephants: Tiger evades capture in India",
+      "irish": "Dróin",
+      "english": "Drones",
+      "ga": "dróin",
+      "en": "drones",
+      "options": [
+        "Uisce",
+        "Cósta",
+        "Dróin",
+        "Maith"
+      ]
+    },
+    {
+      "before": "A ",
+      "after": " that escaped from an Indian zoo dodged pursuers today even after being …",
+      "irish": "tíogar",
+      "english": "tiger",
+      "ga": "tíogar",
+      "en": "tiger",
+      "options": [
+        "meáin",
+        "drugaí",
+        "aimsir",
+        "tíogar"
+      ]
+    },
+    {
+      "before": "It has been almost a ",
+      "after": " since the 12-year-old male tiger known as T37 broke out of its …",
+      "irish": "seachtain",
+      "english": "week",
+      "ga": "seachtain",
+      "en": "week",
+      "options": [
+        "ceannaire",
+        "achomharc",
+        "seachtain",
+        "reifreann"
+      ]
+    },
+    {
+      "before": "",
+      "after": " have deployed thermal-imaging drones, surveillance cameras, sniffer dogs and baited cages - …",
+      "irish": "Údaráis",
+      "english": "Authorities",
+      "ga": "údaráis",
+      "en": "authorities",
+      "options": [
+        "Rialtas",
+        "Deontas",
+        "Trádáil",
+        "Údaráis"
+      ]
+    },
+    {
+      "before": "Rajkumar said ",
+      "after": " that there was an attempt to tranquilise the animal.",
+      "irish": "inniu",
+      "english": "today",
+      "ga": "inniu",
+      "en": "today",
+      "options": [
+        "inniu",
+        "obair",
+        "siopa",
+        "eitilt"
+      ]
+    }
+  ]
+}
