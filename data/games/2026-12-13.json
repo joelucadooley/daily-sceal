@@ -1,0 +1,96 @@
+{
+  "v": 1,
+  "date": "2026-12-13",
+  "from": "2026-12-12",
+  "source": "post",
+  "title": "Separatist Puigdemont returns to Spain after exile",
+  "link": "https://www.rte.ie/news/europe/2026/1212/1602676-puigdemont-spain/",
+  "story": [
+    [
+      0,
+      " Puigdemont returns to Spain after ",
+      1
+    ],
+    [
+      "Carles Puigdemont, who led Catalonia's ⁠failed bid for ",
+      2,
+      " in 2017, returned to Spain today after nine years of exile, seeking to rebuild the separatist movement as a right-wing government takes shape in Madrid. He arrived in the Catalan ",
+      3,
+      ", Barcelona, on a charter flight from Brussels with dozens of supporters and was due to attend a ceremony at the regional parliament. The ",
+      4,
+      " of Mr Puigdemont, who fled to Belgium in 2017 to avoid arrest on charges of rebellion, was made possible by a Supreme Court decision in late November to apply an amnesty law and shelve the remaining criminal case against him."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "",
+      "after": " Puigdemont returns to Spain after exile",
+      "irish": "Scarúnaí",
+      "english": "Separatist",
+      "ga": "scarúnaí",
+      "en": "separatist",
+      "options": [
+        "Scarúnaí",
+        "Réiteoir",
+        "Boilsciú",
+        "Staidéar"
+      ]
+    },
+    {
+      "before": "Separatist Puigdemont returns to Spain after ",
+      "after": "",
+      "irish": "deoraíocht",
+      "english": "exile",
+      "ga": "deoraíocht",
+      "en": "exile",
+      "options": [
+        "ambasadóir",
+        "otharcharr",
+        "deoraíocht",
+        "éigeandáil"
+      ]
+    },
+    {
+      "before": "Carles Puigdemont, who led Catalonia's ⁠failed bid for ",
+      "after": " in 2017, returned to Spain today after nine years of exile, seeking …",
+      "irish": "neamhspleáchas",
+      "english": "independence",
+      "ga": "neamhspleáchas",
+      "en": "independence",
+      "options": [
+        "neamhspleáchas",
+        "gníomhaireacht",
+        "tábhachtach",
+        "taistealaithe"
+      ]
+    },
+    {
+      "before": "He arrived in the Catalan ",
+      "after": ", Barcelona, on a charter flight from Brussels with dozens of supporters …",
+      "irish": "príomhchathair",
+      "english": "capital",
+      "ga": "príomhchathair",
+      "en": "capital",
+      "options": [
+        "príomhchathair",
+        "taistealaithe",
+        "ceardchumann",
+        "tromchúiseach"
+      ]
+    },
+    {
+      "before": "The ",
+      "after": " of Mr Puigdemont, who fled to Belgium in 2017 to avoid arrest …",
+      "irish": "filleadh",
+      "english": "return",
+      "ga": "filleadh",
+      "en": "return",
+      "options": [
+        "foilsigh",
+        "filleadh",
+        "comórtas",
+        "fianaise"
+      ]
+    }
+  ]
+}

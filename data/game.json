@@ -1,96 +1,95 @@
 {
   "v": 1,
-  "date": "2026-12-12",
-  "from": "2026-12-11",
+  "date": "2026-12-13",
+  "from": "2026-12-12",
   "source": "post",
-  "title": "Drones, darts, elephants: Tiger evades capture in India",
-  "link": "https://www.rte.ie/news/world/2026/1211/1602554-runaway-tiger-india/",
+  "title": "Separatist Puigdemont returns to Spain after exile",
+  "link": "https://www.rte.ie/news/europe/2026/1212/1602676-puigdemont-spain/",
   "story": [
     [
       0,
-      ", darts, elephants: Tiger evades capture in India"
+      " Puigdemont returns to Spain after ",
+      1
     ],
     [
-      "A ",
-      1,
-      " that escaped from an Indian zoo dodged pursuers today even after being hit by a tranquiliser dart, as officials doubled down on a massive search operation that has gripped the nation. It has been almost a ",
+      "Carles Puigdemont, who led Catalonia's ⁠failed bid for ",
       2,
-      " since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna Zoological Park in Tamil Nadu state in southern India. ",
+      " in 2017, returned to Spain today after nine years of exile, seeking to rebuild the separatist movement as a right-wing government takes shape in Madrid. He arrived in the Catalan ",
       3,
-      " have deployed thermal-imaging drones, surveillance cameras, sniffer dogs and baited cages - with no success so far. Chief Conservator of Forests K. Rajkumar said ",
+      ", Barcelona, on a charter flight from Brussels with dozens of supporters and was due to attend a ceremony at the regional parliament. The ",
       4,
-      " that there was an attempt to tranquilise the animal."
+      " of Mr Puigdemont, who fled to Belgium in 2017 to avoid arrest on charges of rebellion, was made possible by a Supreme Court decision in late November to apply an amnesty law and shelve the remaining criminal case against him."
     ]
   ],
   "questions": [
     {
       "before": "",
-      "after": ", darts, elephants: Tiger evades capture in India",
-      "irish": "Dróin",
-      "english": "Drones",
-      "ga": "dróin",
-      "en": "drones",
+      "after": " Puigdemont returns to Spain after exile",
+      "irish": "Scarúnaí",
+      "english": "Separatist",
+      "ga": "scarúnaí",
+      "en": "separatist",
       "options": [
-        "Uisce",
-        "Cósta",
-        "Dróin",
-        "Maith"
+        "Scarúnaí",
+        "Réiteoir",
+        "Boilsciú",
+        "Staidéar"
       ]
     },
     {
-      "before": "A ",
-      "after": " that escaped from an Indian zoo dodged pursuers today even after being …",
-      "irish": "tíogar",
-      "english": "tiger",
-      "ga": "tíogar",
-      "en": "tiger",
+      "before": "Separatist Puigdemont returns to Spain after ",
+      "after": "",
+      "irish": "deoraíocht",
+      "english": "exile",
+      "ga": "deoraíocht",
+      "en": "exile",
       "options": [
-        "meáin",
-        "drugaí",
-        "aimsir",
-        "tíogar"
+        "ambasadóir",
+        "otharcharr",
+        "deoraíocht",
+        "éigeandáil"
       ]
     },
     {
-      "before": "It has been almost a ",
-      "after": " since the 12-year-old male tiger known as T37 broke out of its …",
-      "irish": "seachtain",
-      "english": "week",
-      "ga": "seachtain",
-      "en": "week",
+      "before": "Carles Puigdemont, who led Catalonia's ⁠failed bid for ",
+      "after": " in 2017, returned to Spain today after nine years of exile, seeking …",
+      "irish": "neamhspleáchas",
+      "english": "independence",
+      "ga": "neamhspleáchas",
+      "en": "independence",
       "options": [
-        "ceannaire",
-        "achomharc",
-        "seachtain",
-        "reifreann"
+        "neamhspleáchas",
+        "gníomhaireacht",
+        "tábhachtach",
+        "taistealaithe"
       ]
     },
     {
-      "before": "",
-      "after": " have deployed thermal-imaging drones, surveillance cameras, sniffer dogs and baited cages - …",
-      "irish": "Údaráis",
-      "english": "Authorities",
-      "ga": "údaráis",
-      "en": "authorities",
+      "before": "He arrived in the Catalan ",
+      "after": ", Barcelona, on a charter flight from Brussels with dozens of supporters …",
+      "irish": "príomhchathair",
+      "english": "capital",
+      "ga": "príomhchathair",
+      "en": "capital",
       "options": [
-        "Rialtas",
-        "Deontas",
-        "Trádáil",
-        "Údaráis"
+        "príomhchathair",
+        "taistealaithe",
+        "ceardchumann",
+        "tromchúiseach"
       ]
     },
     {
-      "before": "Rajkumar said ",
-      "after": " that there was an attempt to tranquilise the animal.",
-      "irish": "inniu",
-      "english": "today",
-      "ga": "inniu",
-      "en": "today",
+      "before": "The ",
+      "after": " of Mr Puigdemont, who fled to Belgium in 2017 to avoid arrest …",
+      "irish": "filleadh",
+      "english": "return",
+      "ga": "filleadh",
+      "en": "return",
       "options": [
-        "inniu",
-        "obair",
-        "siopa",
-        "eitilt"
+        "foilsigh",
+        "filleadh",
+        "comórtas",
+        "fianaise"
       ]
     }
   ]
