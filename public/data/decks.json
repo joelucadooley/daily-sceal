@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T08:31:41.072Z",
-  "days": 196,
+  "generated": "2026-12-14T08:37:24.277Z",
+  "days": 197,
   "decks": [
     {
       "id": "eire",
@@ -15,8 +15,14 @@
         {
           "ga": "aire",
           "en": "minister",
-          "context": "\"The minister has received correspondence from Ms Jennifer Kearney in which Ms Kearney accepted her apology and looked forward to moving forward and working together,\" the spokesperson said.",
-          "title": "CUH boss Jennifer Kearney accepts health minister apology"
+          "context": "Israel's new foreign affairs minister, Yair Lapid, who took over the role after Benjamin Netanyahu was ousted as prime minister by Gadi Eisenkot's coalition, made the announcement earlier this afternoon.",
+          "title": "Government welcomes Israel's plan to reopen Irish embassy"
+        },
+        {
+          "ga": "ospidéal",
+          "en": "hospital",
+          "context": "The MRCI has warned that hospital waiting lists, nursing homes, housing delivery and MetroLink will be threatened.",
+          "title": "Government's citizenship changes 'reckless' - MRCI"
         },
         {
           "ga": "reachtaíocht",
@@ -25,16 +31,10 @@
           "title": "Bryant told to 'urgently review' Stormont Brake decision"
         },
         {
-          "ga": "ospidéal",
-          "en": "hospital",
-          "context": "Ms Kearney told the Dáil's Public Accounts Committee last week how she felt threatened by Ms Carroll MacNeill during a private conversation in September after the hospital boss had previously raised concerns about staffing at her facility.",
-          "title": "CUH boss Jennifer Kearney accepts health minister apology"
-        },
-        {
           "ga": "oibrithe",
           "en": "workers",
-          "context": "Mr Burke's plans stop short of some opposition calls for a greater period of leave in the event of a miscarriage, with the Labour Party looking to give workers up to 20 days of paid leave to recover from a miscarriage and up to ten days off for IVF treatment.",
-          "title": "Paid leave for early miscarriage to be provided next year"
+          "context": "The organisation has carried out a survey which shows that 63% of health and social care workers are likely to consider moving to another country if the changes become law.",
+          "title": "Government's citizenship changes 'reckless' - MRCI"
         },
         {
           "ga": "amárach",
@@ -67,6 +67,12 @@
           "title": "Public sector strike suspended as unions agree pay deal"
         },
         {
+          "ga": "scéim",
+          "en": "scheme",
+          "context": "Minister for Housing James Browne is to funnel a further €60 million to the Land Acquisition Fund to join €239m in funding already committed to the scheme.",
+          "title": "€60m to be added to land fund to ramp up house building"
+        },
+        {
           "ga": "mic léinn",
           "en": "students",
           "context": "More than 8,000 Leaving Certificate Physics students will today become the first to hand in written reports for assessment under the revised senior cycle programme.",
@@ -77,12 +83,6 @@
           "en": "schools",
           "context": "He warned however, that funding for schools and special education was a significant issue for INTO members.",
           "title": "Two more unions vote to accept new public sector pay deal"
-        },
-        {
-          "ga": "scéim",
-          "en": "scheme",
-          "context": "By this morning, hundreds were waiting for tickets for the Capuchin Day Centre's annual Christmas voucher scheme.",
-          "title": "Lengthy queue for Christmas vouchers at Dublin charity"
         },
         {
           "ga": "iarratas",
@@ -135,62 +135,62 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "The Sharks hit them for 20 points in a stunning third quarter, turning a 19-14 Leinster lead into a 34-19 deficit Sale advantage, and while they rallied with two late tries to secure a losing bonus-point, it came as scant consolation or their head coach, who offered an apology to the 19,035 supporters who turned up for Leinster's first Champions Cup game back at the RDS since 2023.",
-          "title": "Cullen offers fans apology after shock Leinster defeat"
+          "context": "\"Everything you get in this life, in this game, you have to work your a**e off for.",
+          "title": "Cullen: Sale defeat 'a dose of reality' for Leinster"
         },
         {
           "ga": "imreoirí",
           "en": "players",
-          "context": "After Munster got back up to 15 players, fly-half Hanrahan collected a chip over the top to dot the ball down in the 28th minute.",
-          "title": "Munster win of the cussed variety in silencing the Bears"
+          "context": "Staunton feels as though Crokes have the tools to return to the summit in the coming seasons - if their key players stay involved.",
+          "title": "Staunton: Breakthrough could spark Crokes dominant era"
         },
         {
           "ga": "bua",
           "en": "victory",
-          "context": "The 22-year-old produced a brilliant 3-0 victory to follow in the footsteps of Fallon Sherrock seven years on from her history-making run to the third round.",
-          "title": "More Ally Pally history as Greaves outguns Wade"
+          "context": "The Dublin side clinched their first club crown on Saturday after a hard-fought 1-9 to 0-7 victory over Donaghmoyne of Monaghan at Croke Park.",
+          "title": "Staunton: Breakthrough could spark Crokes dominant era"
         },
         {
           "ga": "cluiche ceannais",
           "en": "final",
-          "context": "Collins has been part of cousin Jamie Wall’s backroom team for the past three seasons, including this year’s run to the Fitzgibbon final, where University of Limerick’s (UL) dominance continued at Croke Park.",
-          "title": "Collins ready to emulate cousin's Fitzgibbon exploits"
+          "context": "\"Five All-Irelands, their ninth All-Ireland final since 2016 and they’ve won five of them.",
+          "title": "Rockett: Latest title proves Sarsfields are one of greats"
         },
         {
           "ga": "foireann",
           "en": "team",
-          "context": "Leinster head coach Cullen put 12 of his Ireland internationals back into action after a rest last week, and almost all looked sluggish – bar Jamison Gibson-Pak, whose constant energy was one of the few positives in a weak team performance.",
-          "title": "Sloppy Leinster stunned by second half Shark attack"
+          "context": "\"I think it’s the measure of a really good team, not the team that wins once off but a team that can repeatedly win over and over again - Dublin’s great team, the Limerick hurlers - every single day there’s someone that’s there, another team that are chomping at the bit to take you off your throne, to take you down, and they can still perform, they can still play to the really high standard.",
+          "title": "Rockett: Latest title proves Sarsfields are one of greats"
         },
         {
           "ga": "cumann",
           "en": "club",
-          "context": "Enzo Maresca was left frustrated after Manchester City were made to settle for a point from a thrilling 3-3 draw against his old club Chelsea at the Etihad Stadium.",
-          "title": "Defiant Maresca insists stuttering City will turn corner"
+          "context": "The Dublin side clinched their first club crown on Saturday after a hard-fought 1-9 to 0-7 victory over Donaghmoyne of Monaghan at Croke Park.",
+          "title": "Staunton: Breakthrough could spark Crokes dominant era"
         },
         {
           "ga": "bainisteoir",
           "en": "manager",
-          "context": "But while Hayes took on a slight mentor role with Ward in the WSL, results were firmly in her favour with the Chelsea manager leading her side to a 10-0-0 record over Ward.",
-          "title": "Ward and Hayes to put friendship aside at the World Cup"
+          "context": "At the heart of the Sarsfields success story has been the McGrath family, with Michael ‘Hopper’ McGrath as the team’s manager and his daughters playing their part on the field.",
+          "title": "Rockett: Latest title proves Sarsfields are one of greats"
         },
         {
           "ga": "cúl",
           "en": "goal",
-          "context": "A lacklustre City trailed to Levi Colwill's first-half goal at the break but were much improved after the restart as Erling Haaland drew them level before half-time substitute Iliman Ndiaye bagged his first goal for the club to turn the tables.",
-          "title": "Defiant Maresca insists stuttering City will turn corner"
+          "context": "Michelle Davoren's early goal proved to be the decisive score in a match where Ailbhe Davoren and Niamh Cotter also shone for the winners.",
+          "title": "Staunton: Breakthrough could spark Crokes dominant era"
         },
         {
           "ga": "curaidh",
           "en": "champions",
-          "context": "They'll also have gone up against top opposition in the run up to the tournament with a Nations League group that includes world champions Spain, Norway and Switzerland.",
-          "title": "A look at Ireland's potential World Cup opponents"
+          "context": "Waterford star Niamh Rockett believes Sarsfields will go down as one of the greatest club sides camogie has ever seen after the Galway champions added another All-Ireland title to their collection on Sunday.",
+          "title": "Rockett: Latest title proves Sarsfields are one of greats"
         },
         {
           "ga": "peil",
           "en": "football",
-          "context": "Describing Ireland's qualification for a second World Cup finals as \"momentous\", Lizzie Kent, head of women & girls' football at the FAI, hopes the knockout effect can help to grow the domestic game even more.",
-          "title": "World Cup qualification and enhancing the domestic space"
+          "context": "Then, Cora discusses Kilmacud Crokes’ triumph over Donaghmoyne in the senior football decider to clinch a first ever All-Ireland title.",
+          "title": "RTÉ GAA podcast: Crokes climb summit, Sarsfields prevail"
         },
         {
           "ga": "sraith",
@@ -201,8 +201,8 @@
         {
           "ga": "captaen",
           "en": "captain",
-          "context": "Munster's ill discipline struck again as first Diarmuid Kilgallen was sent to the sin bin for a high hit on Bristol captain Fitz Harding and Hanrahan then also joined him after denying a line-break.",
-          "title": "Munster win of the cussed variety in silencing the Bears"
+          "context": "Harry Maguire then called Henderson into action with a low effort, a straightforward save for the Palace captain, who then denied Tielemans with an outstretched leg.",
+          "title": "Palace hold on to leave United second from bottom"
         },
         {
           "ga": "craobh",
@@ -225,8 +225,8 @@
         {
           "ga": "bhuaigh",
           "en": "won",
-          "context": "The game was more entertaining and more open,\" said Iraola, whose side have won just one of the last five, three of which have been at Anfield.",
-          "title": "Iraola sees good moments beyond Liverpool's goal drought"
+          "context": "Having dominated Leinster in recent seasons - Crokes have won the last five provincial titles - this is the first time they’ve made the All-Ireland breakthrough, having lost the 2024 decider to Kilkerrin-Clonberne.",
+          "title": "Staunton: Breakthrough could spark Crokes dominant era"
         },
         {
           "ga": "contae",
@@ -237,8 +237,8 @@
         {
           "ga": "idirnáisiúnta",
           "en": "international",
-          "context": "Now with the two plying their trade on the international stage, both managers admit that they expected the draw to pair them together.",
-          "title": "Ward and Hayes to put friendship aside at the World Cup"
+          "context": "The Ireland international scored his side's fourth try, and played a major role in their first, while the wing capped off his monumental display to win a jackal penalty in the final minutes as the Chiefs chased a way back into the game.",
+          "title": "Hansen inspires Connacht to long awaited win in England"
         },
         {
           "ga": "buaiteoir",
@@ -249,8 +249,8 @@
         {
           "ga": "scór",
           "en": "score",
-          "context": "The most important thing though was the score line.",
-          "title": "Ireland v Poland: All You Need to Know"
+          "context": "Michelle Davoren's early goal proved to be the decisive score in a match where Ailbhe Davoren and Niamh Cotter also shone for the winners.",
+          "title": "Staunton: Breakthrough could spark Crokes dominant era"
         }
       ]
     },
@@ -337,6 +337,12 @@
           "title": "Bordeaux braced for heatwave as wildfire battle continues"
         },
         {
+          "ga": "ballstáit",
+          "en": "member states",
+          "context": "A total allowable catch is then shared among member states through national quotas.",
+          "title": "Fish quota negotiations set to get under way in Brussels"
+        },
+        {
           "ga": "inimirce",
           "en": "immigration",
           "context": "Mr Trump compared Mr Miller, an immigration hardliner, favourably to Vice President JD Vance and Secretary of State Marco Rubio, who stood behind them on the podium.",
@@ -361,22 +367,16 @@
           "title": "Trump names Mike Waltz as White House Press Secretary"
         },
         {
-          "ga": "ballstáit",
-          "en": "member states",
-          "context": "\"However, it will also not impose on the ‌EU's 27 member states the will of a political party that, as things stand today, holds no executive role in Spain's political system.",
-          "title": "Spain calls on EU to postpone lift on Venezuela sanctions"
-        },
-        {
           "ga": "ollscoil",
           "en": "university",
           "context": "A growing number of public school districts, college and university campuses announced they were suspending classes today, or shifting to online-only instruction for the day.",
           "title": "California braces for widespread flooding from storm"
         },
         {
-          "ga": "eitleán",
-          "en": "plane",
-          "context": "Polish President Karol Nawrocki has turned back his plane en route to Senegal after police entered the premises of Poland's top court and its president was suspended.",
-          "title": "Polish riot police deployed after court chief suspended"
+          "ga": "breithlá",
+          "en": "birthday",
+          "context": "Mr White's UFC staged a bloody cage fight on the White House South Lawn on Mr Trump's 80th birthday in June, and he appeared on stage with Mr Trump during his re-election victory speech in 2024.",
+          "title": "Trump 'only kidding' over press role offer to UFC boss"
         }
       ]
     },
@@ -399,32 +399,32 @@
         {
           "ga": "comhlacht",
           "en": "company",
-          "context": "Huang announced the company would retain ownership of its prized AI chips even after they were shipped to some of its foreign customers.",
-          "title": "Nvidia outlines new sales controls to tackle smuggling"
-        },
-        {
-          "ga": "billiún",
-          "en": "billion",
-          "context": "It means that, in the 12 months to the end of September, Irish households saved more than €39 billion.",
-          "title": "Households saved 19.6% of income in July-September - CSO"
+          "context": "Ryanair, the largest carrier in Ireland, has long relied on Navitaire, an Amadeus company, for its reservations, after Amadeus bought Navitaire in 2015.",
+          "title": "Could a software glitch disrupt your Christmas flight home?"
         },
         {
           "ga": "margadh",
           "en": "market",
-          "context": "With that in mind, I was lucky enough to spend the last month testing two of the best premium exercise bikes on the market to see if they warrant your hard-earned money.",
-          "title": "Review: I put two at-home exercise bikes to the test"
+          "context": "Because of how concentrated the market is.",
+          "title": "Could a software glitch disrupt your Christmas flight home?"
+        },
+        {
+          "ga": "billiún",
+          "en": "billion",
+          "context": "The oil giant said it will sell the North Sea energy operation for up to $3.6 billion (£2.7 billion).",
+          "title": "BP to sell North Sea business for £2.7 billion to Serica"
+        },
+        {
+          "ga": "praghsanna",
+          "en": "prices",
+          "context": "New figures released today show a sharp fall in pump prices in December, while public electric vehicle charging costs are unchanged.",
+          "title": "Fuel prices see sharp falls in December - AA Ireland"
         },
         {
           "ga": "scannán",
           "en": "film",
           "context": "But the most intriguing part of making the film was joining Eamonn and a group of local residents for an experiment on the shores of Lough Key.",
           "title": "How Boyle, Co. Roscommon became one of Europe's UFO hotspots"
-        },
-        {
-          "ga": "praghsanna",
-          "en": "prices",
-          "context": "The volume of new work picked up in the month, while services businesses also reported a slower increase in average input prices.",
-          "title": "Growth in services sector accelerated in November - AIB"
         },
         {
           "ga": "brabús",
@@ -459,14 +459,8 @@
         {
           "ga": "costais",
           "en": "costs",
-          "context": "\"Without calling for strict parity at all costs, we are far from where we should be.\"",
-          "title": "ECB's gender gap set to widen further after Lagarde exit"
-        },
-        {
-          "ga": "gnó",
-          "en": "business",
-          "context": "Home fitness is big business; in fact, according to Fortune Business Insights, it is worth $14 billion globally each year.",
-          "title": "Review: I put two at-home exercise bikes to the test"
+          "context": "New figures released today show a sharp fall in pump prices in December, while public electric vehicle charging costs are unchanged.",
+          "title": "Fuel prices see sharp falls in December - AA Ireland"
         },
         {
           "ga": "le chéile",
@@ -475,10 +469,22 @@
           "title": "How to find the perfect craft to take up"
         },
         {
+          "ga": "gnó",
+          "en": "business",
+          "context": "Home fitness is big business; in fact, according to Fortune Business Insights, it is worth $14 billion globally each year.",
+          "title": "Review: I put two at-home exercise bikes to the test"
+        },
+        {
           "ga": "bia",
           "en": "food",
           "context": "Every December, the double issue becomes a staple of Irish households thanks to the all-important two-week TV and radio listings (from 19 December - 1 January), 14-day Christmas TV and movie planners, exclusive celebrity interviews, Christmas food recipes, fashion, puzzles, competitions and plenty more.",
           "title": "The Christmas RTÉ Guide 2026 has dropped"
+        },
+        {
+          "ga": "leabhair",
+          "en": "books",
+          "context": "It was somewhere I had studied in history books throughout my school years, but it was only recently that I made the journey to experience it for myself – and I was genuinely blown away.",
+          "title": "10 mythological sites in Ireland to discover"
         },
         {
           "ga": "léiríonn",
@@ -491,12 +497,6 @@
           "en": "bank",
           "context": "The US central bank last night raised its rates range to between 4% and 4.25% as consumer inflation remained well above target.",
           "title": "Fed raises rates, signals more increases in 2027"
-        },
-        {
-          "ga": "leabhair",
-          "en": "books",
-          "context": "Analysis: Illustrated books can offer a great way into reading for children and reluctant readers, but they're not something we need to outgrow On a rainy afternoon a few weeks ago, I picked up Tales from the Inner City (2018), an illustrated short story anthology on the human/animal relationship by Australian author and illustrator Shaun Tan that I've owned for years.",
-          "title": "3 great illustrated Irish books for children and young adults"
         },
         {
           "ga": "amharclann",
