@@ -1,95 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-13",
-  "from": "2026-12-12",
-  "source": "post",
-  "title": "Separatist Puigdemont returns to Spain after exile",
-  "link": "https://www.rte.ie/news/europe/2026/1212/1602676-puigdemont-spain/",
+  "date": "2026-12-14",
+  "from": "2026-12-13",
+  "source": "auto",
+  "title": "HFA awards €750,000 through Social Impact Fund",
+  "link": "https://www.rte.ie/news/business/2026/1212/1602682-housing-finance-agency-funding/",
   "story": [
     [
+      "The Housing Finance Agency (HFA) has announced its largest ",
       0,
-      " Puigdemont returns to Spain after ",
-      1
-    ],
-    [
-      "Carles Puigdemont, who led Catalonia's ⁠failed bid for ",
+      " allocation for its Social Impact Fund since the fund was established in 2020. A total of €750,000 in funding for 21 community-focused initiatives across 10 ",
+      1,
+      " has been announced by the HFA. The funding will support ",
       2,
-      " in 2017, returned to Spain today after nine years of exile, seeking to rebuild the separatist movement as a right-wing government takes shape in Madrid. He arrived in the Catalan ",
+      " that strengthen communities, promote inclusion and improve quality of life for residents. The Social Impact Fund was created to complement the HFA's core activity of financing social and affordable ",
       3,
-      ", Barcelona, on a charter flight from Brussels with dozens of supporters and was due to attend a ceremony at the regional parliament. The ",
+      " and it supports facilities and initiatives that enhance the social, economic and community wellbeing of residents. This year the fund has increased from €500,000 to €750,000, with the maximum individual ",
       4,
-      " of Mr Puigdemont, who fled to Belgium in 2017 to avoid arrest on charges of rebellion, was made possible by a Supreme Court decision in late November to apply an amnesty law and shelve the remaining criminal case against him."
+      " rising to €75,000."
     ]
   ],
   "questions": [
     {
-      "before": "",
-      "after": " Puigdemont returns to Spain after exile",
-      "irish": "Scarúnaí",
-      "english": "Separatist",
-      "ga": "scarúnaí",
-      "en": "separatist",
+      "before": "The Housing Finance Agency (HFA) has announced its largest ",
+      "after": " allocation for its Social Impact Fund since the fund was established in …",
+      "irish": "maoiniú",
+      "english": "funding",
+      "ga": "maoiniú",
+      "en": "funding",
       "options": [
-        "Scarúnaí",
-        "Réiteoir",
-        "Boilsciú",
-        "Staidéar"
+        "úrscéal",
+        "cánacha",
+        "maoiniú",
+        "milliún"
       ]
     },
     {
-      "before": "Separatist Puigdemont returns to Spain after ",
-      "after": "",
-      "irish": "deoraíocht",
-      "english": "exile",
-      "ga": "deoraíocht",
-      "en": "exile",
+      "before": "A total of €750,000 in funding for 21 community-focused initiatives across 10 ",
+      "after": " has been announced by the HFA.",
+      "irish": "contaetha",
+      "english": "counties",
+      "ga": "contaetha",
+      "en": "counties",
       "options": [
-        "ambasadóir",
-        "otharcharr",
-        "deoraíocht",
-        "éigeandáil"
+        "dlíthiúil",
+        "iarratais",
+        "tuarastal",
+        "contaetha"
       ]
     },
     {
-      "before": "Carles Puigdemont, who led Catalonia's ⁠failed bid for ",
-      "after": " in 2017, returned to Spain today after nine years of exile, seeking …",
-      "irish": "neamhspleáchas",
-      "english": "independence",
-      "ga": "neamhspleáchas",
-      "en": "independence",
+      "before": "The funding will support ",
+      "after": " that strengthen communities, promote inclusion and improve quality of life for residents.",
+      "irish": "tionscadail",
+      "english": "projects",
+      "ga": "tionscadail",
+      "en": "projects",
       "options": [
-        "neamhspleáchas",
-        "gníomhaireacht",
-        "tábhachtach",
-        "taistealaithe"
+        "gortaithe",
+        "tionscadail",
+        "carthanacht",
+        "custaiméirí"
       ]
     },
     {
-      "before": "He arrived in the Catalan ",
-      "after": ", Barcelona, on a charter flight from Brussels with dozens of supporters …",
-      "irish": "príomhchathair",
-      "english": "capital",
-      "ga": "príomhchathair",
-      "en": "capital",
+      "before": "… created to complement the HFA's core activity of financing social and affordable ",
+      "after": " and it supports facilities and initiatives that enhance the social, economic and …",
+      "irish": "tithíocht",
+      "english": "housing",
+      "ga": "tithíocht",
+      "en": "housing",
       "options": [
-        "príomhchathair",
-        "taistealaithe",
-        "ceardchumann",
-        "tromchúiseach"
+        "bliantúil",
+        "oifigiúil",
+        "tithíocht",
+        "achtaithe"
       ]
     },
     {
-      "before": "The ",
-      "after": " of Mr Puigdemont, who fled to Belgium in 2017 to avoid arrest …",
-      "irish": "filleadh",
-      "english": "return",
-      "ga": "filleadh",
-      "en": "return",
+      "before": "… the fund has increased from €500,000 to €750,000, with the maximum individual ",
+      "after": " rising to €75,000.",
+      "irish": "gradam",
+      "english": "award",
+      "ga": "gradam",
+      "en": "award",
       "options": [
-        "foilsigh",
-        "filleadh",
-        "comórtas",
-        "fianaise"
+        "gradam",
+        "seilbh",
+        "daoine",
+        "crainn"
       ]
     }
   ]

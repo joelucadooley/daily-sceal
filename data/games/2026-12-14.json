@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "from": "2026-12-13",
+  "source": "auto",
+  "title": "HFA awards €750,000 through Social Impact Fund",
+  "link": "https://www.rte.ie/news/business/2026/1212/1602682-housing-finance-agency-funding/",
+  "story": [
+    [
+      "The Housing Finance Agency (HFA) has announced its largest ",
+      0,
+      " allocation for its Social Impact Fund since the fund was established in 2020. A total of €750,000 in funding for 21 community-focused initiatives across 10 ",
+      1,
+      " has been announced by the HFA. The funding will support ",
+      2,
+      " that strengthen communities, promote inclusion and improve quality of life for residents. The Social Impact Fund was created to complement the HFA's core activity of financing social and affordable ",
+      3,
+      " and it supports facilities and initiatives that enhance the social, economic and community wellbeing of residents. This year the fund has increased from €500,000 to €750,000, with the maximum individual ",
+      4,
+      " rising to €75,000."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "The Housing Finance Agency (HFA) has announced its largest ",
+      "after": " allocation for its Social Impact Fund since the fund was established in …",
+      "irish": "maoiniú",
+      "english": "funding",
+      "ga": "maoiniú",
+      "en": "funding",
+      "options": [
+        "úrscéal",
+        "cánacha",
+        "maoiniú",
+        "milliún"
+      ]
+    },
+    {
+      "before": "A total of €750,000 in funding for 21 community-focused initiatives across 10 ",
+      "after": " has been announced by the HFA.",
+      "irish": "contaetha",
+      "english": "counties",
+      "ga": "contaetha",
+      "en": "counties",
+      "options": [
+        "dlíthiúil",
+        "iarratais",
+        "tuarastal",
+        "contaetha"
+      ]
+    },
+    {
+      "before": "The funding will support ",
+      "after": " that strengthen communities, promote inclusion and improve quality of life for residents.",
+      "irish": "tionscadail",
+      "english": "projects",
+      "ga": "tionscadail",
+      "en": "projects",
+      "options": [
+        "gortaithe",
+        "tionscadail",
+        "carthanacht",
+        "custaiméirí"
+      ]
+    },
+    {
+      "before": "… created to complement the HFA's core activity of financing social and affordable ",
+      "after": " and it supports facilities and initiatives that enhance the social, economic and …",
+      "irish": "tithíocht",
+      "english": "housing",
+      "ga": "tithíocht",
+      "en": "housing",
+      "options": [
+        "bliantúil",
+        "oifigiúil",
+        "tithíocht",
+        "achtaithe"
+      ]
+    },
+    {
+      "before": "… the fund has increased from €500,000 to €750,000, with the maximum individual ",
+      "after": " rising to €75,000.",
+      "irish": "gradam",
+      "english": "award",
+      "ga": "gradam",
+      "en": "award",
+      "options": [
+        "gradam",
+        "seilbh",
+        "daoine",
+        "crainn"
+      ]
+    }
+  ]
+}
