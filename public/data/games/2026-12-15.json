@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-12-15",
+  "from": "2026-12-14",
+  "source": "post",
+  "title": "Northern Irish star reaches Strictly Come Dancing final",
+  "link": "https://www.rte.ie/entertainment/2026/1214/1602804-northern-irish-star-reaches-strictly-come-dancing-final/",
+  "story": [
+    [
+      "Northern Irish star reaches Strictly Come Dancing final"
+    ],
+    [
+      "Northern Irish social media star John Nellis has secured a place in the final of Strictly Come Dancing alongside Australian ",
+      0,
+      " Delta Goodrem and Olympic gold medallist Tabby Stoecker. Nellis and his professional ",
+      1,
+      " Katya Jones made it through to next Saturday's final after seeing off Love Island ",
+      2,
+      " Dani Dyer and her ",
+      3,
+      " Nikita Kuzmin in Sunday night’s dance-off. It was the first time Nellis and Jones had faced the dance-off in this year’s ",
+      4,
+      "."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "… secured a place in the final of Strictly Come Dancing alongside Australian ",
+      "after": " Delta Goodrem and Olympic gold medallist Tabby Stoecker.",
+      "irish": "amhránaí",
+      "english": "singer",
+      "ga": "amhránaí",
+      "en": "singer",
+      "options": [
+        "laethúil",
+        "gortaigh",
+        "sneachta",
+        "amhránaí"
+      ]
+    },
+    {
+      "before": "Nellis and his professional ",
+      "after": " Katya Jones made it through to next Saturday's final after seeing off …",
+      "irish": "páirtí damhsa",
+      "english": "dance partner",
+      "ga": "páirtí damhsa",
+      "en": "dance partner",
+      "options": [
+        "páirtí damhsa",
+        "meán náisiúnta",
+        "a thuilleadh",
+        "taistealaithe"
+      ]
+    },
+    {
+      "before": "… made it through to next Saturday's final after seeing off Love Island ",
+      "after": " Dani Dyer and her partner Nikita Kuzmin in Sunday night’s dance-off.",
+      "irish": "buaiteoir",
+      "english": "winner",
+      "ga": "buaiteoir",
+      "en": "winner",
+      "options": [
+        "dlíodóir",
+        "beagnach",
+        "buaiteoir",
+        "reifreann"
+      ]
+    },
+    {
+      "before": "… Saturday's final after seeing off Love Island winner Dani Dyer and her ",
+      "after": " Nikita Kuzmin in Sunday night’s dance-off.",
+      "irish": "páirtí",
+      "english": "partner",
+      "ga": "páirtí",
+      "en": "partner",
+      "options": [
+        "páirtí",
+        "fómhar",
+        "scrúdú",
+        "aimsir"
+      ]
+    },
+    {
+      "before": "… first time Nellis and Jones had faced the dance-off in this year’s ",
+      "after": ".",
+      "irish": "sraith",
+      "english": "series",
+      "ga": "sraith",
+      "en": "series",
+      "options": [
+        "sraith",
+        "cultúr",
+        "tograí",
+        "crainn"
+      ]
+    }
+  ]
+}
