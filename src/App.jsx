@@ -901,8 +901,8 @@ function SectionBar({ sections, active, onSelect }) {
                 padding: "13px 6px 11px", cursor: "pointer", position: "relative",
                 fontFamily: "system-ui, sans-serif", fontSize: "clamp(0.56rem,2.5vw,0.68rem)",
                 fontWeight: 700, letterSpacing: "0.04em", textTransform: "uppercase",
-                color: C.amber, opacity: on ? 1 : 0.72,
-                whiteSpace: "nowrap", transition: "opacity 0.15s",
+                color: C.amber,
+                whiteSpace: "nowrap",
               }}>
               {/* Top-aligned, so the Irish names share a line whatever sits under them. */}
               <span style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "flex-start", gap: 1, height: "100%" }}>
@@ -1661,7 +1661,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
       {/* Nav */}
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingBottom: 20, borderBottom: `1px solid ${C.border}`, marginBottom: 20 }}>
         <button onClick={onBack} style={{ background: "none", border: "none", color: C.muted, fontFamily: "system-ui, sans-serif", fontSize: "0.8rem", cursor: "pointer", padding: 0, display: "flex", alignItems: "center", gap: 5 }}>
-          ← {backLabel}
+          ← <span style={{ color: C.amber }}>{backLabel}</span>
         </button>
       </div>
 
@@ -1779,7 +1779,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
               <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.72rem", color: C.muted }}>
                 <span style={{ color: C.amber, fontWeight: 600 }}>{irishCount}</span> Irish {irishCount === 1 ? "word" : "words"} in this story
               </span>
-              <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.68rem", color: C.faint, fontStyle: "italic" }}>focail Ghaeilge</span>
+              <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.68rem", color: C.amber, fontStyle: "italic" }}>focail Ghaeilge</span>
             </div>
             <div style={{ fontSize: "clamp(1rem,2.3vw,1.06rem)", lineHeight: 2, color: C.text, fontFamily: "Georgia, serif", marginBottom: 18, position: "relative" }}>
               <SteadyStory
@@ -1794,11 +1794,11 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
           </div>
           <button className="ds-share" onClick={handleShare} disabled={shareLoading}
             style={{ width: "100%", marginTop: 14, background: C.navy, color: "#fff", border: "none", borderRadius: 8, padding: "13px", fontFamily: "system-ui, sans-serif", fontSize: "0.88rem", fontWeight: 600, cursor: shareLoading ? "wait" : "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: 8, opacity: shareLoading ? 0.6 : 1 }}>
-            {shareLoading ? "Ag ullmhú..." : "Roinn · Share ↗"}
+            {goldIrish(shareLoading ? "Ag ullmhú..." : "Roinn · Share ↗")}
           </button>
           {story.link && (
             <a href={story.link} target="_blank" rel="noopener noreferrer"
-              style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, marginTop: 10, color: C.muted, fontFamily: "system-ui, sans-serif", fontSize: "0.78rem", textDecoration: "none" }}>
+              style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, marginTop: 10, color: C.amber, fontFamily: "system-ui, sans-serif", fontSize: "0.78rem", textDecoration: "none" }}>
               Léigh ar RTÉ →
             </a>
           )}
@@ -1837,7 +1837,7 @@ function WordPanel({ words }) {
     <aside className="ds-panel">
       <div style={{ border: `1px solid ${C.border}`, borderRadius: 8, background: C.card, overflow: "hidden" }}>
         <div style={{ padding: "13px 16px", borderBottom: `1px solid ${C.border}` }}>
-          <div style={{ fontFamily: "Georgia, serif", color: C.navy, fontSize: "0.95rem" }}>Focail an scéil</div>
+          <div style={{ fontFamily: "Georgia, serif", color: C.amber, fontSize: "0.95rem" }}>Focail an scéil</div>
           <div style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.68rem", color: C.faint, marginTop: 3 }}>
             {words.length} {words.length === 1 ? "word" : "words"} · click to reveal
           </div>
@@ -1875,6 +1875,14 @@ function WordPanel({ words }) {
 }
 
 /** A solid link button, as used across the site. `internal` stays on the site. */
+// Irish words that sit inside English lines around the site, shown in gold.
+const IRISH_UI = /(?<!\p{L})(Focail na seachtaine|Focal an lae|Léigh ar RTÉ|Ag ullmhú|Bearnaí|Nuacht|Faoi|Roinn|Inniu|Inné)(?!\p{L})/u;
+function goldIrish(text) {
+  if (typeof text !== "string") return text;
+  return text.split(new RegExp(IRISH_UI.source, "gu")).map((piece, i) =>
+    i % 2 ? <span key={i} style={{ color: C.amber, WebkitTextFillColor: C.amber }}>{piece}</span> : piece);
+}
+
 function OutButton({ href, children, color = C.navy, internal = false }) {
   return (
     <a href={href} {...(internal ? {} : { target: "_blank", rel: "noopener noreferrer" })}
@@ -1936,10 +1944,10 @@ function AboutView() {
           <div key={it.label} className="ds-about-item" style={{ padding: "20px 0", borderBottom: `1px solid ${C.border}` }}>
             <div style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 8 }}>{it.label}</div>
             <h3 style={{ margin: "0 0 8px", fontSize: "clamp(1rem,2.8vw,1.15rem)", lineHeight: 1.3, fontWeight: 700, color: C.text, fontFamily: "Georgia, serif" }}>{it.title}</h3>
-            <p style={{ margin: 0, fontSize: "0.82rem", color: C.muted, lineHeight: 1.6, fontFamily: "system-ui, sans-serif" }}>{it.text}</p>
+            <p style={{ margin: 0, fontSize: "0.82rem", color: C.muted, lineHeight: 1.6, fontFamily: "system-ui, sans-serif" }}>{goldIrish(it.text)}</p>
             {it.links && (
               <div className="ds-about-links" style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 14 }}>
-                {it.links.map(l => <OutButton key={l.href} href={l.href} color={l.color} internal={l.internal}>{l.text}</OutButton>)}
+                {it.links.map(l => <OutButton key={l.href} href={l.href} color={l.color} internal={l.internal}>{goldIrish(l.text)}</OutButton>)}
               </div>
             )}
           </div>
@@ -3163,7 +3171,7 @@ export default function DailySceal() {
             <DayMenu days={todayDate && !isExport ? recentDays(todayDate) : []} today={todayDate}
               current={onOther ? viewDay : todayDate} label={todayFmt} onPick={pickDay} />
           </div>
-          <div className="ds-tagline" style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.7rem", color: "rgba(255,255,255,0.35)", letterSpacing: "0.03em" }}>Cad é an scéal?</div>
+          <div className="ds-tagline" style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.7rem", color: C.amber, letterSpacing: "0.03em" }}>Cad é an scéal?</div>
         </div>
       </header>
 
@@ -3216,7 +3224,7 @@ export default function DailySceal() {
             >
               {active && <span style={{ position: "absolute", top: 0, left: "20%", right: "20%", height: 2, background: C.navy, borderRadius: "0 0 2px 2px" }} />}
               <span className="ds-nav-icon" aria-hidden="true" style={{ fontSize: "1.1rem" }}>{tab.icon}</span>
-              <span className="ds-nav-label" style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.6rem", fontWeight: 700, letterSpacing: "0.07em", textTransform: "uppercase", color: active ? C.navy : C.faint, transition: "color 0.15s" }}>{tab.label}</span>
+              <span className="ds-nav-label" style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.6rem", fontWeight: 700, letterSpacing: "0.07em", textTransform: "uppercase", color: C.amber }}>{tab.label}</span>
             </button>
             );
           })}

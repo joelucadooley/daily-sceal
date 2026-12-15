@@ -37,7 +37,7 @@ const CSS = `
 @keyframes bnPop { 0% { transform: scale(.82); } 60% { transform: scale(1.08); } 100% { transform: scale(1); } }
 @keyframes bnIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .bn-tile { min-height: 58px; padding: 8px 10px; border-radius: 14px; border: 1.5px solid #e2dbd0; box-shadow: 0 3px 0 #e2dbd0;
-  background: #fff; color: ${C.text}; -webkit-text-fill-color: ${C.text}; font: 700 1.02rem/1.25 ${SERIF}; cursor: pointer;
+  background: #fff; color: ${C.gold}; -webkit-text-fill-color: ${C.gold}; font: 700 1.02rem/1.25 ${SERIF}; cursor: pointer;
   -webkit-tap-highlight-color: transparent; transition: transform .08s, box-shadow .08s, background-color .2s, opacity .2s;
   animation: bnIn .25s ease both; }
 .bn-tile:active:not([aria-disabled="true"]) { transform: translateY(3px); box-shadow: 0 0 0 #e2dbd0; }
@@ -187,7 +187,7 @@ export default function GameView({ onStories }) {
       <style>{CSS}</style>
 
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
-        <h2 style={{ fontFamily: SERIF, fontSize: "1.7rem", lineHeight: 1.15, color: C.navy, margin: 0 }}>Bearnaí</h2>
+        <h2 style={{ fontFamily: SERIF, fontSize: "1.7rem", lineHeight: 1.15, color: C.gold, margin: 0 }}>Bearnaí</h2>
         <div style={{ display: "flex", gap: 7 }} role="img" aria-label={`${results.filter(Boolean).length} right of ${qs.length}`}>
           {qs.map((_, i) => {
             const s = slotState(i);
@@ -312,7 +312,7 @@ export default function GameView({ onStories }) {
             {qs.map((g, i) => (
               <div key={i} style={{ display: "flex", alignItems: "baseline", gap: 10, padding: "12px 16px", borderTop: i ? `1px solid ${C.border}` : "none" }}>
                 <span aria-label={results[i] ? "right" : "wrong"} style={{ flex: "none" }}>{results[i] ? "☘️" : "❌"}</span>
-                <span style={{ fontFamily: SERIF, fontWeight: 700, color: C.navy }}>{g.ga || g.irish}</span>
+                <span style={{ fontFamily: SERIF, fontWeight: 700, color: C.gold }}>{g.ga || g.irish}</span>
                 <span style={{ fontFamily: SANS, fontSize: "0.9rem", color: C.muted }}>{g.en || g.english}</span>
               </div>
             ))}
