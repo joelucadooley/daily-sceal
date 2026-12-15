@@ -42,5 +42,10 @@ export function glossFinder(places) {
   }
   // The hand-written list wins over a place of the same name.
   for (const [ga, en] of GLOSS_PAIRS) map.set(ga.toLowerCase(), en);
-  return irish => map.get(String(irish || "").trim().toLowerCase()) || null;
+  // A place spelt the same in both (Laois, Mayo) needs no English after it.
+  return irish => {
+    const k = String(irish || "").trim().toLowerCase();
+    const en = map.get(k);
+    return en && en.toLowerCase() !== k ? en : null;
+  };
 }

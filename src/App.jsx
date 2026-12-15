@@ -150,7 +150,13 @@ function groupByCategory(stories, tab) {
   const whole = [{ label: null, items: stories }];
   if (stories.length < 4) return whole;
   const restLabel = TAB_REST[tab] || "Eile";
-  const labelOf = s => displayCat(s) || restLabel;
+  // A story labelled only with the tab's own name (darts, motorsport and US
+  // sport are just Spórt) or the generic Nuacht has no heading of its own.
+  const tabName = (SECTIONS.find(x => x.id === tab) || {}).label;
+  const labelOf = s => {
+    const l = displayCat(s);
+    return !l || l === tabName || l === "Nuacht" ? restLabel : l;
+  };
   const bucket = list => {
     const m = new Map();
     for (const [k, item] of list) {
