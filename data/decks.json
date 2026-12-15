@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T08:37:24.277Z",
-  "days": 197,
+  "generated": "2026-12-15T08:38:25.929Z",
+  "days": 198,
   "decks": [
     {
       "id": "eire",
@@ -9,8 +9,8 @@
         {
           "ga": "pá",
           "en": "pay",
-          "context": "Members of the Representative Association of Commissioned Officers (RACO) and the Garda Representative Association (GRA) have voted in favour of accepting the draft public sector pay deal that was agreed last month.",
-          "title": "RACO, GRA members vote in favour of pay deal"
+          "context": "Students pay as much as €30,000 in fees for masters courses.",
+          "title": "Universities warn of €24m hit as student-visa refusal rates rise"
         },
         {
           "ga": "aire",
@@ -25,22 +25,28 @@
           "title": "Government's citizenship changes 'reckless' - MRCI"
         },
         {
+          "ga": "oibrithe",
+          "en": "workers",
+          "context": "Universities have warned that visa refusals could cost them up to €24 million in lost tuition fees this academic year, while business group Ibec has raised concerns about the future supply of skilled workers.",
+          "title": "Universities warn of €24m hit as student-visa refusal rates rise"
+        },
+        {
           "ga": "reachtaíocht",
           "en": "legislation",
           "context": "It comes following a decision by Mr Bryant in November not to accede to a request by unionists to use the mechanism to block new European Union customs legislation in the region.",
           "title": "Bryant told to 'urgently review' Stormont Brake decision"
         },
         {
-          "ga": "oibrithe",
-          "en": "workers",
-          "context": "The organisation has carried out a survey which shows that 63% of health and social care workers are likely to consider moving to another country if the changes become law.",
-          "title": "Government's citizenship changes 'reckless' - MRCI"
-        },
-        {
           "ga": "amárach",
           "en": "tomorrow",
-          "context": "It comes as delegates arrive for two major EU Presidency meetings in the capital tomorrow and Friday.",
-          "title": "Traffic restrictions set to ramp up ahead of EU meetings"
+          "context": "Tánaiste and Minister for Finance Simon Harris and Minister for Enterprise Peter Burke are expected to update Cabinet on the initiative tomorrow.",
+          "title": "Work under way on petrol and diesel price comparison tool"
+        },
+        {
+          "ga": "dlíthiúil",
+          "en": "legal",
+          "context": "It is a legal requirement for forecourts to report any price changes to the Fuel Finder scheme within 30 minutes.",
+          "title": "Work under way on petrol and diesel price comparison tool"
         },
         {
           "ga": "páistí",
@@ -49,34 +55,28 @@
           "title": "The cost of Christmas - more spending and consumer debt"
         },
         {
-          "ga": "dlíthiúil",
-          "en": "legal",
-          "context": "At the time, HSI - which is heavily reliant on State funding - said this followed a substantial liability relating to the defence of a longstanding legal action.",
-          "title": "Around 40 jobs to go as HSI set to be liquidated"
-        },
-        {
           "ga": "daoine óga",
           "en": "young people",
           "context": "The reforms are intended to support public health, particularly the protection of young people, while ensuring a more consistent approach across the EU Single Market.",
           "title": "EU ministers to discuss tax on vapes, nicotine products"
         },
         {
-          "ga": "ceardchumainn",
-          "en": "unions",
-          "context": "Plans for a public sector strike tomorrow have been suspended after trade unions agreed a new draft pay deal with the Government.",
-          "title": "Public sector strike suspended as unions agree pay deal"
+          "ga": "mic léinn",
+          "en": "students",
+          "context": "While the volume of non-EU students applying to study in Ireland has been falling since a peak in 2024, the percentage of applicants being refused has steadily climbed.",
+          "title": "Universities warn of €24m hit as student-visa refusal rates rise"
         },
         {
           "ga": "scéim",
           "en": "scheme",
-          "context": "Minister for Housing James Browne is to funnel a further €60 million to the Land Acquisition Fund to join €239m in funding already committed to the scheme.",
-          "title": "€60m to be added to land fund to ramp up house building"
+          "context": "Since October, a search for forecourts on Google Maps in Britain displays both their locations and pricing, using data supplied via the government's Fuel Finder scheme.",
+          "title": "Work under way on petrol and diesel price comparison tool"
         },
         {
-          "ga": "mic léinn",
-          "en": "students",
-          "context": "More than 8,000 Leaving Certificate Physics students will today become the first to hand in written reports for assessment under the revised senior cycle programme.",
-          "title": "AI concerns as LC Physics students complete assessments"
+          "ga": "ceardchumainn",
+          "en": "unions",
+          "context": "Plans for a public sector strike tomorrow have been suspended after trade unions agreed a new draft pay deal with the Government.",
+          "title": "Public sector strike suspended as unions agree pay deal"
         },
         {
           "ga": "scoileanna",
@@ -115,16 +115,16 @@
           "title": "TDs not 'decision makers' when contacting HSE - minister"
         },
         {
-          "ga": "teaghlaigh",
-          "en": "families",
-          "context": "The overseas aid charity was set up to help farmers and low-income families in developing countries through donations of dairy cattle, goats and other animals.",
-          "title": "Two held over alleged financial irregularities at Bóthar"
-        },
-        {
           "ga": "díospóireacht",
           "en": "debate",
           "context": "However, she will have to address new claims which emerged during Tuesday's Dáil debate upon her return, and how she does so may determine her immediate political future.",
           "title": "What next for health minister after three weeks of drama?"
+        },
+        {
+          "ga": "teaghlaigh",
+          "en": "families",
+          "context": "The overseas aid charity was set up to help farmers and low-income families in developing countries through donations of dairy cattle, goats and other animals.",
+          "title": "Two held over alleged financial irregularities at Bóthar"
         }
       ]
     },
@@ -135,20 +135,20 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "\"Everything you get in this life, in this game, you have to work your a**e off for.",
-          "title": "Cullen: Sale defeat 'a dose of reality' for Leinster"
+          "context": "\"I think the level and the standard that you play in the Champions Cup is always top quality and I think we were a little bit off in the game and that reflects in the score line and the result,\" Henshaw said.",
+          "title": "Henshaw: Losses 'sting harder' later in career"
         },
         {
           "ga": "imreoirí",
           "en": "players",
-          "context": "Staunton feels as though Crokes have the tools to return to the summit in the coming seasons - if their key players stay involved.",
-          "title": "Staunton: Breakthrough could spark Crokes dominant era"
+          "context": "\"They’re full of quality players and well coached.",
+          "title": "McBryde: Leinster can't brush over Sale loss"
         },
         {
           "ga": "bua",
           "en": "victory",
-          "context": "The Dublin side clinched their first club crown on Saturday after a hard-fought 1-9 to 0-7 victory over Donaghmoyne of Monaghan at Croke Park.",
-          "title": "Staunton: Breakthrough could spark Crokes dominant era"
+          "context": "This is what makes Sale’s victory so significant.",
+          "title": "Off-colour Leinster undone by committed Sale gameplan"
         },
         {
           "ga": "cluiche ceannais",
@@ -159,8 +159,8 @@
         {
           "ga": "foireann",
           "en": "team",
-          "context": "\"I think it’s the measure of a really good team, not the team that wins once off but a team that can repeatedly win over and over again - Dublin’s great team, the Limerick hurlers - every single day there’s someone that’s there, another team that are chomping at the bit to take you off your throne, to take you down, and they can still perform, they can still play to the really high standard.",
-          "title": "Rockett: Latest title proves Sarsfields are one of greats"
+          "context": "If games were settled on the predicted outcome after seeing the team sheets, this one would have been quickly awarded to the dominant Irish province.",
+          "title": "Off-colour Leinster undone by committed Sale gameplan"
         },
         {
           "ga": "cumann",
@@ -177,8 +177,8 @@
         {
           "ga": "cúl",
           "en": "goal",
-          "context": "Michelle Davoren's early goal proved to be the decisive score in a match where Ailbhe Davoren and Niamh Cotter also shone for the winners.",
-          "title": "Staunton: Breakthrough could spark Crokes dominant era"
+          "context": "Tigers fans did not have to wait long for the opener as Matt Crooks' weak shot at goal was pushed in by Spurs goalkeeper Antonin Kinsky in the 10th minute.",
+          "title": "Hull move up to sixth with victory against Tottenham"
         },
         {
           "ga": "curaidh",
@@ -207,8 +207,8 @@
         {
           "ga": "craobh",
           "en": "championship",
-          "context": "Since then, they are unbeaten in the Leinster championship, with the recent victory over Longford Slashers sealing a provincial five-in-a-row.",
-          "title": "Crokes looking for final push to seal memorable journey"
+          "context": "Last Sunday, the Offaly native won the F2 championship at the final round in Abu Dhabi, becoming the first Irish driver to achieve the feat.",
+          "title": "F1 still the goal but IndyCar looks 'appealing' - Dunne"
         },
         {
           "ga": "feachtas",
@@ -219,8 +219,8 @@
         {
           "ga": "gortú",
           "en": "injury",
-          "context": "They beat Poland twice in qualifying last April and Ward justifiably believes her team has since improved, albeit the loss of Chloe Mustaki to an ACL injury is undeniably a blow.",
-          "title": "Preview: Girls in Green step into Gdansk's icy cauldron"
+          "context": "Smith, who has struggled with injury setbacks since his memorable 2023 triumph over Michael van Gerwen, opened the match with six perfect darts and later landed a monster 167 checkout before claiming the opening set.",
+          "title": "Smith rolls back the years to thrill Ally Pally"
         },
         {
           "ga": "bhuaigh",
@@ -237,20 +237,20 @@
         {
           "ga": "idirnáisiúnta",
           "en": "international",
-          "context": "The Ireland international scored his side's fourth try, and played a major role in their first, while the wing capped off his monumental display to win a jackal penalty in the final minutes as the Chiefs chased a way back into the game.",
-          "title": "Hansen inspires Connacht to long awaited win in England"
+          "context": "Leinster's starting team spent November in Irish camp, involved in one way or another in four consecutive international victories.",
+          "title": "Off-colour Leinster undone by committed Sale gameplan"
         },
         {
           "ga": "buaiteoir",
           "en": "winner",
-          "context": "Joshua emerged winner on the scorecards with totals of 114-114, 116-112 and 116-112 to become a three-time world champion, securing the WBA 'super' heavyweight title that was on the line.",
-          "title": "Joshua outpoints Fury in disappointing grudge match"
+          "context": "Former champion Michael Smith put on a vintage display of power scoring to ease past Australian Tour winner Brody Klinge 3-0 and move into the second round of the World Championship at Alexandra Palace.",
+          "title": "Smith rolls back the years to thrill Ally Pally"
         },
         {
           "ga": "scór",
           "en": "score",
-          "context": "Michelle Davoren's early goal proved to be the decisive score in a match where Ailbhe Davoren and Niamh Cotter also shone for the winners.",
-          "title": "Staunton: Breakthrough could spark Crokes dominant era"
+          "context": "Leinster went in at the break with a five point advantage but a 10 minute period just after half-time saw Sale score three tries and set a commanding lead that Leinster will unable to break down.",
+          "title": "Henshaw: Losses 'sting harder' later in career"
         }
       ]
     },
@@ -325,6 +325,12 @@
           "title": "Thousands join rallies for and against new Israeli govt"
         },
         {
+          "ga": "ballstáit",
+          "en": "member states",
+          "context": "The Rome meeting of ministers from member states of the European Space Agency (ESA) comes as Europe aims to develop its own human spaceflight capacity by 2036.",
+          "title": "Europe to allocate first funds for human spaceflight"
+        },
+        {
           "ga": "dlí",
           "en": "law",
           "context": "The bloc's foreign ministers had been expected on Monday to lift sanctions on Ms Rodriguez, imposed in 2018 over actions that the EU said \"undermined democracy and the rule of law in Venezuela\".",
@@ -335,12 +341,6 @@
           "en": "heatwave",
           "context": "France is bracing for its fourth major heatwave of the year, as soaring temperatures and tinder-dry conditions add to pressure on crews battling a giant wildfire near Bordeaux.",
           "title": "Bordeaux braced for heatwave as wildfire battle continues"
-        },
-        {
-          "ga": "ballstáit",
-          "en": "member states",
-          "context": "A total allowable catch is then shared among member states through national quotas.",
-          "title": "Fish quota negotiations set to get under way in Brussels"
         },
         {
           "ga": "inimirce",
@@ -391,34 +391,34 @@
           "title": "Dancing with the Stars reveals two more contestants"
         },
         {
+          "ga": "comhlacht",
+          "en": "company",
+          "context": "Under Soriot, the company has sought to build on strong demand for its varied medicines and progress in its drug pipeline as it targets $80 billion in annual revenue by 2030.",
+          "title": "AstraZeneca to buy obesity drugmaker Rhythm for $11.2bn"
+        },
+        {
           "ga": "fás",
           "en": "growth",
           "context": "It states that regional growth is constrained by deficits in road, rail and energy infrastructure, noting the north west \"suffers from historical underinvestment in critical infrastructure\".",
           "title": "Local authorities seek €6.5bn investment for north west"
         },
         {
-          "ga": "comhlacht",
-          "en": "company",
-          "context": "Ryanair, the largest carrier in Ireland, has long relied on Navitaire, an Amadeus company, for its reservations, after Amadeus bought Navitaire in 2015.",
-          "title": "Could a software glitch disrupt your Christmas flight home?"
-        },
-        {
           "ga": "margadh",
           "en": "market",
-          "context": "Because of how concentrated the market is.",
-          "title": "Could a software glitch disrupt your Christmas flight home?"
+          "context": "There are over 40 car manufacturers in the Irish market, selling almost 150 EV models with additional variations on battery size and more.",
+          "title": "Your essential guide to buying an electric car in 2027"
         },
         {
           "ga": "billiún",
           "en": "billion",
-          "context": "The oil giant said it will sell the North Sea energy operation for up to $3.6 billion (£2.7 billion).",
-          "title": "BP to sell North Sea business for £2.7 billion to Serica"
+          "context": "AstraZeneca has agreed to buy obesity drugmaker Rhythm Pharmaceuticals for up to $11.2 billion in its third-biggest deal ever, bolstering its rare-disease portfolio and strengthening its position in the fast-growing obesity market.",
+          "title": "AstraZeneca to buy obesity drugmaker Rhythm for $11.2bn"
         },
         {
           "ga": "praghsanna",
           "en": "prices",
-          "context": "New figures released today show a sharp fall in pump prices in December, while public electric vehicle charging costs are unchanged.",
-          "title": "Fuel prices see sharp falls in December - AA Ireland"
+          "context": "The various crises around the world have been good for EV sales as buyers try to decouple from the high prices of petrol and diesel.",
+          "title": "Your essential guide to buying an electric car in 2027"
         },
         {
           "ga": "scannán",
@@ -435,8 +435,8 @@
         {
           "ga": "ealaín",
           "en": "art",
-          "context": "For many, there are various barriers to exploring the option of taking up a creative pursuit, be it art, craft, or otherwise.",
-          "title": "How to find the perfect craft to take up"
+          "context": "I found this ‘art of writing’ quite late; I was almost forced to.",
+          "title": "Muster the love - Dagogo Hart goes deep for First Fortnight"
         },
         {
           "ga": "méadú",
@@ -453,14 +453,20 @@
         {
           "ga": "féile",
           "en": "festival",
-          "context": "When Juan Trippe, the then President of Pan American Airlines, first suggested the idea of an Irish nationwide tourism festival based on the 1951 ‘Festival of Britain’, the idea was embraced the Irish government, together with Bord Fáilte Eireann (the Irish Tourist Board).",
-          "title": "How Irish tweed and Avoca Mills influenced couturier Schiaparelli"
+          "context": "Nigerian-Irish playwright, director, performer and theatre-maker Dagogo Hart brings his award-winning play Muster to the 2027 edition of the First Fortnight Mental Health Arts & Culture festival.",
+          "title": "Muster the love - Dagogo Hart goes deep for First Fortnight"
         },
         {
           "ga": "costais",
           "en": "costs",
-          "context": "New figures released today show a sharp fall in pump prices in December, while public electric vehicle charging costs are unchanged.",
-          "title": "Fuel prices see sharp falls in December - AA Ireland"
+          "context": "Of course, you only get the lower fuelling costs if you charge at home or at work or have your own solar.",
+          "title": "Your essential guide to buying an electric car in 2027"
+        },
+        {
+          "ga": "bia",
+          "en": "food",
+          "context": "While food is at the centre of our Christmas celebrations, some of our habits pose a risk for our beloved pets.",
+          "title": "Christmas foods you should never feed your pet"
         },
         {
           "ga": "le chéile",
@@ -473,12 +479,6 @@
           "en": "business",
           "context": "Home fitness is big business; in fact, according to Fortune Business Insights, it is worth $14 billion globally each year.",
           "title": "Review: I put two at-home exercise bikes to the test"
-        },
-        {
-          "ga": "bia",
-          "en": "food",
-          "context": "Every December, the double issue becomes a staple of Irish households thanks to the all-important two-week TV and radio listings (from 19 December - 1 January), 14-day Christmas TV and movie planners, exclusive celebrity interviews, Christmas food recipes, fashion, puzzles, competitions and plenty more.",
-          "title": "The Christmas RTÉ Guide 2026 has dropped"
         },
         {
           "ga": "leabhair",

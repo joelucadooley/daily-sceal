@@ -1,93 +1,96 @@
 {
   "v": 1,
-  "date": "2026-12-14",
-  "from": "2026-12-13",
-  "source": "auto",
-  "title": "HFA awards €750,000 through Social Impact Fund",
-  "link": "https://www.rte.ie/news/business/2026/1212/1602682-housing-finance-agency-funding/",
+  "date": "2026-12-15",
+  "from": "2026-12-14",
+  "source": "post",
+  "title": "Northern Irish star reaches Strictly Come Dancing final",
+  "link": "https://www.rte.ie/entertainment/2026/1214/1602804-northern-irish-star-reaches-strictly-come-dancing-final/",
   "story": [
     [
-      "The Housing Finance Agency (HFA) has announced its largest ",
+      "Northern Irish star reaches Strictly Come Dancing final"
+    ],
+    [
+      "Northern Irish social media star John Nellis has secured a place in the final of Strictly Come Dancing alongside Australian ",
       0,
-      " allocation for its Social Impact Fund since the fund was established in 2020. A total of €750,000 in funding for 21 community-focused initiatives across 10 ",
+      " Delta Goodrem and Olympic gold medallist Tabby Stoecker. Nellis and his professional ",
       1,
-      " has been announced by the HFA. The funding will support ",
+      " Katya Jones made it through to next Saturday's final after seeing off Love Island ",
       2,
-      " that strengthen communities, promote inclusion and improve quality of life for residents. The Social Impact Fund was created to complement the HFA's core activity of financing social and affordable ",
+      " Dani Dyer and her ",
       3,
-      " and it supports facilities and initiatives that enhance the social, economic and community wellbeing of residents. This year the fund has increased from €500,000 to €750,000, with the maximum individual ",
+      " Nikita Kuzmin in Sunday night’s dance-off. It was the first time Nellis and Jones had faced the dance-off in this year’s ",
       4,
-      " rising to €75,000."
+      "."
     ]
   ],
   "questions": [
     {
-      "before": "The Housing Finance Agency (HFA) has announced its largest ",
-      "after": " allocation for its Social Impact Fund since the fund was established in …",
-      "irish": "maoiniú",
-      "english": "funding",
-      "ga": "maoiniú",
-      "en": "funding",
+      "before": "… secured a place in the final of Strictly Come Dancing alongside Australian ",
+      "after": " Delta Goodrem and Olympic gold medallist Tabby Stoecker.",
+      "irish": "amhránaí",
+      "english": "singer",
+      "ga": "amhránaí",
+      "en": "singer",
       "options": [
-        "úrscéal",
-        "cánacha",
-        "maoiniú",
-        "milliún"
+        "laethúil",
+        "gortaigh",
+        "sneachta",
+        "amhránaí"
       ]
     },
     {
-      "before": "A total of €750,000 in funding for 21 community-focused initiatives across 10 ",
-      "after": " has been announced by the HFA.",
-      "irish": "contaetha",
-      "english": "counties",
-      "ga": "contaetha",
-      "en": "counties",
+      "before": "Nellis and his professional ",
+      "after": " Katya Jones made it through to next Saturday's final after seeing off …",
+      "irish": "páirtí damhsa",
+      "english": "dance partner",
+      "ga": "páirtí damhsa",
+      "en": "dance partner",
       "options": [
-        "dlíthiúil",
-        "iarratais",
-        "tuarastal",
-        "contaetha"
+        "páirtí damhsa",
+        "meán náisiúnta",
+        "a thuilleadh",
+        "taistealaithe"
       ]
     },
     {
-      "before": "The funding will support ",
-      "after": " that strengthen communities, promote inclusion and improve quality of life for residents.",
-      "irish": "tionscadail",
-      "english": "projects",
-      "ga": "tionscadail",
-      "en": "projects",
+      "before": "… made it through to next Saturday's final after seeing off Love Island ",
+      "after": " Dani Dyer and her partner Nikita Kuzmin in Sunday night’s dance-off.",
+      "irish": "buaiteoir",
+      "english": "winner",
+      "ga": "buaiteoir",
+      "en": "winner",
       "options": [
-        "gortaithe",
-        "tionscadail",
-        "carthanacht",
-        "custaiméirí"
+        "dlíodóir",
+        "beagnach",
+        "buaiteoir",
+        "reifreann"
       ]
     },
     {
-      "before": "… created to complement the HFA's core activity of financing social and affordable ",
-      "after": " and it supports facilities and initiatives that enhance the social, economic and …",
-      "irish": "tithíocht",
-      "english": "housing",
-      "ga": "tithíocht",
-      "en": "housing",
+      "before": "… Saturday's final after seeing off Love Island winner Dani Dyer and her ",
+      "after": " Nikita Kuzmin in Sunday night’s dance-off.",
+      "irish": "páirtí",
+      "english": "partner",
+      "ga": "páirtí",
+      "en": "partner",
       "options": [
-        "bliantúil",
-        "oifigiúil",
-        "tithíocht",
-        "achtaithe"
+        "páirtí",
+        "fómhar",
+        "scrúdú",
+        "aimsir"
       ]
     },
     {
-      "before": "… the fund has increased from €500,000 to €750,000, with the maximum individual ",
-      "after": " rising to €75,000.",
-      "irish": "gradam",
-      "english": "award",
-      "ga": "gradam",
-      "en": "award",
+      "before": "… first time Nellis and Jones had faced the dance-off in this year’s ",
+      "after": ".",
+      "irish": "sraith",
+      "english": "series",
+      "ga": "sraith",
+      "en": "series",
       "options": [
-        "gradam",
-        "seilbh",
-        "daoine",
+        "sraith",
+        "cultúr",
+        "tograí",
         "crainn"
       ]
     }
