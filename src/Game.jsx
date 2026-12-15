@@ -21,6 +21,13 @@ const PAUSE_WRONG = 1500;
 const CSS = `
 .bn-slot { display: inline-block; padding: 0 .38em; margin: .12em 0; border-radius: 8px; line-height: 1.5; font-weight: 700;
   transition: background-color .25s, color .25s; }
+/* A gap and the "a" or "an" before it keep the width of their widest form,
+   so the story never reflows when a word drops in. */
+.bn-fit { display: inline-grid; }
+.bn-fit > * { grid-area: 1 / 1; }
+.bn-slot.bn-fit { justify-items: center; }
+.bn-ghost { visibility: hidden; font-weight: 700; font-style: normal; }
+.bn-ghost.it { font-style: italic; font-weight: 600; }
 .bn-future { color: ${C.faint}; background: #f2ede6; font-weight: 600; }
 .bn-current { color: ${C.navy}; background: rgba(13,33,55,.06); font-style: italic; font-weight: 600; animation: bnPulse 1.8s ease-in-out infinite; }
 .bn-right { color: ${C.green}; background: #e5f5ea; animation: bnPop .38s ease; }
@@ -206,15 +213,30 @@ export default function GameView({ onStories }) {
                   const s = slotState(piece);
                   const g = qs[piece];
                   return (
-                    <span key={i} data-slot={piece} className={`bn-slot bn-${s}`}>
-                      {s === "right" || s === "wrong" ? g.irish : g.english}
+                    <span key={i} data-slot={piece} className={`bn-slot bn-fit bn-${s}`}>
+                      <span className="bn-ghost" aria-hidden="true">{g.english}</span>
+                      <span className="bn-ghost it" aria-hidden="true">{g.english}</span>
+                      <span className="bn-ghost" aria-hidden="true">{g.irish}</span>
+                      <span>{s === "right" || s === "wrong" ? g.irish : g.english}</span>
                     </span>
                   );
                 }
-                // "a" or "an" before a filled gap agrees with the Irish word.
+                // "a" or "an" before a filled gap agrees with the Irish word,
+                // in a box as wide as "an" so nothing after it moves.
                 const nextGap = para[i + 1];
-                const text = typeof nextGap === "number" && nextGap < picks.length ? beforeGap(piece, qs[nextGap].irish) : piece;
-                return <span key={i}>{text}</span>;
+                if (typeof nextGap !== "number") return <span key={i}>{piece}</span>;
+                const filled = beforeGap(piece, qs[nextGap].irish);
+                const text = nextGap < picks.length ? filled : piece;
+                const a = /(\S+)(\s*)$/.exec(piece), b = /(\S+)(\s*)$/.exec(filled);
+                if (filled === piece || !a || !b || piece.slice(0, a.index) !== filled.slice(0, b.index)) return <span key={i}>{text}</span>;
+                const shown = text === filled ? b : a;
+                return (
+                  <span key={i}>{piece.slice(0, a.index)}<span className="bn-fit" style={{ justifyItems: "end", whiteSpace: "nowrap" }}>
+                    <span className="bn-ghost" aria-hidden="true">{a[1]}</span>
+                    <span className="bn-ghost" aria-hidden="true">{b[1]}</span>
+                    <span>{shown[1]}</span>
+                  </span>{shown[2]}</span>
+                );
               })}
             </p>
           );
