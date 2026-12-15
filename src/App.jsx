@@ -107,6 +107,33 @@ const displayCat = s => {
   return sharpLabel(label, s.title, s.summary, placeIn);
 };
 
+// The headline with its Irish words (titleIr: up to three hand-checked words,
+// marked by the morning run), or the plain English for older stories.
+const headlineParts = s => parseText(s.titleIr || s.title || "");
+
+// Line icons for the bottom bar, like the app's: a newspaper, a pencil in a
+// box, and an "i" for Faoi.
+const navSvg = paths => (
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"
+    strokeLinecap="round" strokeLinejoin="round">{paths}</svg>
+);
+const NAV_ICONS = {
+  feed: navSvg(<>
+    <path d="M4 5h12v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z" />
+    <path d="M16 9h3v9a2 2 0 0 1-2 2" />
+    <path d="M7 9h6M7 12.5h6M7 16h4" />
+  </>),
+  game: navSvg(<>
+    <path d="M11 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5" />
+    <path d="M17.5 3.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z" />
+  </>),
+  about: navSvg(<>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M12 11v5" />
+    <circle cx="12" cy="7.8" r="0.6" fill="currentColor" />
+  </>),
+};
+
 /** Stories for a tab. Inniu gets a spread across sections, newest first. */
 function storiesForSection(stories, sectionId) {
   if (sectionId !== "inniu") {
@@ -967,7 +994,8 @@ function StoryRow({ story, index, onClick, showSummary = true, noBorder = false,
         lineHeight: lead ? 1.12 : 1.3,
         letterSpacing: lead ? "-0.015em" : "normal",
         fontWeight: 700, color: C.text, fontFamily: "Georgia, serif", transition: "color 0.15s",
-      }}>{story.title}</h3>
+      }}>{headlineParts(story).map((p, i) => p.t === "en" ? <span key={i}>{p.v}</span> :
+        <span key={i} title={p.english} style={{ color: C.amber }}>{p.irish}</span>)}</h3>
       {lead && showSummary && (
         <p className="ds-summary" style={{ margin: 0, fontSize: "0.82rem", color: C.muted, lineHeight: 1.6, fontFamily: "system-ui, sans-serif" }}>
           {trimToSentence(story.summary, 460)}
@@ -1674,7 +1702,8 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
       {/* Headline */}
       <div style={{ marginBottom: 24 }}>
         <div className="ds-label" style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 10 }}>{story.categoryIr}<Gloss of={story.categoryIr} /></div>
-        <h1 style={{ margin: "0 0 8px", color: C.navy, fontSize: "clamp(1.3rem,4vw,1.75rem)", lineHeight: 1.2, fontFamily: "Georgia, serif", fontWeight: 700 }}>{story.title}</h1>
+        <h1 style={{ margin: "0 0 8px", color: C.navy, fontSize: "clamp(1.3rem,4vw,1.75rem)", lineHeight: 1.2, fontFamily: "Georgia, serif", fontWeight: 700 }}>{headlineParts(story).map((p, i) => p.t === "en" ? <span key={i}>{p.v}</span> :
+          <WordChip key={i} part={p} active={activeWord === `h${i}`} onToggle={() => setActiveWord(a => a === `h${i}` ? null : `h${i}`)} />)}</h1>
         <div className="ds-ago" style={{ fontSize: "0.72rem", color: C.faint, fontFamily: "system-ui, sans-serif" }}>{storyTimeAgo(story)}</div>
       </div>
      </div>
@@ -3215,9 +3244,9 @@ export default function DailySceal() {
       <nav style={{ position: "fixed", bottom: 0, left: 0, right: 0, background: "rgba(255,255,255,0.96)", borderTop: `1px solid ${C.border}`, backdropFilter: "blur(12px)", WebkitBackdropFilter: "blur(12px)", zIndex: 100 }}>
         <div className="ds-nav" style={{ maxWidth: 640, margin: "0 auto", display: "grid", gridTemplateColumns: "1fr 1fr 1fr" }}>
           {[
-            { id: "feed", label: "Nuacht", icon: "📰" },
-            { id: "game", label: "Bearnaí", icon: "✏️" },
-            { id: "about", label: "Faoi", icon: "🍀" },
+            { id: "feed", label: "Nuacht", icon: NAV_ICONS.feed },
+            { id: "game", label: "Bearnaí", icon: NAV_ICONS.game },
+            { id: "about", label: "Faoi", icon: NAV_ICONS.about },
           ].map(tab => {
             const active = view === tab.id || (tab.id === "feed" && (view === "reading" || view === "opening"));
             return (
@@ -3229,7 +3258,7 @@ export default function DailySceal() {
               style={{ background: "none", border: "none", padding: "11px 0 9px", cursor: "pointer", display: "flex", flexDirection: "column", alignItems: "center", gap: 3, position: "relative" }}
             >
               {active && <span style={{ position: "absolute", top: 0, left: "20%", right: "20%", height: 2, background: C.navy, borderRadius: "0 0 2px 2px" }} />}
-              <span className="ds-nav-icon" aria-hidden="true" style={{ fontSize: "1.1rem" }}>{tab.icon}</span>
+              <span className="ds-nav-icon" aria-hidden="true" style={{ display: "flex", color: C.navy }}>{tab.icon}</span>
               <span className="ds-nav-label" style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.6rem", fontWeight: 700, letterSpacing: "0.07em", textTransform: "uppercase", color: C.amber }}>{tab.label}</span>
             </button>
             );
