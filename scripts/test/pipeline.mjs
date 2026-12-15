@@ -21,7 +21,7 @@ const { loadOverrides, loadDict, focailLists } = await import("../lib/dict.js");
 const { RTE_FEEDS, feedById } = await import("../feeds.js");
 const { run } = await import("../generate.js");
 const {
-  fixArticle, parseText, focalFor, fnv1a64, timeoutSignal,
+  fixArticle, parseText, steadyUnits, focalFor, fnv1a64, timeoutSignal,
   storyAddress, parseStoryAddress, routeFor, addressFor, withAddresses, storyAt, rememberedLevel, rememberLevel,
   regionIn, packGroups, fixedDays, focalForKey, recentDays, dayLabel, dayTabLabel, placeFinder, sharpLabel,
 } = await import("../../src/helpers.js");
@@ -344,6 +344,22 @@ await test("parseText reads markers and nothing else", () => {
   eq(odd.filter(x => x.t === "ir").length, 1, "a stray [[ does not swallow text");
   eq(odd.filter(x => x.t === "ir")[0].irish, "teach", "marker after the stray bracket");
   eq(parseText(undefined).length, 0, "no text");
+});
+
+await test("steadyUnits keeps each line's words the same at every level", () => {
+  const show = u => u.map(forms => forms.map(r => r.map(p => p.t === "en" ? p.v : `<${p.irish}>`).join("")));
+  const u = steadyUnits([
+    "An e-scooter hit the government building.",
+    "An [[scútar|e-scooter]] hit the [[rialtas|government]] building.",
+    "An [[scútar|e-scooter]] hit the [[foirgneamh rialtais|government building]].",
+  ]);
+  eq(JSON.stringify(show(u)), JSON.stringify([
+    ["An", "A", "A"], ["e-scooter", "<scútar>", "<scútar>"], ["hit", "hit", "hit"], ["the", "the", "the"],
+    ["government building.", "<rialtas> building.", "<foirgneamh rialtais>."],
+  ]), "an Irish word's English stays in one unit, and a/an agrees");
+  eq(u[4][2][0].n, 1, "a marker knows its place in its level");
+  eq(steadyUnits(["one story", "another [[scéal|story]]"]), null, "different English");
+  eq(steadyUnits([]), null, "no texts");
 });
 
 await test("timeoutSignal works where AbortSignal.timeout is missing", async () => {

@@ -387,3 +387,69 @@ export function packGroups(groups, cols, more = () => []) {
   }
   return rows.map(({ blocks }) => ({ blocks }));
 }
+
+/**
+ * The same story at several levels, cut into units that wrap into lines the
+ * same way at every level: a unit ends at a space that no level has inside
+ * an Irish word. units[k][n] lists the parts of unit k in texts[n] (parts as
+ * parseText gives them; an Irish part also has `n`, its place among that
+ * text's markers), with "a" or "an" agreeing with an Irish word after it.
+ * Null when the texts are not the same English underneath.
+ */
+export function steadyUnits(texts) {
+  if (!texts?.length) return null;
+  let plain = null;
+  const spans = [];
+  for (const text of texts) {
+    const re = new RegExp(MARKER_RE.source, "g"), src = String(text || "");
+    let s = "", last = 0, n = 0, m;
+    const own = [];
+    while ((m = re.exec(src)) !== null) {
+      s += src.slice(last, m.index);
+      own.push({ s: s.length, e: s.length + m[2].length, irish: m[1], english: m[2], n: n++ });
+      s += m[2];
+      last = m.index + m[0].length;
+    }
+    s += src.slice(last);
+    if (plain === null) plain = s;
+    else if (s !== plain) return null;
+    spans.push(own);
+  }
+  const inside = new Array(plain.length).fill(false);
+  for (const own of spans) for (const sp of own) for (let p = sp.s; p < sp.e; p++) inside[p] = true;
+  const ranges = [];
+  let start = 0;
+  for (let p = 0; p < plain.length; p++) {
+    if ((plain[p] === " " || plain[p] === "\n") && !inside[p]) {
+      if (p > start) ranges.push([start, p]);
+      start = p + 1;
+    }
+  }
+  if (plain.length > start) ranges.push([start, plain.length]);
+
+  const units = ranges.map(() => []);
+  for (const own of spans) {
+    const runs = ranges.map(([a, b]) => {
+      const out = [];
+      let at = a;
+      for (const sp of own) {
+        if (sp.s < a || sp.e > b) continue;
+        if (sp.s > at) out.push({ t: "en", v: plain.slice(at, sp.s), at });
+        out.push({ t: "ir", irish: sp.irish, english: sp.english, n: sp.n });
+        at = sp.e;
+      }
+      if (at < b) out.push({ t: "en", v: plain.slice(at, b), at });
+      return out;
+    });
+    runs.forEach((run, k) => {
+      const tail = run[run.length - 1], next = runs[k + 1]?.[0];
+      if (tail?.t === "en" && next?.t === "ir") {
+        const end = ranges[k][1];
+        tail.v = fixArticle(plain.slice(0, end) + " ", next.irish).slice(tail.at, -1);
+      }
+      run.forEach(p => { delete p.at; });
+      units[k].push(run);
+    });
+  }
+  return units;
+}

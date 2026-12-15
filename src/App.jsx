@@ -1,4 +1,4 @@
-import { useState, useEffect, useLayoutEffect, useRef } from "react";
+import { useState, useEffect, useLayoutEffect, useRef, useMemo, Fragment } from "react";
 // Single source of truth for RTÉ categories, shared with scripts/generate.js.
 // Pure ESM with no Node APIs, so Vite bundles it for the browser fine.
 import { catInfo } from "../scripts/categories.js";
@@ -7,7 +7,7 @@ import { catInfo } from "../scripts/categories.js";
 import places from "../scripts/places.json";
 // Marker parsing, Focal an lae and fetch time limits, tested in Node.
 import {
-  parseText, focalFor, timeoutSignal,
+  parseText, steadyUnits, focalFor, timeoutSignal,
   storyAddress, routeFor, addressFor, withAddresses, storyAt,
   rememberedLevel, rememberLevel, regionIn, packGroups, placeFinder, sharpLabel,
   recentDays, dayLabel, dayTabLabel,
@@ -784,6 +784,72 @@ function WordChip({ part, active, onToggle }) {
         </span>
       )}
     </span>
+  );
+}
+
+/**
+ * A story that keeps its lines as the level changes. Every unit (a word, or
+ * the words an Irish word stands for at any level) is laid out unseen at its
+ * widest form; the lines found there are the lines shown at every level, so
+ * moving the slider changes words but never which line they sit on.
+ */
+function SteadyStory({ texts, showing, activeWord, onToggle }) {
+  const key = texts.join("\u0000");
+  const units = useMemo(() => steadyUnits(texts), [key]);
+  const measure = useRef(null);
+  const [breaks, setBreaks] = useState(() => new Set());
+  useLayoutEffect(() => {
+    const el = measure.current;
+    if (!el) return;
+    const find = () => {
+      const next = [];
+      let top = null;
+      for (let k = 0; k < el.children.length; k++) {
+        const t = el.children[k].offsetTop;
+        if (top !== null && t > top + 2) next.push(k);
+        top = t;
+      }
+      setBreaks(prev => (prev.size === next.length && next.every(k => prev.has(k)) ? prev : new Set(next)));
+    };
+    find();
+    const ro = typeof ResizeObserver === "function" ? new ResizeObserver(find) : null;
+    ro?.observe(el);
+    return () => ro?.disconnect();
+  }, [units]);
+
+  if (!units) {
+    return parseText(texts[showing]).map((p, i) =>
+      p.t === "en" ? <span key={i}>{p.v}</span> :
+        <WordChip key={i} part={p} active={activeWord === i} onToggle={() => onToggle(i)} />
+    );
+  }
+  const show = (run, k) => run.map((p, j) =>
+    p.t === "en" ? <span key={`${k}.${j}`}>{p.v}</span> :
+      <WordChip key={`${k}.${j}`} part={p} active={activeWord === p.n} onToggle={() => onToggle(p.n)} />
+  );
+  return (
+    <>
+      <span ref={measure} aria-hidden="true" className="ds-steady-measure">
+        {units.map((forms, k) => (
+          <Fragment key={k}>
+            {k > 0 && " "}
+            <span className="ds-steady-unit">
+              {forms.map((run, n) => (
+                <span key={n}>{run.map((p, j) =>
+                  p.t === "en" ? <span key={j}>{p.v}</span> : <span key={j} className="ds-steady-ir">{p.irish}</span>
+                )}</span>
+              ))}
+            </span>
+          </Fragment>
+        ))}
+      </span>
+      {units.map((forms, k) => (
+        <Fragment key={k}>
+          {k > 0 && (breaks.has(k) ? <br /> : " ")}
+          {show(forms[showing] || forms[0], k)}
+        </Fragment>
+      ))}
+    </>
   );
 }
 
@@ -1708,18 +1774,19 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
         </>
       ) : (
         <>
-          <div className="ds-body-card" style={{ background: C.card, borderRadius: 10, border: `1px solid ${C.border}`, padding: "22px 20px" }} key={pct}>
+          <div className="ds-body-card" style={{ background: C.card, borderRadius: 10, border: `1px solid ${C.border}`, padding: "22px 20px" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 18, paddingBottom: 14, borderBottom: `1px solid ${C.border}` }}>
               <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.72rem", color: C.muted }}>
                 <span style={{ color: C.amber, fontWeight: 600 }}>{irishCount}</span> Irish {irishCount === 1 ? "word" : "words"} in this story
               </span>
               <span style={{ fontFamily: "system-ui, sans-serif", fontSize: "0.68rem", color: C.faint, fontStyle: "italic" }}>focail Ghaeilge</span>
             </div>
-            <div style={{ fontSize: "clamp(1rem,2.3vw,1.06rem)", lineHeight: 2, color: C.text, fontFamily: "Georgia, serif", marginBottom: 18 }}>
-              {parts.map((p, i) =>
-                p.t === "en" ? <span key={i}>{p.v}</span> :
-                  <WordChip key={i} part={p} active={activeWord === i} onToggle={() => setActiveWord(a => a === i ? null : i)} />
-              )}
+            <div style={{ fontSize: "clamp(1rem,2.3vw,1.06rem)", lineHeight: 2, color: C.text, fontFamily: "Georgia, serif", marginBottom: 18, position: "relative" }}>
+              <SteadyStory
+                texts={SNAP_LEVELS.map(l => (story.levels || {})[l] || story.summary || "")}
+                showing={Math.max(0, SNAP_LEVELS.indexOf(pct))}
+                activeWord={activeWord}
+                onToggle={i => setActiveWord(a => a === i ? null : i)} />
             </div>
             <div style={{ paddingTop: 14, borderTop: `1px solid ${C.border}`, fontFamily: "system-ui, sans-serif", fontSize: "0.73rem", color: C.faint }}>
               Tap any <span style={{ color: C.amber, fontWeight: 600 }}>gold word</span> to see the English
@@ -2894,6 +2961,12 @@ export default function DailySceal() {
   return (
     <div style={{ minHeight: "100vh", background: C.bg }}>
       <style>{`
+        /* SteadyStory's unseen layout: each unit as wide as its widest level.
+           1px narrower than the text, so the shown lines always fit. */
+        .ds-steady-measure { position: absolute; top: 0; left: 0; right: 1px; visibility: hidden; pointer-events: none; }
+        .ds-steady-unit { display: inline-grid; }
+        .ds-steady-unit > * { grid-area: 1 / 1; white-space: nowrap; }
+        .ds-steady-ir { font-weight: 600; padding: 0 2px; }
         @keyframes spin { to { transform: rotate(360deg); } }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
         html, body { margin: 0; padding: 0; }
