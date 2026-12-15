@@ -164,6 +164,38 @@ if (rules) {
   }
 }
 
+// L2: going up a level only adds Irish. Every marker of a level is at each
+// level above, the same Irish in the same place. F1: how many app summaries
+// open with a sentence that has no Irish.
+if (words.levelBelow) {
+  let lost = 0;
+  const lostExamples = [];
+  const firstEmpty = Object.fromEntries(LEVELS.map(p => [p, 0]));
+  const { splitSentences } = await import("../summary.js");
+  for (const r of lib.out) {
+    for (const field of ["levels", "summaryLevels"]) {
+      for (const pct of LEVELS) {
+        const lower = words.levelBelow(pct);
+        if (!lower) continue;
+        const above = new Set(words.markerSpans(r[field][pct]).map(m => `${m.s}:${m.marker}`));
+        for (const m of words.markerSpans(r[field][lower])) {
+          if (above.has(`${m.s}:${m.marker}`)) continue;
+          lost++;
+          if (lostExamples.length < 3) lostExamples.push(`${lower}→${pct} ${m.marker}`);
+        }
+      }
+    }
+    for (const pct of LEVELS) {
+      const plain = words.plainText(r.summaryLevels[pct]);
+      const first = splitSentences(plain)[0] || "";
+      const end = plain.indexOf(first) + first.length;
+      if (!words.markerSpans(r.summaryLevels[pct]).some(m => m.s < end)) firstEmpty[pct]++;
+    }
+  }
+  console.log(`\nApp summaries with no Irish in the first sentence: ${LEVELS.map(p => `${p}% ${firstEmpty[p]}`).join(", ")} of ${lib.out.length}`);
+  if (lost) fail(`${lost} markers missing from the level above (L2), e.g. ${lostExamples.join("; ")}`);
+}
+
 // W6: no marker on a grammar word, a contraction or anything with a digit;
 // G5: taking the markers out (as App.jsx reads them) gives back the input.
 {

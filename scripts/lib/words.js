@@ -955,13 +955,27 @@ export function rankedUnits(tokens, units, pct, dict, ctx = {}, { prefer } = {})
 // a rejected one is never tried again in this text (P4 backfill). Stops at
 // `target` markers, but goes on closing gaps longer than maxGap (P1).
 //   tryUnit(unit) -> marker text or null
-export async function pickMarkers(ranked, { words, sentences, target, pct, tryUnit }) {
+//   kept:  units already marked (the level below's words), never dropped
+//   first: units the first sentence may take if it would have none (F1)
+export async function pickMarkers(ranked, { words, sentences, target, pct, tryUnit, kept = [], first = [] }) {
   const rules = LEVEL_RULES[pct];
   const chosen = [];
   const rejected = new Set();
   const uses = new Map();
   const perSentence = new Map();
   const capOf = n => rules.sentenceCap[sentences.lengths[n] >= rules.longSentence ? 1 : 0];
+  const note = u => {
+    uses.set(u.key, (uses.get(u.key) || 0) + 1);
+    const sn = sentences.ofWord[u.start];
+    perSentence.set(sn, (perSentence.get(sn) || 0) + 1);
+  };
+  for (const u of kept) {
+    chosen.push(u);
+    note(u);
+  }
+  // A kept unit's place is taken, whatever else covers it.
+  const overlapsKept = u => kept.some(k => u.start <= k.end && k.start <= u.end);
+  ranked = ranked.filter(u => !overlapsKept(u));
 
   // The sentence cap gives way in a gap longer than maxGap: no long gaps
   // (P1) matters more than the per-sentence limit (P2). The spacing and the
@@ -1026,15 +1040,35 @@ export async function pickMarkers(ranked, { words, sentences, target, pct, tryUn
           continue;
         }
         chosen.push({ ...u, marker });
-        uses.set(u.key, (uses.get(u.key) || 0) + 1);
-        const sn = sentences.ofWord[u.start];
-        perSentence.set(sn, (perSentence.get(sn) || 0) + 1);
+        note(u);
         picked = true;
         break;
       }
       if (picked) break;
     }
     if (!picked) break;
+  }
+
+  // Rule F1: the first sentence never goes without Irish if a word there
+  // can be marked, by this level's own rules or the first-sentence ones.
+  // Spacing and the repeat cap still hold.
+  if (!chosen.some(u => sentences.ofWord[u.start] === 0)) {
+    const near = u => chosen.some(c => (u.start <= c.end && c.start <= u.end) ||
+      (u.start > c.end && u.start - c.end - 1 < rules.minBetween) ||
+      (c.start > u.end && c.start - u.end - 1 < rules.minBetween));
+    const pool = [...ranked.filter(u => sentences.ofWord[u.start] === 0 && !u.gapOnly), ...first]
+      .filter(u => !rejected.has(u) && !near(u) && !overlapsKept(u) && (uses.get(u.key) || 0) < rules.repeatCap)
+      .sort((x, y) => (y.tier - x.tier) || (y.phrase - x.phrase) || (y.score - x.score) || (x.start - y.start));
+    const tried = new Set();
+    for (const u of pool) {
+      if (tried.has(`${u.i}:${u.j}`)) continue;
+      tried.add(`${u.i}:${u.j}`);
+      const marker = await tryUnit(u);
+      if (!marker) continue;
+      chosen.push({ ...u, marker });
+      note(u);
+      break;
+    }
   }
   return chosen;
 }
@@ -1089,22 +1123,68 @@ export async function irishFor(unit, tokens, deps, ctx = {}) {
   return `[[${irish}|${unit.text}]]`;
 }
 
+// The markers of `keep` (the same text marked at the level below) as units
+// of these tokens, so a level starts with every word the level below has
+// (rule L2). Markers that do not line up with whole tokens are dropped.
+export function keptUnits(tokens, keep) {
+  if (!keep || plainText(keep) !== tokens.join("")) return [];
+  const startAt = new Map(), endAt = new Map();
+  let at = 0, word = 0;
+  tokens.forEach((tok, i) => {
+    const w = isWordToken(tok) ? word++ : -1;
+    startAt.set(at, { i, w });
+    at += tok.length;
+    endAt.set(at, { i, w });
+  });
+  const out = [];
+  for (const m of markerSpans(keep)) {
+    const a = startAt.get(m.s), b = endAt.get(m.e);
+    if (!a || !b || a.w < 0 || b.w < 0) continue;
+    out.push({ i: a.i, j: b.i, start: a.w, end: b.w, text: m.en, key: m.en.toLowerCase(), marker: m.marker, kept: true });
+  }
+  return out;
+}
+
+// Units of the first sentence a level may take when its usual rules leave
+// that sentence with no Irish (rule F1). The app shows only the RSS summary,
+// often one sentence, and about one in seven had none at Beginner. Beginner
+// may then take any dictionary word, not only nouns, but still no -ly, -ing
+// or -ed word and never machine Irish; Foundation may take a machine noun
+// there without the gap repair's 12-word gap.
+export function firstSentenceUnits(tokens, units, pct, dict, ctx, sentences, { prefer } = {}) {
+  const out = [];
+  for (const u of units) {
+    if (sentences.ofWord[u.start] !== 0) continue;
+    const r = rankUnit(u, tokens, pct, dict, ctx);
+    if (!r) continue;
+    const ok = tierAllowed(r.tier, pct) || tierAllowed(r.tier, pct, { gapRepair: true }) ||
+      (r.tier === 2 && r.score >= 0);
+    if (!ok || (r.tier <= 1 && r.score < 0)) continue;
+    const score = r.score + (prefer && prefer.has(u.key) ? 2 : 0);
+    out.push({ ...u, ...r, score, gapOnly: false });
+  }
+  return out;
+}
+
 // Mark about pct% of the candidate units in `text` as [[irish|english]].
 // deps: { dict, lookup, onRejected? }. onRejected(word, irish) is told about
 // machine results that fail isGoodTranslation, for the run counters.
 // opts: { ctx, prefer }: prefer is a Set of lowercase English to favour.
-export async function buildLevel(text, pct, deps, { ctx = {}, prefer } = {}) {
+export async function buildLevel(text, pct, deps, { ctx = {}, prefer, keep } = {}) {
   const { dict } = deps;
   const tokens = tokenize(text);
   const units = candidateUnits(tokens, pct, dict, ctx);
   const ranked = rankedUnits(tokens, units, pct, dict, ctx, { prefer });
   const words = tokens.filter(isWordToken).length;
+  const sentences = sentenceMap(text);
   const chosen = await pickMarkers(ranked, {
     words,
-    sentences: sentenceMap(text),
+    sentences,
     target: Math.ceil(units.length * (pct / 100) * DENSITY[pct]),
     pct,
     tryUnit: u => irishFor(u, tokens, deps, ctx),
+    kept: keptUnits(tokens, keep),
+    first: firstSentenceUnits(tokens, units, pct, dict, ctx, sentences, { prefer }),
   });
 
   const marked = new Map(chosen.map(u => [u.i, u]));
@@ -1254,6 +1334,8 @@ export function markHeadline(title, dict, ctx = {}) {
 // funding goals in the app: the sentence-alignment approach isn't reliable
 // enough to ship, so we don't generate them at all.
 export const LEVELS = [10, 25, 50];
+// The level each level builds on (rule L2), or undefined for Beginner.
+export const levelBelow = pct => LEVELS[LEVELS.indexOf(pct) - 1];
 
 // Everything processStory marks for one story: the article levels, the
 // summary levels for the iOS app and the headline. Shared with the archive
@@ -1266,7 +1348,7 @@ export async function markStory({ title, text, rss, ctx }, deps, { pause, log, w
   for (const pct of LEVELS) {
     if (log) log(`  Generating ${pct}% level...`);
     try {
-      levels[pct] = await buildLevel(text, pct, deps, { ctx });
+      levels[pct] = await buildLevel(text, pct, deps, { ctx, keep: levels[levelBelow(pct)] });
     } catch (err) {
       if (warn) warn(`  Failed level ${pct}: ${err.message}`);
       levels[pct] = text;
@@ -1277,10 +1359,12 @@ export async function markStory({ title, text, rss, ctx }, deps, { pause, log, w
   // Summary-only levels for the iOS app. Run after the full levels so the
   // translation cache is already warm: nearly every word in the summary has
   // just been looked up, so this costs almost no extra MyMemory calls.
+  // Each level starts from the one below it, article and summary alike, so
+  // going up a level only ever adds Irish (rule L2).
   const summaryLevels = {};
   for (const pct of LEVELS) {
     try {
-      summaryLevels[pct] = await buildLevel(rss, pct, deps, { ctx, prefer: markedKeys(levels[pct] || "") });
+      summaryLevels[pct] = await buildLevel(rss, pct, deps, { ctx, prefer: markedKeys(levels[pct] || ""), keep: summaryLevels[levelBelow(pct)] });
     } catch (err) {
       if (warn) warn(`  Failed summary level ${pct}: ${err.message}`);
       summaryLevels[pct] = rss;
@@ -1292,3 +1376,22 @@ export async function markStory({ title, text, rss, ctx }, deps, { pause, log, w
   const titleIr = markHeadline(title, deps.dict, ctx);
   return { levels, summaryLevels, titleIr };
 }
+
+// ---- Marked text ----
+
+const MARKER_RE = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
+
+// Markers of a marked text with their offsets in its plain (English) text.
+export function markerSpans(text) {
+  const out = [];
+  let plain = 0, last = 0;
+  for (const m of text.matchAll(MARKER_RE)) {
+    plain += m.index - last;
+    out.push({ s: plain, e: plain + m[2].length, ga: m[1], en: m[2], marker: m[0] });
+    plain += m[2].length;
+    last = m.index + m[0].length;
+  }
+  return out;
+}
+
+export const plainText = text => text.replace(MARKER_RE, "$2");

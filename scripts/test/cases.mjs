@@ -847,5 +847,26 @@ await test("every Irish label the site shows has its English beside it", async (
 });
 
 if (net.blocked.length) { failed++; console.log(`FAIL network calls: ${net.blocked[0]}`); }
+// ---- Progressive levels and first sentences (rules L2, F1) ----
+
+await test("going up a level only adds Irish, article and summary (L2)", async () => {
+  const text = "The hospital opened a new ward in the city on Monday. The minister for health said the government " +
+    "would build more homes and schools in the region next year. Workers at the hospital welcomed the plan.";
+  const r = await words.markStory({ title: "Hospital opens new ward", text, rss: text.split(". ")[0] + ".", ctx: NEWS }, deps);
+  for (const field of ["levels", "summaryLevels"]) {
+    for (const [lo, hi] of [[10, 25], [25, 50]]) {
+      const above = new Set(words.markerSpans(r[field][hi]).map(m => `${m.s}:${m.marker}`));
+      for (const m of words.markerSpans(r[field][lo])) assert(above.has(`${m.s}:${m.marker}`), `${field} ${lo}→${hi} lost ${m.marker}`);
+    }
+  }
+});
+
+await test("a first sentence with no noun to mark takes another dictionary word at Beginner (F1)", async () => {
+  const out = await level("Ireland's Daniel Wiffen has won silver in the 1500m freestyle in Beijing.", 10, SPORT);
+  assert(markers(out).length === 1, out);
+  const plain = await level("Kielty says they are all watching it closely on Monday.", 10);
+  assert(!markers(plain).length, `nothing from the dictionary to mark: ${plain}`);
+});
+
 console.log(`${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);
