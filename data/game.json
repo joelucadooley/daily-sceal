@@ -1,97 +1,96 @@
 {
   "v": 1,
-  "date": "2026-12-15",
-  "from": "2026-12-14",
+  "date": "2026-12-16",
+  "from": "2026-12-15",
   "source": "post",
-  "title": "Northern Irish star reaches Strictly Come Dancing final",
-  "link": "https://www.rte.ie/entertainment/2026/1214/1602804-northern-irish-star-reaches-strictly-come-dancing-final/",
+  "title": "Outrage as Australian far-right leader gives deer a pint",
+  "link": "https://www.rte.ie/news/2026/1215/1602932-australia-raindeer-pint/",
   "story": [
     [
-      "Northern Irish star reaches Strictly Come Dancing final"
+      0,
+      " as Australian far-right ",
+      1,
+      " gives deer a pint"
     ],
     [
-      "Northern Irish social media star John Nellis has secured a place in the final of Strictly Come Dancing alongside Australian ",
-      0,
-      " Delta Goodrem and Olympic gold medallist Tabby Stoecker. Nellis and his professional ",
-      1,
-      " Katya Jones made it through to next Saturday's final after seeing off Love Island ",
+      "Australian far-right leader Pauline Hanson has been ",
       2,
-      " Dani Dyer and her ",
+      " by animal rights activists after being filmed feeding a reindeer a pint of Guinness at a photo-op. Ms Hanson took a ",
       3,
-      " Nikita Kuzmin in Sunday night’s dance-off. It was the first time Nellis and Jones had faced the dance-off in this year’s ",
+      " on a sleigh pulled by two reindeer in Boonah in rural southeast Queensland, currently sweltering in well over 30C of summer heat. Stopping for a ",
       4,
-      "."
+      ", she held the glass of stout under the nose of one of the reindeer, which lapped it up."
     ]
   ],
   "questions": [
     {
-      "before": "… secured a place in the final of Strictly Come Dancing alongside Australian ",
-      "after": " Delta Goodrem and Olympic gold medallist Tabby Stoecker.",
-      "irish": "amhránaí",
-      "english": "singer",
-      "ga": "amhránaí",
-      "en": "singer",
+      "before": "",
+      "after": " as Australian far-right leader gives deer a pint",
+      "irish": "Fearg",
+      "english": "Outrage",
+      "ga": "fearg",
+      "en": "outrage",
       "options": [
-        "laethúil",
-        "gortaigh",
-        "sneachta",
-        "amhránaí"
+        "Oíche",
+        "Duais",
+        "Grúpa",
+        "Fearg"
       ]
     },
     {
-      "before": "Nellis and his professional ",
-      "after": " Katya Jones made it through to next Saturday's final after seeing off …",
-      "irish": "páirtí damhsa",
-      "english": "dance partner",
-      "ga": "páirtí damhsa",
-      "en": "dance partner",
+      "before": "Outrage as Australian far-right ",
+      "after": " gives deer a pint",
+      "irish": "ceannaire",
+      "english": "leader",
+      "ga": "ceannaire",
+      "en": "leader",
       "options": [
-        "páirtí damhsa",
-        "meán náisiúnta",
-        "a thuilleadh",
-        "taistealaithe"
+        "seachtain",
+        "ceannaire",
+        "eisimirce",
+        "oirthear"
       ]
     },
     {
-      "before": "… made it through to next Saturday's final after seeing off Love Island ",
-      "after": " Dani Dyer and her partner Nikita Kuzmin in Sunday night’s dance-off.",
-      "irish": "buaiteoir",
-      "english": "winner",
-      "ga": "buaiteoir",
-      "en": "winner",
+      "before": "Australian far-right leader Pauline Hanson has been ",
+      "after": " by animal rights activists after being filmed feeding a reindeer a pint …",
+      "irish": "cáinte",
+      "english": "criticised",
+      "ga": "cáinte",
+      "en": "criticised",
       "options": [
-        "dlíodóir",
-        "beagnach",
-        "buaiteoir",
-        "reifreann"
+        "teanga",
+        "cáinte",
+        "seilbh",
+        "trácht"
       ]
     },
     {
-      "before": "… Saturday's final after seeing off Love Island winner Dani Dyer and her ",
-      "after": " Nikita Kuzmin in Sunday night’s dance-off.",
-      "irish": "páirtí",
-      "english": "partner",
-      "ga": "páirtí",
-      "en": "partner",
+      "before": "Ms Hanson took a ",
+      "after": " on a sleigh pulled by two reindeer in Boonah in rural southeast …",
+      "irish": "turas",
+      "english": "ride",
+      "ga": "turas",
+      "en": "ride",
       "options": [
-        "páirtí",
-        "fómhar",
-        "scrúdú",
-        "aimsir"
+        "molta",
+        "turas",
+        "duais",
+        "maith"
       ]
     },
     {
-      "before": "… first time Nellis and Jones had faced the dance-off in this year’s ",
-      "after": ".",
-      "irish": "sraith",
-      "english": "series",
-      "ga": "sraith",
-      "en": "series",
+      "before": "Stopping for a ",
+      "after": ", she held the glass of stout under the nose of one …",
+      "irish": "deoch",
+      "english": "drink",
+      "ga": "deoch",
+      "en": "drink",
       "options": [
-        "sraith",
-        "cultúr",
-        "tograí",
-        "crainn"
+        "deoch",
+        "maith",
+        "scoil",
+        "poist"
       ]
     }
   ]

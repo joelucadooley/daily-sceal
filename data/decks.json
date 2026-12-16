@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T08:38:25.929Z",
-  "days": 198,
+  "generated": "2026-12-16T08:38:26.633Z",
+  "days": 199,
   "decks": [
     {
       "id": "eire",
@@ -13,16 +13,16 @@
           "title": "Universities warn of €24m hit as student-visa refusal rates rise"
         },
         {
+          "ga": "ospidéal",
+          "en": "hospital",
+          "context": "Master of the Rotunda Seán Daly has warned that the delays would result in \"significant risk in terms of providing optimum care\" to patients transferred to the hospital from all over the country.",
+          "title": "Cabinet to consider fast-tracking new Rotunda care wing"
+        },
+        {
           "ga": "aire",
           "en": "minister",
           "context": "Israel's new foreign affairs minister, Yair Lapid, who took over the role after Benjamin Netanyahu was ousted as prime minister by Gadi Eisenkot's coalition, made the announcement earlier this afternoon.",
           "title": "Government welcomes Israel's plan to reopen Irish embassy"
-        },
-        {
-          "ga": "ospidéal",
-          "en": "hospital",
-          "context": "The MRCI has warned that hospital waiting lists, nursing homes, housing delivery and MetroLink will be threatened.",
-          "title": "Government's citizenship changes 'reckless' - MRCI"
         },
         {
           "ga": "oibrithe",
@@ -43,28 +43,28 @@
           "title": "Work under way on petrol and diesel price comparison tool"
         },
         {
+          "ga": "páistí",
+          "en": "children",
+          "context": "The advocacy service for children in care, EPIC (Empowering People in Care), has called for legislative changes to strengthen protections for separated children and unaccompanied minors seeking international protection when they turn 18.",
+          "title": "Bid for support for separated children entering adulthood"
+        },
+        {
           "ga": "dlíthiúil",
           "en": "legal",
           "context": "It is a legal requirement for forecourts to report any price changes to the Fuel Finder scheme within 30 minutes.",
           "title": "Work under way on petrol and diesel price comparison tool"
         },
         {
-          "ga": "páistí",
-          "en": "children",
-          "context": "It noted that nearly one in four, or 23%, of consumers are worried about paying for Christmas, rising to almost one in three for households with children.",
-          "title": "The cost of Christmas - more spending and consumer debt"
-        },
-        {
           "ga": "daoine óga",
           "en": "young people",
-          "context": "The reforms are intended to support public health, particularly the protection of young people, while ensuring a more consistent approach across the EU Single Market.",
-          "title": "EU ministers to discuss tax on vapes, nicotine products"
+          "context": "At a briefing in Leinster House, EPIC highlighted concerns that many young people are excluded from statutory aftercare entitlements and risk becoming homeless when they leave the care system.",
+          "title": "Bid for support for separated children entering adulthood"
         },
         {
           "ga": "mic léinn",
           "en": "students",
-          "context": "While the volume of non-EU students applying to study in Ireland has been falling since a peak in 2024, the percentage of applicants being refused has steadily climbed.",
-          "title": "Universities warn of €24m hit as student-visa refusal rates rise"
+          "context": "Last week also saw students at one school voice strong concern over AACs and additional stress, and AI.",
+          "title": "Naughton unveils new Senior Cycle redevelopment measures"
         },
         {
           "ga": "scéim",
@@ -85,16 +85,28 @@
           "title": "Two more unions vote to accept new public sector pay deal"
         },
         {
+          "ga": "urlabhraí",
+          "en": "spokesperson",
+          "context": "A spokesperson for the group said the crisis had \"effectively frozen parts of the property market, leaving families financially trapped through no fault of their own\".",
+          "title": "Banks, insurers urged to help defective block homeowners"
+        },
+        {
+          "ga": "múinteoirí",
+          "en": "teachers",
+          "context": "Last week the committee heard strong criticism from teachers and academics as to how they had been treated on subject development groups set up by the NCCA to advise on curriculum change.",
+          "title": "Naughton unveils new Senior Cycle redevelopment measures"
+        },
+        {
+          "ga": "othair",
+          "en": "patients",
+          "context": "Master of the Rotunda Seán Daly has warned that the delays would result in \"significant risk in terms of providing optimum care\" to patients transferred to the hospital from all over the country.",
+          "title": "Cabinet to consider fast-tracking new Rotunda care wing"
+        },
+        {
           "ga": "iarratas",
           "en": "application",
           "context": "Little Vista, a Dublin-based childcare management software operator that describes itself as an \"all-in-one\" childcare management application, informed affected organisations of the breach, that it said resulted in unauthorised access to data.",
           "title": "Possible data breach at Dublin crèche software provider"
-        },
-        {
-          "ga": "urlabhraí",
-          "en": "spokesperson",
-          "context": "A spokesperson for Ms Carroll MacNeill confirmed she had received correspondence from the CUH CEO in recent days.",
-          "title": "CUH boss Jennifer Kearney accepts health minister apology"
         },
         {
           "ga": "cóireáil",
@@ -103,28 +115,16 @@
           "title": "Paid leave for early miscarriage to be provided next year"
         },
         {
-          "ga": "múinteoirí",
-          "en": "teachers",
-          "context": "At an Oireachtas committee hearing yesterday, maths and science academics and teachers expressed strong misgivings about AACs.",
-          "title": "AI concerns as LC Physics students complete assessments"
-        },
-        {
-          "ga": "othair",
-          "en": "patients",
-          "context": "Ms Carroll MacNeill has denied seeking preferential treatment for patients in engagements with the HSE.",
-          "title": "TDs not 'decision makers' when contacting HSE - minister"
+          "ga": "teaghlaigh",
+          "en": "families",
+          "context": "A spokesperson for the group said the crisis had \"effectively frozen parts of the property market, leaving families financially trapped through no fault of their own\".",
+          "title": "Banks, insurers urged to help defective block homeowners"
         },
         {
           "ga": "díospóireacht",
           "en": "debate",
           "context": "However, she will have to address new claims which emerged during Tuesday's Dáil debate upon her return, and how she does so may determine her immediate political future.",
           "title": "What next for health minister after three weeks of drama?"
-        },
-        {
-          "ga": "teaghlaigh",
-          "en": "families",
-          "context": "The overseas aid charity was set up to help farmers and low-income families in developing countries through donations of dairy cattle, goats and other animals.",
-          "title": "Two held over alleged financial irregularities at Bóthar"
         }
       ]
     },
@@ -135,50 +135,50 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "\"I think the level and the standard that you play in the Champions Cup is always top quality and I think we were a little bit off in the game and that reflects in the score line and the result,\" Henshaw said.",
-          "title": "Henshaw: Losses 'sting harder' later in career"
+          "context": "Bristol substitute Harry Randall touched down to pull his side within a point with plenty of time on the clock but a late goal-line stand from Munster, culminating in a forced penalty to end the game, ensured the points came back across the Irish Sea.",
+          "title": "Leamy: Bears battle shows Munster 'team they want to be'"
         },
         {
           "ga": "imreoirí",
           "en": "players",
-          "context": "\"They’re full of quality players and well coached.",
-          "title": "McBryde: Leinster can't brush over Sale loss"
+          "context": "Munster's incredible act of defiance in Ashton Gate last Saturday - where they went down to 12 players for eight minutes in the first half, and still managed to keep home side Bristol at bay - is a snapshot of the \"team they want to be\", according to defence coach Denis Leamy.",
+          "title": "Leamy: Bears battle shows Munster 'team they want to be'"
         },
         {
           "ga": "bua",
           "en": "victory",
-          "context": "This is what makes Sale’s victory so significant.",
-          "title": "Off-colour Leinster undone by committed Sale gameplan"
+          "context": "Troy Parrott started for Real Betis in their 3-0 Copa del Rey victory away to Zamora on Tuesday evening but the Dubliner cut a frustrated figure as he was once again withdrawn on the hour mark.",
+          "title": "Parrott starts as Betis avoid Copa del Rey upset"
         },
         {
           "ga": "cluiche ceannais",
           "en": "final",
-          "context": "\"Five All-Irelands, their ninth All-Ireland final since 2016 and they’ve won five of them.",
-          "title": "Rockett: Latest title proves Sarsfields are one of greats"
+          "context": "He helped Waterford secure Allianz Hurling League success in 2015 and 2022, and was part of the team that reached the All-Ireland final in 2017, which they lost to Galway.",
+          "title": "Waterford star Bennett confirms inter-county retirement"
         },
         {
           "ga": "foireann",
           "en": "team",
-          "context": "If games were settled on the predicted outcome after seeing the team sheets, this one would have been quickly awarded to the dominant Irish province.",
-          "title": "Off-colour Leinster undone by committed Sale gameplan"
+          "context": "Munster's incredible act of defiance in Ashton Gate last Saturday - where they went down to 12 players for eight minutes in the first half, and still managed to keep home side Bristol at bay - is a snapshot of the \"team they want to be\", according to defence coach Denis Leamy.",
+          "title": "Leamy: Bears battle shows Munster 'team they want to be'"
         },
         {
           "ga": "cumann",
           "en": "club",
-          "context": "The Dublin side clinched their first club crown on Saturday after a hard-fought 1-9 to 0-7 victory over Donaghmoyne of Monaghan at Croke Park.",
-          "title": "Staunton: Breakthrough could spark Crokes dominant era"
+          "context": "\"This is a big club, one of the best in the world, and you need to be serious and work hard every day.",
+          "title": "Maresca hails Cherki for inspiring 'serious' Man City"
         },
         {
           "ga": "bainisteoir",
           "en": "manager",
-          "context": "At the heart of the Sarsfields success story has been the McGrath family, with Michael ‘Hopper’ McGrath as the team’s manager and his daughters playing their part on the field.",
-          "title": "Rockett: Latest title proves Sarsfields are one of greats"
+          "context": "City manager Maresca dropped the 23-year-old for last month's trip to Arsenal because of his attitude in training and he has featured only sporadically since, but he made the most of his opportunity against the Bantams.",
+          "title": "Maresca hails Cherki for inspiring 'serious' Man City"
         },
         {
           "ga": "cúl",
           "en": "goal",
-          "context": "Tigers fans did not have to wait long for the opener as Matt Crooks' weak shot at goal was pushed in by Spurs goalkeeper Antonin Kinsky in the 10th minute.",
-          "title": "Hull move up to sixth with victory against Tottenham"
+          "context": "Cherki scored a goal and provided a hat-trick of assists as the holders thrashed their 10-man League One visitors 5-0 at the Etihad Stadium to ease into the semi-finals.",
+          "title": "Maresca hails Cherki for inspiring 'serious' Man City"
         },
         {
           "ga": "curaidh",
@@ -189,8 +189,8 @@
         {
           "ga": "peil",
           "en": "football",
-          "context": "Then, Cora discusses Kilmacud Crokes’ triumph over Donaghmoyne in the senior football decider to clinch a first ever All-Ireland title.",
-          "title": "RTÉ GAA podcast: Crokes climb summit, Sarsfields prevail"
+          "context": "Cricket and flag football edged closer to inclusion in the Brisbane 2032 Olympics on Tuesday after the IOC added them to ⁠a list for final review that includes field hockey, water polo, golf and modern pentathlon, which failed to make the automatic cut.",
+          "title": "Cricket in mix for 2032 Brisbane Games but golf a doubt"
         },
         {
           "ga": "sraith",
@@ -205,6 +205,12 @@
           "title": "Palace hold on to leave United second from bottom"
         },
         {
+          "ga": "gortú",
+          "en": "injury",
+          "context": "Paying tribute to Bennett, a Waterford GAA statement read: \"His determination and resilience, particularly in overcoming significant injury setbacks throughout his career, are testament to his character and dedication to representing his county.",
+          "title": "Waterford star Bennett confirms inter-county retirement"
+        },
+        {
           "ga": "craobh",
           "en": "championship",
           "context": "Last Sunday, the Offaly native won the F2 championship at the final round in Abu Dhabi, becoming the first Irish driver to achieve the feat.",
@@ -217,12 +223,6 @@
           "title": "Connacht out to end English hoodoo in Exeter"
         },
         {
-          "ga": "gortú",
-          "en": "injury",
-          "context": "Smith, who has struggled with injury setbacks since his memorable 2023 triumph over Michael van Gerwen, opened the match with six perfect darts and later landed a monster 167 checkout before claiming the opening set.",
-          "title": "Smith rolls back the years to thrill Ally Pally"
-        },
-        {
           "ga": "bhuaigh",
           "en": "won",
           "context": "Having dominated Leinster in recent seasons - Crokes have won the last five provincial titles - this is the first time they’ve made the All-Ireland breakthrough, having lost the 2024 decider to Kilkerrin-Clonberne.",
@@ -231,14 +231,14 @@
         {
           "ga": "contae",
           "en": "county",
-          "context": "A little over four years ago, they took down Thomas Davis at Parnell Park to secure a first ever county title.",
-          "title": "Crokes looking for final push to seal memorable journey"
+          "context": "Paying tribute to Bennett, a Waterford GAA statement read: \"His determination and resilience, particularly in overcoming significant injury setbacks throughout his career, are testament to his character and dedication to representing his county.",
+          "title": "Waterford star Bennett confirms inter-county retirement"
         },
         {
           "ga": "idirnáisiúnta",
           "en": "international",
-          "context": "Leinster's starting team spent November in Irish camp, involved in one way or another in four consecutive international victories.",
-          "title": "Off-colour Leinster undone by committed Sale gameplan"
+          "context": "Ulster have been boosted by the return of Ireland international Rob Baloucone to training, with the winger in contention to feature in Friday's URC clash against Ospreys at Affidea Stadium.",
+          "title": "Baloucoune boost for Ulster, injury concerns at hooker"
         },
         {
           "ga": "buaiteoir",
@@ -327,8 +327,8 @@
         {
           "ga": "ballstáit",
           "en": "member states",
-          "context": "The Rome meeting of ministers from member states of the European Space Agency (ESA) comes as Europe aims to develop its own human spaceflight capacity by 2036.",
-          "title": "Europe to allocate first funds for human spaceflight"
+          "context": "Ireland has been blocked from securing an additional €43 million in fish quotas for 2027, after a number of EU member states opposed the \"Hague Preferences\" during annual negotiations in Brussels.",
+          "title": "Minister accuses EU partners of 'betrayal' on fish quotas"
         },
         {
           "ga": "dlí",
@@ -349,10 +349,10 @@
           "title": "Trump proposes Miller as a presidential candidate in 2028"
         },
         {
-          "ga": "mionlach",
-          "en": "minority",
-          "context": "After inconclusive elections on 27 October, Mr Eisenkot cobbled together a diverse coalition that ranges from left to right, includes secular and ultra-Orthodox Jews and enjoys outside support from Israel's Arab minority.",
-          "title": "Eisenkot on course to become Israel's prime minister"
+          "ga": "ceadúnas",
+          "en": "licence",
+          "context": "Currently the licence fee only applies to households using the BBC's ‌iPlayer streaming ⁠platform and watching or recording live television on any channel or service, including those of commercial rivals.",
+          "title": "UK to replace TV licence fee with levy on all households"
         },
         {
           "ga": "bhris",
@@ -361,22 +361,22 @@
           "title": "Drones, darts, elephants: Tiger evades capture in India"
         },
         {
+          "ga": "mionlach",
+          "en": "minority",
+          "context": "After inconclusive elections on 27 October, Mr Eisenkot cobbled together a diverse coalition that ranges from left to right, includes secular and ultra-Orthodox Jews and enjoys outside support from Israel's Arab minority.",
+          "title": "Eisenkot on course to become Israel's prime minister"
+        },
+        {
+          "ga": "iascaireacht",
+          "en": "fishing",
+          "context": "The two-day EU Agriculture and Fisheries Council meeting of ministers, chaired by Minister Heydon, concluded in Brussels in the early hours of this morning with political agreement reached on fishing opportunities for 2027.",
+          "title": "Minister accuses EU partners of 'betrayal' on fish quotas"
+        },
+        {
           "ga": "ambasadóir",
           "en": "ambassador",
           "context": "US President Donald Trump announced that UN ambassador Mike Waltz will serve as the next White House Press Secretary.",
           "title": "Trump names Mike Waltz as White House Press Secretary"
-        },
-        {
-          "ga": "ollscoil",
-          "en": "university",
-          "context": "A growing number of public school districts, college and university campuses announced they were suspending classes today, or shifting to online-only instruction for the day.",
-          "title": "California braces for widespread flooding from storm"
-        },
-        {
-          "ga": "breithlá",
-          "en": "birthday",
-          "context": "Mr White's UFC staged a bloody cage fight on the White House South Lawn on Mr Trump's 80th birthday in June, and he appeared on stage with Mr Trump during his re-election victory speech in 2024.",
-          "title": "Trump 'only kidding' over press role offer to UFC boss"
         }
       ]
     },
@@ -405,8 +405,8 @@
         {
           "ga": "margadh",
           "en": "market",
-          "context": "There are over 40 car manufacturers in the Irish market, selling almost 150 EV models with additional variations on battery size and more.",
-          "title": "Your essential guide to buying an electric car in 2027"
+          "context": "Pivotal said today's deal gives it an established, technology-led business in the growing Irish mortgage market.",
+          "title": "UK's Pivotal agrees deal to buy Ireland's doddl"
         },
         {
           "ga": "billiún",
@@ -469,22 +469,16 @@
           "title": "Christmas foods you should never feed your pet"
         },
         {
+          "ga": "gnó",
+          "en": "business",
+          "context": "Pivotal said today's deal gives it an established, technology-led business in the growing Irish mortgage market.",
+          "title": "UK's Pivotal agrees deal to buy Ireland's doddl"
+        },
+        {
           "ga": "le chéile",
           "en": "together",
           "context": "If you’re interested in doing some taster workshops and the local library doesn’t have what you want, try contacting your community centre, parish hall, LGBTQI+ centre, or gender-specific groups like Men’s Groups and Women’s Centres, which are all places that also offer a range of options for local communities to create together.",
           "title": "How to find the perfect craft to take up"
-        },
-        {
-          "ga": "gnó",
-          "en": "business",
-          "context": "Home fitness is big business; in fact, according to Fortune Business Insights, it is worth $14 billion globally each year.",
-          "title": "Review: I put two at-home exercise bikes to the test"
-        },
-        {
-          "ga": "leabhair",
-          "en": "books",
-          "context": "It was somewhere I had studied in history books throughout my school years, but it was only recently that I made the journey to experience it for myself – and I was genuinely blown away.",
-          "title": "10 mythological sites in Ireland to discover"
         },
         {
           "ga": "léiríonn",
@@ -499,10 +493,16 @@
           "title": "Fed raises rates, signals more increases in 2027"
         },
         {
-          "ga": "amharclann",
-          "en": "theatre",
-          "context": "Following a record busy year, the programme will finish on a high note, with 30 events receiving support throughout the month of December from seasonal Christmas concerts to theatre productions of festive favourites and a host of photography and art exhibitions.",
-          "title": "RTÉ Supporting the Arts celebrates record year"
+          "ga": "leabhair",
+          "en": "books",
+          "context": "It was somewhere I had studied in history books throughout my school years, but it was only recently that I made the journey to experience it for myself – and I was genuinely blown away.",
+          "title": "10 mythological sites in Ireland to discover"
+        },
+        {
+          "ga": "cultúr",
+          "en": "culture",
+          "context": "From deep dives into trending topics and pop culture moments, to dishing about their day-to-day hijinks, the two boys from Cork have hoards of fans obsessed.",
+          "title": "Kevin and Pj on why we should get comfortable with embarrassment"
         }
       ]
     }
