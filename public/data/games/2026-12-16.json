@@ -1,0 +1,97 @@
+{
+  "v": 1,
+  "date": "2026-12-16",
+  "from": "2026-12-15",
+  "source": "post",
+  "title": "Outrage as Australian far-right leader gives deer a pint",
+  "link": "https://www.rte.ie/news/2026/1215/1602932-australia-raindeer-pint/",
+  "story": [
+    [
+      0,
+      " as Australian far-right ",
+      1,
+      " gives deer a pint"
+    ],
+    [
+      "Australian far-right leader Pauline Hanson has been ",
+      2,
+      " by animal rights activists after being filmed feeding a reindeer a pint of Guinness at a photo-op. Ms Hanson took a ",
+      3,
+      " on a sleigh pulled by two reindeer in Boonah in rural southeast Queensland, currently sweltering in well over 30C of summer heat. Stopping for a ",
+      4,
+      ", she held the glass of stout under the nose of one of the reindeer, which lapped it up."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "",
+      "after": " as Australian far-right leader gives deer a pint",
+      "irish": "Fearg",
+      "english": "Outrage",
+      "ga": "fearg",
+      "en": "outrage",
+      "options": [
+        "Oíche",
+        "Duais",
+        "Grúpa",
+        "Fearg"
+      ]
+    },
+    {
+      "before": "Outrage as Australian far-right ",
+      "after": " gives deer a pint",
+      "irish": "ceannaire",
+      "english": "leader",
+      "ga": "ceannaire",
+      "en": "leader",
+      "options": [
+        "seachtain",
+        "ceannaire",
+        "eisimirce",
+        "oirthear"
+      ]
+    },
+    {
+      "before": "Australian far-right leader Pauline Hanson has been ",
+      "after": " by animal rights activists after being filmed feeding a reindeer a pint …",
+      "irish": "cáinte",
+      "english": "criticised",
+      "ga": "cáinte",
+      "en": "criticised",
+      "options": [
+        "teanga",
+        "cáinte",
+        "seilbh",
+        "trácht"
+      ]
+    },
+    {
+      "before": "Ms Hanson took a ",
+      "after": " on a sleigh pulled by two reindeer in Boonah in rural southeast …",
+      "irish": "turas",
+      "english": "ride",
+      "ga": "turas",
+      "en": "ride",
+      "options": [
+        "molta",
+        "turas",
+        "duais",
+        "maith"
+      ]
+    },
+    {
+      "before": "Stopping for a ",
+      "after": ", she held the glass of stout under the nose of one …",
+      "irish": "deoch",
+      "english": "drink",
+      "ga": "deoch",
+      "en": "drink",
+      "options": [
+        "deoch",
+        "maith",
+        "scoil",
+        "poist"
+      ]
+    }
+  ]
+}
