@@ -1954,8 +1954,8 @@ const ABOUT_ITEMS = [
     ],
   },
   {
-    label: "Go raibh míle maith agaibh", title: "With thanks to Logainm",
-    text: "For the Irish names of the towns and villages in the stories.",
+    label: "Go raibh míle maith agaibh", title: "Many thanks to Logainm",
+    text: "The towns and villages in the stories appear under their official Irish names, from Logainm, the Placenames Database of Ireland.",
     links: [{ href: "https://www.logainm.ie/en/", text: "Logainm →" }],
   },
   {
