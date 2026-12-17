@@ -127,14 +127,16 @@ await test("a score page shows its own picture; a missing or made-up score, the 
   for (const p of ["bearnai.html", "bearnai/index.html", "404.html"]) {
     assert.match(page(p), /og:image" content="https:\/\/dailysceal\.com\/og-bearnai\.png/, `${p}: the white boxes`);
   }
-  // The not-found page opens the game for /bearnai/..., the news for anything else.
+  // The not-found page opens the game for /bearnai/...; anything else goes to
+  // the main page with the path after a # (helpers.js routeFor finds the page).
   const go = page("404.html").match(/location\.replace\((.+)\);<\/script>/)[1];
   const where = path => new Function("location", `return ${go}`)({ pathname: path });
   assert.equal(where("/bearnai/abc"), "/#bearnai");
   assert.equal(where("/bearnai/1101"), "/#bearnai");
   assert.equal(where("/Bearnai/xyz"), "/#bearnai");
-  assert.equal(where("/no-such-page"), "/");
-  assert.equal(where("/bearnaix"), "/");
+  assert.equal(where("/no-such-page"), "/#no-such-page");
+  assert.equal(where("/bearnaix"), "/#bearnaix");
+  assert.equal(where("/Faoi"), "/#Faoi");
 });
 
 await test("every score link has its page and picture", () => {

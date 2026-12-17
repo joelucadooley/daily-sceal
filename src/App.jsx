@@ -8,7 +8,7 @@ import places from "../scripts/places.json";
 // Marker parsing, Focal an lae and fetch time limits, tested in Node.
 import {
   parseText, steadyUnits, focalFor, timeoutSignal,
-  storyAddress, routeFor, addressFor, withAddresses, storyAt,
+  storyAddress, routeFor, routeForLocation, addressFor, withSearch, withAddresses, storyAt,
   rememberedLevel, rememberLevel, regionIn, packGroups, placeFinder, sharpLabel,
   recentDays, dayLabel, dayTabLabel,
 } from "./helpers.js";
@@ -49,7 +49,7 @@ const SECTIONS = [
   { id: "domhan", label: "Domhan" },
   { id: "eile",   label: "Eile"   },
 ];
-// Each tab's address is its id: #eire, #sport (helpers.js routeFor).
+// Each tab's address is its id: /eire, /sport (helpers.js addressFor).
 const TAB_IDS = SECTIONS.map(s => s.id);
 
 // How many stories the Inniu tab shows: the lead, then three rows of two.
@@ -2734,16 +2734,15 @@ function ExportView({ stories }) {
 }
 
 export default function DailySceal() {
-  // Every page has an address (routeFor and addressFor in helpers.js): the
-  // plain address is Inniu, #eire #sport #domhan #eile the news tabs,
-  // #bearnai the game, #faoi Faoi, #story/2026-11-22/3/25 a story. The
-  // support and privacy pages link back to /#faoi; a shared game score
-  // opens /#bearnai.
+  // Every page has an address (routeForLocation and addressFor in
+  // helpers.js): the plain address is Inniu, /eire /sport /domhan /eile the
+  // news tabs, /bearnai the game, /faoi Faoi, /#story/2026-11-22/3/25 a
+  // story. A shared game score opens /#bearnai, which becomes /bearnai.
   const startRoute = useRef(null);
   if (!startRoute.current) {
     startRoute.current = typeof window === "undefined"
       ? { view: "feed", tab: "inniu" }
-      : routeFor(window.location.hash, TAB_IDS);
+      : routeForLocation(window.location, TAB_IDS);
   }
   // A story address shows a spinner ("opening") until the story is found.
   const [view, setView] = useState(() => (startRoute.current.view === "story" ? "opening" : startRoute.current.view));
@@ -2781,8 +2780,8 @@ export default function DailySceal() {
     if (view !== "reading") document.title = BASE_TITLE;
     if (isExport || view === "reading" || view === "opening") return;
     const want = addressFor({ view, tab: section, day: onOther ? viewDay : null });
-    if (window.location.hash !== want) {
-      history.replaceState(null, "", window.location.pathname + window.location.search + want);
+    if (window.location.pathname + window.location.hash !== want) {
+      history.replaceState(null, "", withSearch(want, window.location.search));
     }
   }, [view, section, isExport, viewDay, todayDate]);
 
@@ -2812,7 +2811,7 @@ export default function DailySceal() {
   useEffect(() => {
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     const go = () => {
-      const route = routeFor(window.location.hash, TAB_IDS);
+      const route = routeForLocation(window.location, TAB_IDS);
       const fromStory = viewRef.current === "reading" || viewRef.current === "opening";
       if (route.view === "story") {
         const addr = route.story;
@@ -2962,7 +2961,7 @@ export default function DailySceal() {
   function openStory(story) {
     feedScroll.current = window.scrollY;
     const addr = storyAddress(story.addrDay, story.addrN, rememberedLevel() ?? 10);
-    if (addr) history.pushState({ ds: "story" }, "", window.location.pathname + window.location.search + addr);
+    if (addr) history.pushState({ ds: "story" }, "", "/" + window.location.search + addr);
     showStory(story);
   }
 
@@ -2973,7 +2972,7 @@ export default function DailySceal() {
     if (!s || !s.addrDay || routeFor(window.location.hash).view !== "story") return;
     const addr = storyAddress(s.addrDay, s.addrN, pct);
     if (addr && addr !== window.location.hash) {
-      history.replaceState(history.state, "", window.location.pathname + window.location.search + addr);
+      history.replaceState(history.state, "", "/" + window.location.search + addr);
     }
   }
 

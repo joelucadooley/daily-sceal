@@ -22,7 +22,7 @@ const { RTE_FEEDS, feedById } = await import("../feeds.js");
 const { run } = await import("../generate.js");
 const {
   fixArticle, parseText, steadyUnits, focalFor, fnv1a64, timeoutSignal,
-  storyAddress, parseStoryAddress, routeFor, addressFor, withAddresses, storyAt, rememberedLevel, rememberLevel,
+  storyAddress, parseStoryAddress, routeFor, routeForLocation, addressFor, withSearch, withAddresses, storyAt, rememberedLevel, rememberLevel,
   regionIn, packGroups, fixedDays, focalForKey, recentDays, dayLabel, dayTabLabel, placeFinder, sharpLabel,
 } = await import("../../src/helpers.js");
 
@@ -407,18 +407,32 @@ const TABS = ["inniu", "eire", "sport", "domhan", "eile"];
 
 await test("every page has an address, and the address opens that page", () => {
   const pages = [
-    [{ view: "feed", tab: "inniu" }, ""],
-    [{ view: "feed", tab: "eire" }, "#eire"],
-    [{ view: "feed", tab: "sport" }, "#sport"],
-    [{ view: "feed", tab: "domhan" }, "#domhan"],
-    [{ view: "feed", tab: "eile" }, "#eile"],
-    [{ view: "game" }, "#bearnai"],
-    [{ view: "about" }, "#faoi"],
+    [{ view: "feed", tab: "inniu" }, "/"],
+    [{ view: "feed", tab: "eire" }, "/eire"],
+    [{ view: "feed", tab: "sport" }, "/sport"],
+    [{ view: "feed", tab: "domhan" }, "/domhan"],
+    [{ view: "feed", tab: "eile" }, "/eile"],
+    [{ view: "game" }, "/bearnai"],
+    [{ view: "about" }, "/faoi"],
   ];
   for (const [page, address] of pages) {
+    const want = JSON.stringify(page.view === "feed" ? page : { view: page.view });
     eq(addressFor(page), address, `address of ${JSON.stringify(page)}`);
-    eq(JSON.stringify(routeFor(address, TABS)), JSON.stringify(page.view === "feed" ? page : { view: page.view }), `page at "${address}"`);
+    eq(JSON.stringify(routeForLocation({ pathname: address, hash: "" }, TABS)), want, `page at "${address}"`);
+    // The old # links, from before the tabs had pages of their own.
+    eq(JSON.stringify(routeForLocation({ pathname: "/", hash: `#${address.slice(1)}` }, TABS)), want, `page at "/#${address.slice(1)}"`);
   }
+  // The page file itself, and the # winning over the path.
+  eq(routeForLocation({ pathname: "/faoi.html" }, TABS).view, "about", "/faoi.html");
+  eq(routeForLocation({ pathname: "/bearnai/" }, TABS).view, "game", "/bearnai/");
+  eq(routeForLocation({ pathname: "/eire", hash: "#faoi" }, TABS).view, "about", "a # wins");
+  eq(routeForLocation({ pathname: "/", hash: "#story/2026-11-22/3/25" }, TABS).story.n, 3, "a story");
+  // Stories, days and the export page are only ever after a #.
+  for (const path of ["/story/2026-11-22/3", "/day/2026-11-21", "/export", "/index.html", "/nope"]) {
+    eq(JSON.stringify(routeForLocation({ pathname: path }, TABS)), JSON.stringify({ view: "feed", tab: "inniu" }), `path ${path}`);
+  }
+  eq(withSearch("/faoi", "?x=1"), "/faoi?x=1", "a query after a path");
+  eq(withSearch("/#day/2026-11-21", "?x=1"), "/?x=1#day/2026-11-21", "a query before a #");
   eq(routeFor("#story/2026-11-22/3/25", TABS).story.n, 3, "a story");
   eq(routeFor("#export", TABS).view, "export", "the export page");
   // The first story links, live on 23 November 2026, still open their story.
@@ -577,8 +591,8 @@ await test("an earlier day has an address, a menu label and a first-tab name", (
   eq(routeFor("#day/2026-11-21", T).tab, "inniu", "day alone");
   eq(routeFor("#day/2026-11-21/nope", T).tab, "inniu", "unknown tab");
   eq(routeFor("#day/2026-02-30", T).day, undefined, "no such date");
-  eq(addressFor({ view: "feed", tab: "sport", day: "2026-11-21" }), "#day/2026-11-21/sport", "address with a tab");
-  eq(addressFor({ view: "feed", tab: "inniu", day: "2026-11-21" }), "#day/2026-11-21", "address of the day");
+  eq(addressFor({ view: "feed", tab: "sport", day: "2026-11-21" }), "/#day/2026-11-21/sport", "address with a tab");
+  eq(addressFor({ view: "feed", tab: "inniu", day: "2026-11-21" }), "/#day/2026-11-21", "address of the day");
   eq(recentDays("2026-03-02").join(","), "2026-03-02,2026-03-01,2026-02-28,2026-02-27,2026-02-26,2026-02-25,2026-02-24", "a week, across a month");
   eq(recentDays("2026-11-24").map(d => dayLabel(d, "2026-11-24")).slice(0, 3).join(","), "Today,Yesterday,Sun 22 Nov", "menu labels");
   eq(["2026-11-24", "2026-11-23", "2026-11-21"].map(d => dayTabLabel(d, "2026-11-24")).join(","), "Inniu,Inné,Dé Sathairn", "first tab");

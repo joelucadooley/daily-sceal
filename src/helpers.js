@@ -118,13 +118,16 @@ export function timeoutSignal(ms) {
 // ---- Page addresses ----
 //
 // Every page has an address:
-//   dailysceal.com                  Inniu (#inniu works too)
-//   #eire #sport #domhan #eile      the news tabs
-//   #bearnai                        the game
-//   #faoi                           Faoi
-//   #story/2026-11-22/3/25          a story
-// Written without fadas, which turn into %C3%A9 when a link is copied;
-// typed with them (#éire, #spórt) they still work.
+//   dailysceal.com                  Inniu
+//   /eire /sport /domhan /eile      the news tabs
+//   /bearnai                        the game
+//   /faoi                           Faoi
+//   /#story/2026-11-22/3/25         a story
+//   /#day/2026-11-21/sport          an earlier day
+// The tabs, the game and Faoi are real pages (scripts/pages.mjs), so they need
+// no #. Stories and days stay on #: a page each would grow every day. The old
+// # forms (#faoi, #eire, #inniu) still work. Written without fadas, which turn
+// into %C3%A9 when a link is copied; typed with them (#éire) they still work.
 //
 // In a story address:
 //   2026-11-22  the day's file (today.json, or archive/2026-11-22.json)
@@ -182,13 +185,31 @@ export function routeFor(hash, tabs = []) {
   return { view: "feed", tab: "inniu" };
 }
 
-/** The address of a page other than a story; "" for today's Inniu. */
+/** The address of a page other than a story: "/faoi", "/eire", "/" for today's Inniu, "/#day/2026-11-21". */
 export function addressFor({ view, tab, day } = {}) {
-  if (view === "game") return "#bearnai";
-  if (view === "about") return "#faoi";
-  if (view === "feed" && day) return `#day/${day}${tab && tab !== "inniu" ? `/${tab}` : ""}`;
-  if (view === "feed" && tab && tab !== "inniu") return `#${tab}`;
-  return "";
+  if (view === "game") return "/bearnai";
+  if (view === "about") return "/faoi";
+  if (view === "feed" && day) return `/#day/${day}${tab && tab !== "inniu" ? `/${tab}` : ""}`;
+  if (view === "feed" && tab && tab !== "inniu") return `/${tab}`;
+  return "/";
+}
+
+/**
+ * The page the browser's address names. A # wins (stories, days and the old
+ * #faoi links); otherwise the path names a tab, the game or Faoi, and any
+ * other path is Inniu.
+ */
+export function routeForLocation({ pathname = "/", hash = "" } = {}, tabs = []) {
+  if (hash && hash !== "#") return routeFor(hash, tabs);
+  const route = routeFor(String(pathname).replace(/^\/+/, "").replace(/\.html$/i, ""), tabs);
+  return route.view === "game" || route.view === "about" || (route.view === "feed" && !route.day)
+    ? route : { view: "feed", tab: "inniu" };
+}
+
+/** An address with the page's ?query kept, which goes before any #. */
+export function withSearch(address, search = "") {
+  const i = address.indexOf("#");
+  return i < 0 ? address + search : address.slice(0, i) + search + address.slice(i);
 }
 
 // ---- Earlier days ----
