@@ -7,8 +7,9 @@
     <!-- Served by GitHub Pages for any address the site doesn't have. The only
          addresses people share are Bearnaí's (stories use #), so a broken or
          made-up score link (/bearnai/abc) previews as the plain game, white
-         boxes, and opens it; anything else opens the news. -->
-    <script>location.replace(/^\/bearnai(\/|$)/i.test(location.pathname) ? "/#bearnai" : "/");</script>
+         boxes, and opens it. Anything else goes to the main page with the path
+         after a #, so a near miss (/Faoi, /eire/) still finds its page. -->
+    <script>location.replace(/^\/bearnai(\/|$)/i.test(location.pathname) ? "/#bearnai" : "/#" + location.pathname.slice(1));</script>
     <meta name="description" content="Five Irish words missing from yesterday's news. A new game every morning." />
     <meta name="robots" content="noindex" />
     <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />

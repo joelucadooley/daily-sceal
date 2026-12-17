@@ -4,16 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bearnaí · Daily Scéal</title>
-    <!-- The address people share for the game. Link previews read the tags
-         below (they never see a #), then the game opens on the main page. -->
-    <script>location.replace("/#bearnai");</script>
     <meta name="description" content="Five Irish words missing from yesterday's news. A new game every morning." />
     <link rel="canonical" href="https://dailysceal.com/bearnai" />
-    <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
-    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
-    <meta name="apple-itunes-app" content="app-id=6813254896" />
-    <meta name="theme-color" content="#0d2137" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Bearnaí · Daily Scéal" />
     <meta property="og:description" content="Five Irish words missing from yesterday's news. A new game every morning." />
@@ -29,9 +21,23 @@
     <meta name="twitter:description" content="Five Irish words missing from yesterday's news. A new game every morning." />
     <meta name="twitter:image" content="https://dailysceal.com/og-bearnai.png?v=4" />
     <meta name="twitter:image:alt" content="Bearnaí, a new game by Daily Scéal" />
-    <style>body { margin: 0; background: #0d2137; }</style>
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="Daily Scéal" />
+    <!-- Safari on iPhone offers the app (or Open, if installed) at the top of the page -->
+    <meta name="apple-itunes-app" content="app-id=6813254896" />
+    <meta name="theme-color" content="#0d2137" />
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+    <!-- Twitter -->
+    <!-- Analytics (privacy-friendly, no cookies) -->
+    <script data-goatcounter="https://dailysceal.goatcounter.com/count"
+            async src="//gc.zgo.at/count.js"></script>
+    <script type="module" crossorigin src="/assets/index-DpxSynum.js"></script>
   </head>
   <body>
-    <noscript><p style="font-family: Georgia, serif; color: #fff; padding: 24px"><a href="/#bearnai" style="color: #e8951e">Play Bearnaí on Daily Scéal</a></p></noscript>
+    <div id="root"></div>
   </body>
 </html>
