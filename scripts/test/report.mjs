@@ -74,7 +74,7 @@ for (const feed of ["world", "gaa", "soccer", "rugby", "politics", "life", "ents
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const wrongSet = new Set(KNOWN_WRONG.map(([e, g]) => `${e}|${g}`));
 const lowerOverrides = new Map(Object.entries(dict.overrides).map(([k, v]) => [k.toLowerCase(), v.toLowerCase()]));
-const placeIrish = new Set(Object.values(dict.places));
+const placeIrish = new Set([...Object.values(dict.places), ...Object.values(dict.towns || {})]);
 const isVerified = (en, ga) => lowerOverrides.get(en.toLowerCase().split(/[\s-]+/).join(" ")) === ga.toLowerCase() || placeIrish.has(ga);
 const lowerExtra = new Map(Object.entries(dict.extra).map(([k, v]) => [k.toLowerCase(), v.toLowerCase()]));
 // Extra-list Irish, in output made with the list (today's code never has it).

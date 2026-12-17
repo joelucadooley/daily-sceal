@@ -127,6 +127,14 @@ export function nextWord(tokens, i) {
 }
 
 // The nearest word before token i, across any punctuation; "" at the start.
+// The word just before token i, with only spaces between; "" otherwise, so
+// at the start of a sentence it is "".
+export function wordBefore(tokens, i) {
+  let k = i - 1;
+  while (k >= 0 && /^\s+$/.test(tokens[k])) k--;
+  return k >= 0 && isWordToken(tokens[k]) ? tokens[k] : "";
+}
+
 export function prevWord(tokens, i) {
   for (let j = i - 1; j >= 0; j--) if (isWordToken(tokens[j])) return tokens[j];
   return "";
@@ -183,12 +191,42 @@ export function dictWord(dict, key, { headline = false } = {}) {
 // Overrides or extra list: both are dictionary words to every rule below.
 export const fromDictionary = source => source === "dict" || source === "extra";
 
-export function placeFor(word, next = "", dict) {
+export function placeFor(word, next = "", dict, { before = "", ctx = {} } = {}) {
   const key = word.toLowerCase();
-  if (own(dict.places, key) === undefined) return undefined;
+  if (own(dict.places, key) === undefined) return townFor(word, next, dict, { before, ctx });
   if (RISKY_PLACE_KEYS.has(key) && word[0] !== word[0].toUpperCase()) return undefined;
   if (notAPlaceHere(key, next)) return undefined;
   return own(dict.places, key);
+}
+
+// ---- Towns from Logainm ----
+
+// Words that can stand just before a town: "in Swords", "From Mallow".
+const TOWN_LEADS = new Set([
+  "in", "at", "from", "near", "to", "outside", "around", "of", "for", "and", "between", "by",
+  "across", "through", "towards", "via", "into", "on", "with", "beyond", "about", "over",
+]);
+
+// The Logainm towns and villages (dict.towns) are stricter than places.json:
+// only with a capital, never in a world story (a Newport or a Hollywood
+// abroad), and not after another capital ("Mount Merrion", "Mr Callan",
+// "The Swords man"), except a capital In, At or From opening a sentence.
+// `words` are the phrase's word tokens; for one word, just that word.
+export function townHere(words, before, next, ctx = {}) {
+  if (ctx.section === "domhan") return false;
+  const small = /^(on|of|the|and|upon|na|an|in|le|by)$/i;
+  if (!words.every(w => small.test(w) || /^\p{Lu}/u.test(w))) return false;
+  if (!/^\p{Lu}/u.test(words[0])) return false;
+  if (before && /^\p{Lu}/u.test(before) && !TOWN_LEADS.has(before.toLowerCase())) return false;
+  return true;
+}
+
+export function townFor(word, next, dict, { before = "", ctx = {} } = {}) {
+  const key = word.toLowerCase();
+  const irish = own(dict.towns, key);
+  if (irish === undefined) return undefined;
+  if (!townHere([word], before, next, ctx) || notAPlaceHere(key, next)) return undefined;
+  return irish;
 }
 
 // ---- Senses (rules S1 to S3) ----
@@ -229,8 +267,8 @@ export function senseFor(key, ctx = {}, prev = "", dict, { next = "", det, end }
 // Returns { irish, source } with source "place", "sense", "dict" or "extra";
 // { irish: null, source: "sense" } when a sense says to leave it in English;
 // undefined when the dictionary has nothing.
-export function dictionaryFor(word, { next = "", prev = "", ctx = {}, det, end, headline = false } = {}, dict) {
-  const place = placeFor(word, next, dict);
+export function dictionaryFor(word, { next = "", prev = "", before = "", ctx = {}, det, end, headline = false } = {}, dict) {
+  const place = placeFor(word, next, dict, { before, ctx });
   if (place !== undefined) return { irish: place, source: "place" };
   const sense = senseFor(word, ctx, prev, dict, { next, det, end });
   if (sense !== undefined) return { irish: sense, source: "sense" };
@@ -268,12 +306,12 @@ export const GRAMMAR_WORDS_FROM = 25;
 // Possessives: "year's", "country's". Marking them loses the 's.
 const POSSESSIVE = /['’]s$/i;
 
-export function shouldTranslate(tok, pct, next = "", dict, { prev = "", ctx = {}, det, end } = {}) {
+export function shouldTranslate(tok, pct, next = "", dict, { prev = "", before = "", ctx = {}, det, end } = {}) {
   const lower = tok.toLowerCase();
   if (NEVER_TRANSLATE.has(lower)) return false;
   // A senses null: "leave this word in English here" (rule S3).
   const sense = senseFor(lower, ctx, prev, dict, { next, det, end });
-  if (sense === null && placeFor(tok, next, dict) === undefined) return false;
+  if (sense === null && placeFor(tok, next, dict, { before, ctx }) === undefined) return false;
   if (POSSESSIVE.test(tok)) return false;
   if (PARTICLES.has(tok)) return false;            // lowercase only: "Down" can be the county
   if (NUMBER_WORDS.has(lower)) return false;
@@ -287,7 +325,7 @@ export function shouldTranslate(tok, pct, next = "", dict, { prev = "", ctx = {}
   // a person or a phrase ("Clare O'Mahony", "Down Under"). Otherwise the word
   // carries on as an ordinary word, so lowercase "down" no longer reaches
   // MyMemory as a place candidate (rule W11).
-  if (placeFor(tok, next, dict) !== undefined) return true;
+  if (placeFor(tok, next, dict, { before, ctx }) !== undefined) return true;
   if (/^\p{Lu}/u.test(tok)) return false;
   if (tok.length <= 1) return false;
 
@@ -608,7 +646,7 @@ export function wordSetting(tokens, i, j, key) {
   while (k >= 0 && /^\s+$/.test(tokens[k])) k--;
   const nameBefore = k >= 0 && isWordToken(tokens[k]) && /^\p{Lu}/u.test(tokens[k]) && !atSentenceStart(tokens, k);
   return {
-    prev, next, afterDet, detNear, nounEnd, senseEnd, thatVerb, afterBe, pastForm,
+    prev, next, before: wordBefore(tokens, i), afterDet, detNear, nounEnd, senseEnd, thatVerb, afterBe, pastForm,
     subjectBefore: SUBJECT_PRONOUNS.has(prev) || nameBefore,
     // An object or a particle after a past form makes it active: "closed out", "closed the gap".
     objectAfter: OBJECT_START.has(nextLower) || PARTICLES.has(nextLower) || nextLower === "out",
@@ -651,7 +689,7 @@ export function rankUnit(unit, tokens, pct, dict, ctx = {}) {
   const key = unit.key;
   const set = wordSetting(tokens, unit.i, unit.j, key);
   const { prev, next, afterDet, verbCue } = set;
-  const hit = unit.phrase ? { irish: unit.irish, source: unit.source } : dictionaryFor(unit.text, { next, prev, ctx, det: set.detNear, end: set.senseEnd }, dict);
+  const hit = unit.phrase ? { irish: unit.irish, source: unit.source } : dictionaryFor(unit.text, { next, prev, before: set.before, ctx, det: set.detNear, end: set.senseEnd }, dict);
   let tier, verb;
   if (hit) {
     if (hit.irish === null) return null;
@@ -719,7 +757,7 @@ export function phraseIndex(dict) {
   idx = new Map();
   const keys = new Set([
     ...Object.keys(dict.senses || {}), ...Object.keys(dict.overrides), ...Object.keys(dict.extra || {}),
-    ...Object.keys(dict.places),
+    ...Object.keys(dict.places), ...Object.keys(dict.towns || {}),
   ]);
   for (const key of keys) {
     const words = splitKey(key);
@@ -775,11 +813,13 @@ export function findPhrases(tokens, dict, ctx = {}, { body = true, headline = fa
       const prev = prevWord(tokens, i);
       const hit = phraseIrish(entry.key, { ctx, prev, next, body, dict, headline });
       if (hit === undefined) continue;
+      if (hit.town && !townHere(tokens.slice(i, j + 1).filter(isWordToken), wordBefore(tokens, i), next, ctx)) continue;
       // A capital inside the phrase, or at its start mid-sentence, means a
       // name ("Mental Health Ireland") unless the entry itself is a name.
       const caps = tokens.slice(i, j + 1).filter((t, n) => isWordToken(t) && /^\p{Lu}/u.test(t) && !(n === 0 && atSentenceStart(tokens, i)));
       if (hit.irish && caps.length && hit.source !== "place" && !/\p{Lu}/u.test(hit.irish)) continue;
-      found.push({ i, j, text, key: entry.words.join(" "), ...hit });
+      const { town, ...use } = hit;
+      found.push({ i, j, text, key: entry.words.join(" "), ...use });
       i = j;
       break;
     }
@@ -795,6 +835,10 @@ function phraseIrish(key, { ctx, prev, next, body, dict, headline }) {
     const first = splitKey(lower)[0];
     const clubOrName = ctx.topic === "sport" || CLUB_NEXT.test(next) || /^\p{Lu}/u.test(next);
     if (!clubOrName && !(body && NEVER_TRANSLATE.has(first))) return { irish: own(dict.places, lower), source: "place" };
+  } else if (own(dict.towns, lower) !== undefined) {
+    const first = splitKey(lower)[0];
+    const clubOrName = ctx.topic === "sport" || CLUB_NEXT.test(next) || /^\p{Lu}/u.test(next);
+    if (!clubOrName && !(body && NEVER_TRANSLATE.has(first))) return { irish: own(dict.towns, lower), source: "place", town: true };
   }
   const sense = senseFor(lower, ctx, prev, dict, { next });
   if (sense !== undefined) return { irish: sense, source: "sense" };
@@ -880,7 +924,7 @@ export function candidateUnits(tokens, pct, dict, ctx = {}) {
     if (!isWordToken(tok) || covered.has(i)) return;
     if (inBrackets(tokens, i, i) || inCompound(tokens, i, i) || pluralPossessive(tokens, i)) return;
     const ws = wordSetting(tokens, i, i, tok.toLowerCase());
-    if (!shouldTranslate(tok, pct, nextWord(tokens, i), dict, { prev: prevWord(tokens, i), ctx, det: ws.detNear, end: ws.senseEnd })) return;
+    if (!shouldTranslate(tok, pct, nextWord(tokens, i), dict, { prev: prevWord(tokens, i), before: ws.before, ctx, det: ws.detNear, end: ws.senseEnd })) return;
     units.push({ i, j: i, text: tok, key: tok.toLowerCase(), phrase: false, start: wordPos.get(i), end: wordPos.get(i) });
   });
   return units.sort((a, b) => a.i - b.i);
@@ -1257,7 +1301,7 @@ function headlineCandidates(title, dict, ctx = {}) {
     const at = { i, j: i, text: tok, phrase: false, start: wordPos.get(i), end: wordPos.get(i) };
     if (inBrackets(tokens, i, i) || /\p{N}/u.test(tok)) return;
     if (inCompound(tokens, i, i) || pluralPossessive(tokens, i)) return;
-    const place = placeFor(tok, next, dict);
+    const place = placeFor(tok, next, dict, { before: wordBefore(tokens, i), ctx });
     if (place !== undefined) {
       out.push({ ...at, irish: place, source: "place" });
       return;
@@ -1273,7 +1317,7 @@ function headlineCandidates(title, dict, ctx = {}) {
     if (CONTRACTION.test(tok) && dictWord(dict, lower, { headline: true }) === undefined) return;
     if (lower === "won" && AMOUNT.test(prev)) return;
     const ws = wordSetting(tokens, i, i, lower);
-    const hit = dictionaryFor(tok, { next, prev, ctx, det: ws.detNear, end: ws.senseEnd, headline: true }, dict);
+    const hit = dictionaryFor(tok, { next, prev, before: ws.before, ctx, det: ws.detNear, end: ws.senseEnd, headline: true }, dict);
     if (!hit || hit.irish === null) return;
     if (SKIP_ROOT_FORMS && hit.source === "dict" && ROOT_FORMS.has(lower)) return;
     if (isVerbLike(lower, hit.irish, { englishList: hit.source === "dict" })) return;   // nouns only (H3)

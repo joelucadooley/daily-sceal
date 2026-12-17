@@ -296,7 +296,7 @@ await test("Beginner: one marker per sentence under 20 words, and dictionary Iri
   assert(ms.length >= 4, out);
   for (const m of ms) {
     const key = m.en.toLowerCase().split(/[\s-]+/).join(" ");
-    assert(dict.overrides[key] !== undefined || Object.values(dict.places).includes(m.ga), `${m.en}=${m.ga} not from the dictionary`);
+    assert(dict.overrides[key] !== undefined || Object.values(dict.places).includes(m.ga) || Object.values(dict.towns).includes(m.ga), `${m.en}=${m.ga} not from the dictionary`);
   }
   for (const sentence of LONG_TEXT.split(/(?<=\.) /)) {
     const marked = await level(sentence, 10);
@@ -505,6 +505,24 @@ await test("G15: a plural possessive is never marked; a word before a closing qu
   assert(!words.pluralPossessive(t, i), "closing quote");
   const p = words.tokenize("The players' union met.");
   assert(words.pluralPossessive(p, p.indexOf("players")), "possessive");
+});
+
+await test("Logainm towns: a capital, not after another capital, never in a world story", async () => {
+  const WORLD = { feed: "world", section: "domhan", topic: "domhan" };
+  assert(dict.towns.mallow === "Mala" && dict.towns.birr === "Biorra" && dict.towns.parsonstown === "Biorra", "towns loaded, X or Y split");
+  assert(dict.towns.swords === undefined && dict.places.swords === "Sord", "places.json wins");
+  for (const k of ["park", "rush", "hospital", "ballon", "newcastle", "the rock", "white house"]) assert(dict.towns[k] === undefined, `${k} is skipped`);
+  assert(words.placeFor("Mallow", "", dict) === "Mala", "Mallow");
+  assert(words.placeFor("mallow", "", dict) === undefined, "lowercase mallow");
+  assert(words.placeFor("Mallow", "", dict, { ctx: WORLD }) === undefined, "not in a world story");
+  assert(words.placeFor("Lucan", "said", dict, { before: "Mr" }) === undefined, "Mr Lucan");
+  assert(words.placeFor("Lucan", "", dict, { before: "In" }) === "Leamhcán", "In Lucan");
+  assert(words.placeFor("Lucan", "Road", dict) === undefined, "Lucan Road");
+  const out = await level("A new school will open in Mount Merrion and later in Mallow, the council said.", 50);
+  assert(out.includes("[[Cnoc Mhuirfean|Mount Merrion]]") && out.includes("[[Mala|Mallow]]"), out);
+  const world = await level("Talks went on in the White House and in Kells, Minnesota.", 50, WORLD);
+  assert(!/\|(White House|Kells)\]\]/.test(world), world);
+  assert(words.markHeadline("Man charged after Mallow shop raid", dict, NEWS).includes("[[Mala|Mallow]]"), "headline");
 });
 
 await test("G2: a place followed by a capital is part of a name; a county word keeps it", async () => {

@@ -104,7 +104,7 @@ const quant = (arr, q) => {
 export function measure(texts, { dict, senses = {} }) {
   const lowerOverrides = new Map(Object.entries(dict.overrides).map(([k, v]) => [k.toLowerCase(), v.toLowerCase()]));
   const lowerExtra = new Map(Object.entries(dict.extra || {}).map(([k, v]) => [k.toLowerCase(), v.toLowerCase()]));
-  const placeIrish = new Set(Object.values(dict.places));
+  const placeIrish = new Set([...Object.values(dict.places), ...Object.values(dict.towns || {})]);
   const senseIrish = new Map();
   for (const [en, e] of Object.entries(senses)) {
     for (const v of Object.values(e)) if (typeof v === "string") {
@@ -203,7 +203,7 @@ const COUNTY_WORD = /^(county|co|gaa|fm|council|senior|minor|hurling|football|ca
 export function measureHeadlines(items, { dict }) {
   // Places and the dictionary's own name entries (Irish written with a
   // capital, e.g. Comhaontú Aoine an Chéasta) are names on purpose.
-  const placeIrish = new Set([...Object.values(dict.places),
+  const placeIrish = new Set([...Object.values(dict.places), ...Object.values(dict.towns || {}),
     ...Object.entries(dict.overrides).filter(([en, ga]) => /\s/.test(en) && /\p{Lu}/u.test(ga)).map(([, ga]) => ga)]);
   const r = { n: 0, none: 0, noneWithEligible: 0, withEligible: 0, sideBySide: 0, nameParts: 0, nameExamples: [] };
   for (const { titleIr, eligible } of items) {

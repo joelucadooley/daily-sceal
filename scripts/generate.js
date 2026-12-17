@@ -45,7 +45,7 @@ const PLACES = DICT.places;
 // The county a text names, for sharper labels (sharpLabel in src/helpers.js).
 const placeIn = placeFinder(PLACES);
 console.log(`Loaded ${Object.keys(OVERRIDES).length} translation overrides`);
-console.log(`Loaded ${Object.keys(PLACES).length} place names`);
+console.log(`Loaded ${Object.keys(PLACES).length} place names and ${Object.keys(DICT.towns).length} towns from Logainm`);
 console.log(`Loaded ${Object.keys(DICT.senses).length} approved senses`);
 console.log(`Loaded ${Object.keys(DICT.extra).length} extra words (not hand-checked)`);
 
@@ -294,9 +294,11 @@ async function run({
     console.warn("Could not write focail.json:", e.message);
   }
 
-  // Publish place names so the cover-headline tool can translate them correctly.
+  // Publish place names so the cover-headline tool can translate them correctly,
+  // and Bearnaí and the week's words leave them out. Logainm's towns too;
+  // places.json wins a clash.
   try {
-    writeFileSync(`${OUT_DIR}/places.json`, JSON.stringify(PLACES, null, 2));
+    writeFileSync(`${OUT_DIR}/places.json`, JSON.stringify({ ...DICT.towns, ...PLACES }, null, 2));
   } catch (e) {
     console.warn("Could not write places.json:", e.message);
   }

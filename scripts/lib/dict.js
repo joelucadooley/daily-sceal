@@ -12,6 +12,7 @@ const OVERRIDES_URL = new URL("../overrides.json", import.meta.url);
 const PLACES_URL = new URL("../places.json", import.meta.url);
 const SENSES_URL = new URL("../senses.json", import.meta.url);
 const EXTRA_URL = new URL("../extra-words.json", import.meta.url);
+const TOWNS_URL = new URL("../places-logainm.json", import.meta.url);
 
 function readJson(url) {
   return JSON.parse(readFileSync(url, "utf-8"));
@@ -50,6 +51,55 @@ export function loadPlaces(url = PLACES_URL) {
   } catch {
     return bare({});
   }
+}
+
+// Logainm names left out: ordinary English words (Park, Street, Rush), names
+// of people (Craig, Tara, Connolly, Corry), places abroad with the same name
+// (Newcastle, Hollywood, Baltimore), the Ballon d'Or, Mount Temple school
+// and the river Shannon. Everything else in
+// places-logainm.json is used, with the rules in words.js (townFor).
+export const TOWN_SKIP = new Set([
+  "abbey", "acton", "america", "ashfield", "ashford", "ballon", "balmoral", "baltimore", "barry",
+  "blackpool", "bloomfield",
+  "boho", "boyle", "brandon", "bree", "bright", "broadway", "burnside", "caddy", "callan", "callow",
+  "camp", "camus", "carney", "carrick", "carrigan", "causeway", "caw", "clash", "clough", "coa",
+  "commons", "connolly", "convoy", "coon", "corry", "costelloe", "craig", "craigs", "cranny", "creagh",
+  "crilly", "cross", "curr", "curran", "currans", "curry", "darragh", "diamond", "douglas",
+  "downhill", "dually", "eden", "elton", "emo", "esker", "evergreen", "fahy", "feeny", "finny",
+  "fore", "garrison", "glen", "glynn", "golden", "grange", "granville", "greenan", "greystone", "hillsborough",
+  "hollywood", "hospital", "inch", "jonesborough", "kilbride", "kill", "knock", "laban", "lack",
+  "lattin", "leap", "letter", "lyre", "mantua", "mayfield", "maze", "midfield", "milestone",
+  "milford", "moira", "mossley", "moy", "muff", "newcastle", "newmarket", "newquay", "northlands",
+  "ovens", "ower", "owning", "palace", "palatine", "palmerston", "park", "poles", "poll", "pontoon",
+  "prosperous", "quin", "ray", "recess", "reens", "rock", "roebuck", "ross", "rush", "rutland", "sandpit",
+  "saul", "screen", "shannon", "skull", "slade", "sooey", "spa", "stonewall", "strand", "stratford",
+  "street", "sutton", "swan", "sydenham", "tang", "tara", "tawny", "tempo", "tooms", "tower", "toy",
+  "tynan", "upton", "virginia", "ward", "waterfall", "wells", "whitehead",
+  "black bull", "black hills", "bridge end", "cross roads", "five points", "four roads", "green island",
+  "halfway house", "horse and jockey", "laurel hill", "lower colony", "model farm", "mount temple", "mountain lodge",
+  "new buildings", "old town", "stone bridge", "sugar island", "upper colony", "victoria bridge",
+  "west end", "white house", "willow grove",
+]);
+
+// The towns and villages from Logainm (scripts/places-logainm.json, made by
+// scripts/logainm.mjs), english -> Irish. Hand-made places.json wins, and a
+// name that is in Joe's lists as an ordinary word, in TOWN_SKIP, or starts
+// with "the" is left out. "Birr or Parsonstown" gives both names. Optional:
+// without the file there are no towns.
+export function loadTowns(dict, url = TOWNS_URL) {
+  let raw;
+  try { raw = readJson(url); } catch { return bare({}); }
+  const words = new Set([dict.overrides, dict.senses, dict.extra].flatMap(t => Object.keys(t || {})).map(k => k.toLowerCase()));
+  const out = bare({});
+  for (const [key, value] of Object.entries(raw)) {
+    const ga = Array.isArray(value) ? value[0] : value;
+    if (typeof ga !== "string" || !ga.trim() || /[[\]|]/.test(ga)) continue;
+    for (const en of key.split(" or ")) {
+      if (/^the /.test(en) || TOWN_SKIP.has(en) || words.has(en) || Object.hasOwn(dict.places, en) || Object.hasOwn(out, en)) continue;
+      out[en] = ga.trim();
+    }
+  }
+  return out;
 }
 
 // Context keys a senses entry may use (rule S1): the sport feeds, the site
@@ -110,10 +160,11 @@ export function loadExtra(url = EXTRA_URL, warn = msg => console.warn(msg)) {
   return extra;
 }
 
-// { overrides, places, senses, extra }, the shape every function in words.js
-// takes as `dict`.
+// { overrides, places, senses, extra, towns }, the shape every function in
+// words.js takes as `dict`.
 export function loadDict() {
-  return { overrides: loadOverrides(), places: loadPlaces(), senses: loadSenses(), extra: loadExtra() };
+  const dict = { overrides: loadOverrides(), places: loadPlaces(), senses: loadSenses(), extra: loadExtra() };
+  return { ...dict, towns: loadTowns(dict) };
 }
 
 // What generate.js publishes as hand-checked: Joe's overrides and places
