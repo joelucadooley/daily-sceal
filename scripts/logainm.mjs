@@ -36,12 +36,27 @@ const show = (label, data, max = 4000) => {
 };
 
 async function probe() {
-  show("categories (/features)", await get("/features"), 6000);
-  show("counties", await get("/counties"), 1500);
-  const navan = await get("", { Query: "Navan" });
-  show("Query=Navan, without Results", { ...navan, Results: undefined }, 1500);
-  show("Query=Navan, first result", (navan.Results || navan.results || [])[0], 5000);
-  show("Query=An Uaimh, totals", await get("", { Query: "An Uaimh", PerPage: 1 }), 2500);
+  const list = data => (data.results || []).map(c => `${c.id} | ${c.nameEN} | ${c.count ?? ""}`).join("\n");
+  console.log("\n=== categories (/features) ===\n" + list(await get("/features")));
+  console.log("\n=== administrative units ===\n" + list(await get("/administrative-units")));
+  for (const id of ["B", "CATH", "S", "SRB", "BG"]) {
+    try {
+      const d = await get("", { CategoryID: id, PerPage: 3 });
+      const names = (d.results || []).map(p => (p.placenames || []).map(n => `${n.language}:${n.wording}`).join(" / "));
+      console.log(`\n=== CategoryID=${id}: ${d.totalCount} ===\n${names.join("\n")}`);
+    } catch (e) { console.log(`\n=== CategoryID=${id}: ${e.message}`); }
+  }
+  for (const q of ["Rush", "Allen", "Kinsale", "Swords"]) {
+    const d = await get("", { Query: q });
+    const rows = (d.results || []).map(p => {
+      const ga = (p.placenames || []).find(n => n.language === "ga" && n.main)?.wording;
+      const en = (p.placenames || []).find(n => n.language === "en" && n.main)?.wording;
+      const cats = [...(p.categories || []).map(c => c.id), ...((p.cluster?.members) || []).map(m => m.category?.id)];
+      const county = (p.includedIn || []).find(i => i.category?.id === "CON")?.nameEN;
+      return `${en} = ${ga} [${[...new Set(cats)].join(",")}] ${county || ""}`;
+    });
+    console.log(`\n=== Query=${q}: ${d.totalCount} ===\n${rows.join("\n")}`);
+  }
 }
 
 if (process.argv.includes("--probe")) {
