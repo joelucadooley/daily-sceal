@@ -3,8 +3,8 @@
 // scripts/places.json always wins over these.
 //
 // Needs the LOGAINM_API_KEY secret, so it runs on GitHub:
-// .github/workflows/logainm.yml. `--probe` only prints what the API sends
-// back, to check its shape.
+// .github/workflows/logainm.yml. Each entry is english: [Irish, kind,
+// county]. `--probe` only prints what the API sends back, to check its shape.
 //
 // Irish-language placename data by Logainm © Government of Ireland and
 // licensed under CC BY 4.0.
@@ -59,9 +59,55 @@ async function probe() {
   }
 }
 
-if (process.argv.includes("--probe")) {
-  await probe();
-} else {
-  console.error("Only --probe so far.");
-  process.exit(1);
+// Cities, towns, villages and other population centres, biggest first. A
+// name two places share goes to the bigger one ("Newbridge" is the Kildare
+// town); two of the same size with different Irish are left out.
+const KINDS = ["CTH", "B", "SRB", "ID"];
+
+async function build() {
+  const rank = Object.fromEntries(KINDS.map((k, i) => [k, i]));
+  const all = new Map();
+  for (const kind of KINDS) {
+    let page = 1, pages = 1, n = 0;
+    do {
+      const d = await get("", { CategoryID: kind, PerPage: 1000, Page: page });
+      pages = d.totalPages || 1;
+      for (const p of d.results || []) {
+        const names = p.placenames || [];
+        const pick = lang => (names.find(x => x.language === lang && x.main) || names.find(x => x.language === lang))?.wording?.trim();
+        const en = pick("en"), ga = pick("ga");
+        if (!en || !ga) continue;
+        // Brackets, numbers, full stops and slashes would not match story text,
+        // and a [ ] or | would break the [[Irish|English]] markers.
+        if (/[()\d.,;/[\]|]/.test(en) || /[()\d,;/[\]|]/.test(ga)) continue;
+        const key = en.replace(/’/g, "'").replace(/\s+/g, " ").toLowerCase();
+        if (key === ga.toLowerCase()) continue;
+        const county = (p.includedIn || []).find(i => i.category?.id === "CON")?.nameEN || "";
+        if (!all.has(key)) all.set(key, []);
+        all.get(key).push({ ga, kind, county });
+        n++;
+      }
+      page++;
+    } while (page <= pages);
+    console.log(`${kind}: ${n} names`);
+  }
+
+  const out = [];
+  const clashes = [];
+  for (const [key, list] of [...all].sort(([a], [b]) => a.localeCompare(b))) {
+    const best = Math.min(...list.map(x => rank[x.kind]));
+    const top = list.filter(x => rank[x.kind] === best);
+    if (new Set(top.map(x => x.ga)).size > 1) {
+      clashes.push(`${key}: ${top.map(x => `${x.ga} (${x.county})`).join(", ")}`);
+      continue;
+    }
+    const counties = [...new Set(top.map(x => x.county).filter(Boolean))].join("/");
+    out.push([key, [top[0].ga, top[0].kind, counties]]);
+  }
+  // One place a line, so a change shows up plainly in the history.
+  writeFileSync(OUT, "{\n" + out.map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(",\n") + "\n}\n");
+  console.log(`\nWrote ${out.length} places. Left out ${clashes.length} names that two places share:\n${clashes.join("\n")}`);
 }
+
+if (process.argv.includes("--probe")) await probe();
+else await build();
