@@ -1911,7 +1911,7 @@ function WordPanel({ words }) {
 
 /** A solid link button, as used across the site. `internal` stays on the site. */
 // Irish words that sit inside English lines around the site, shown in gold.
-const IRISH_UI = /(?<!\p{L})(Go raibh míle maith agaibh|Focail na seachtaine|Focal an lae|Léigh ar RTÉ|Ag ullmhú|Bearnaí|Nuacht|Faoi|Roinn|Inniu|Inné)(?!\p{L})/u;
+const IRISH_UI = /(?<!\p{L})(Focail na seachtaine|Focal an lae|Léigh ar RTÉ|Ag ullmhú|Bearnaí|Nuacht|Faoi|Roinn|Inniu|Inné)(?!\p{L})/u;
 function goldIrish(text) {
   if (typeof text !== "string") return text;
   return text.split(new RegExp(IRISH_UI.source, "gu")).map((piece, i) =>
@@ -1954,12 +1954,9 @@ const ABOUT_ITEMS = [
     ],
   },
   {
-    label: "Buíochas", title: "Go raibh míle maith agaibh",
-    text: "To Logainm, for the Irish names of the towns and villages in the stories. Irish-language placename data by Logainm © Government of Ireland and licensed under CC BY 4.0.",
-    links: [
-      { href: "https://www.logainm.ie/en/", text: "Logainm →" },
-      { href: "https://creativecommons.org/licenses/by/4.0/", text: "CC BY 4.0 →" },
-    ],
+    label: "Go raibh míle maith agaibh", title: "With thanks to Logainm",
+    text: "For the Irish names of the towns and villages in the stories.",
+    links: [{ href: "https://www.logainm.ie/en/", text: "Logainm →" }],
   },
   {
     label: "Le grá", title: "Made with 💚 for the Irish language",
@@ -1998,6 +1995,12 @@ function AboutView() {
 
       <div style={{ paddingTop: 32, textAlign: "center", fontFamily: "system-ui, sans-serif", fontSize: "0.7rem", color: C.faint, lineHeight: 1.9 }}>
         <div>News from RTÉ · Updated daily</div>
+        <div>
+          Irish-language placename data by{" "}
+          <a href="https://www.logainm.ie/en/" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>Logainm</a>
+          {" "}© Government of Ireland and licensed under{" "}
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>CC BY 4.0</a>.
+        </div>
         <div>
           <a href="/support.html" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>Support</a>
           {" · "}
