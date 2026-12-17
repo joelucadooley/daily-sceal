@@ -1,0 +1,45 @@
+name: Logainm places
+
+# Run by hand (Actions, Logainm places). Rebuilds scripts/places-logainm.json,
+# the Irish names of towns and villages, from logainm.ie. Probe only prints
+# what the API sends back.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'build or probe'
+        required: false
+        default: 'build'
+
+permissions:
+  contents: write
+
+jobs:
+  places:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch from Logainm
+        env:
+          LOGAINM_API_KEY: ${{ secrets.LOGAINM_API_KEY }}
+          MODE: ${{ github.event.inputs.mode }}
+        run: |
+          if [ "$MODE" = "probe" ]; then node scripts/logainm.mjs --probe; else node scripts/logainm.mjs; fi
+
+      - name: Commit the list
+        if: github.event.inputs.mode != 'probe'
+        run: |
+          git config user.name "Daily Scéal Bot"
+          git config user.email "bot@daily-sceal"
+          git add scripts/places-logainm.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "📍 Places from Logainm $(date '+%Y-%m-%d')"
+          git pull --rebase origin main
+          git push origin main
