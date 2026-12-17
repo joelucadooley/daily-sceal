@@ -1911,7 +1911,7 @@ function WordPanel({ words }) {
 
 /** A solid link button, as used across the site. `internal` stays on the site. */
 // Irish words that sit inside English lines around the site, shown in gold.
-const IRISH_UI = /(?<!\p{L})(Focail na seachtaine|Focal an lae|Léigh ar RTÉ|Ag ullmhú|Bearnaí|Nuacht|Faoi|Roinn|Inniu|Inné)(?!\p{L})/u;
+const IRISH_UI = /(?<!\p{L})(Go raibh míle maith agaibh|Focail na seachtaine|Focal an lae|Léigh ar RTÉ|Ag ullmhú|Bearnaí|Nuacht|Faoi|Roinn|Inniu|Inné)(?!\p{L})/u;
 function goldIrish(text) {
   if (typeof text !== "string") return text;
   return text.split(new RegExp(IRISH_UI.source, "gu")).map((piece, i) =>
@@ -1931,10 +1931,9 @@ function OutButton({ href, children, color = C.navy, internal = false }) {
 // a grey line under it. The blocks stack on a phone and sit three across on
 // desktop, so the page fills the sheet the way the other pages do.
 const ABOUT_ITEMS = [
-  { label: "Nuacht", title: "Real news from RTÉ", text: "Every morning, the day's stories with Irish words in the English. Tap a gold word to see what it means." },
   {
-    label: "Leibhéal", title: "Read at your level",
-    text: "Beginner marks key nouns, Foundation adds verbs, Intermediate most words. Your level stays set for the next story.",
+    label: "Nuacht", title: "Real news from RTÉ, at your level",
+    text: "Every morning, the day's stories with Irish words in the English. Beginner marks key nouns, Foundation adds verbs, Intermediate most words. Tap a gold word to see what it means.",
   },
   {
     label: "Bearnaí", title: "A daily game",
@@ -1952,6 +1951,14 @@ const ABOUT_ITEMS = [
     links: [
       { href: "https://instagram.com/dailysceal", text: "Instagram →" },
       { href: "https://www.linkedin.com/company/dailysceal/", text: "LinkedIn →" },
+    ],
+  },
+  {
+    label: "Buíochas", title: "Go raibh míle maith agaibh",
+    text: "To Logainm, for the Irish names of the towns and villages in the stories. Irish-language placename data by Logainm © Government of Ireland and licensed under CC BY 4.0.",
+    links: [
+      { href: "https://www.logainm.ie/en/", text: "Logainm →" },
+      { href: "https://creativecommons.org/licenses/by/4.0/", text: "CC BY 4.0 →" },
     ],
   },
   {
@@ -1978,7 +1985,7 @@ function AboutView() {
         {ABOUT_ITEMS.map(it => (
           <div key={it.label} className="ds-about-item" style={{ padding: "20px 0", borderBottom: `1px solid ${C.border}` }}>
             <div style={{ fontSize: "0.65rem", fontFamily: "system-ui, sans-serif", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.1em", color: C.amber, marginBottom: 8 }}>{it.label}</div>
-            <h3 style={{ margin: "0 0 8px", fontSize: "clamp(1rem,2.8vw,1.15rem)", lineHeight: 1.3, fontWeight: 700, color: C.text, fontFamily: "Georgia, serif" }}>{it.title}</h3>
+            <h3 style={{ margin: "0 0 8px", fontSize: "clamp(1rem,2.8vw,1.15rem)", lineHeight: 1.3, fontWeight: 700, color: C.text, fontFamily: "Georgia, serif" }}>{goldIrish(it.title)}</h3>
             <p style={{ margin: 0, fontSize: "0.82rem", color: C.muted, lineHeight: 1.6, fontFamily: "system-ui, sans-serif" }}>{goldIrish(it.text)}</p>
             {it.links && (
               <div className="ds-about-links" style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 14 }}>
@@ -1991,12 +1998,6 @@ function AboutView() {
 
       <div style={{ paddingTop: 32, textAlign: "center", fontFamily: "system-ui, sans-serif", fontSize: "0.7rem", color: C.faint, lineHeight: 1.9 }}>
         <div>News from RTÉ · Updated daily</div>
-        <div>
-          Irish-language placename data by{" "}
-          <a href="https://www.logainm.ie/en/" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>Logainm</a>
-          {" "}© Government of Ireland and licensed under{" "}
-          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>CC BY 4.0</a>.
-        </div>
         <div>
           <a href="/support.html" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>Support</a>
           {" · "}
