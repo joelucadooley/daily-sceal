@@ -21,6 +21,7 @@ Joe runs Daily Scéal (dailysceal.com): yesterday's Irish news with Irish words 
 - React and Vite; most of the site is `src/App.jsx`. GitHub Pages deploys every push to main (`.github/workflows/deploy.yml`).
 - Stories arrive about 08:38 Dublin time each morning from `.github/workflows/daily.yml`, which cron-job.org starts.
 - Never edit `scripts/overrides.json`: it's Joe's own word list. Reading it is fine.
+- Town and village names as Gaeilge come from Logainm: `scripts/places-logainm.json`, rebuilt by running the "Logainm places" workflow (its key is the LOGAINM_API_KEY secret). `scripts/places.json` wins; names to leave out go in `TOWN_SKIP` (`scripts/lib/dict.js`). Keep the Logainm credit in Faoi (website and app): its licence is CC BY 4.0.
 - Joe sometimes edits files on GitHub himself. Never overwrite his changes.
 - Before pushing: `npm test` and `npm run build`.
 - Bearnaí is `src/Game.jsx` and `src/gameText.js`. The shared score is three lines: the score and day, the ☘️/❌ row, then the link on its own line (the iPhone and Android apps match). The link is the score's own page, dailysceal.com/bearnai/11011 (1 right, 0 wrong). Its 32 preview pages and pictures in `public/bearnai/` come from `scripts/bearnai-cards.mjs`, which needs Chrome on a Mac.
