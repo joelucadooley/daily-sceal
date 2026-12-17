@@ -1933,7 +1933,7 @@ function OutButton({ href, children, color = C.navy, internal = false }) {
 const ABOUT_ITEMS = [
   {
     label: "Nuacht", title: "Real news from RTÉ, at your level",
-    text: "Every morning, the day's stories with Irish words in the English. Beginner marks key nouns, Foundation adds verbs, Intermediate most words. Tap a gold word to see what it means.",
+    text: "Every morning, the day's stories with Irish words woven in at three levels. Tap a gold word to see what it means.",
   },
   {
     label: "Bearnaí", title: "A daily game",
