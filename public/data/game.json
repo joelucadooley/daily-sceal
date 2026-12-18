@@ -1,94 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-17",
-  "from": "2026-12-16",
-  "source": "auto",
-  "title": "Minister accuses EU partners of 'betrayal' on fish quotas",
-  "link": "https://www.rte.ie/news/2026/1216/1603059-fishing-ireland-europe/",
+  "date": "2026-12-18",
+  "from": "2026-12-17",
+  "source": "post",
+  "title": "Hero's welcome home for Cork man after epic Everest cycle",
+  "link": "https://www.rte.ie/news/2026/1217/1603192-daragh-cronin-everest/",
   "story": [
     [
-      "Ireland has been blocked from securing an additional €43 ",
+      "Hero's ",
       0,
-      " in fish quotas for 2027, after a ",
+      " home for Cork ",
       1,
-      " of EU member states opposed the \"Hague Preferences\" during annual negotiations in Brussels. Minister for the Marine Martin Heydon and Minister of State with Special Responsibility for Fisheries Timmy Dooley expressed deep disappointment at a \"blocking-minority\" of nations that prevented additional quota being allocated to Ireland. The two-day EU Agriculture and Fisheries Council meeting of ministers, chaired by Minister Heydon, concluded in Brussels in the early hours of this ",
+      " after epic Everest cycle"
+    ],
+    [
+      "An endurance ",
       2,
-      " with political agreement reached on fishing opportunities for 2027. Much of what unfolded was anticipated, given that catch limits are underpinned by scientific ",
+      " and adventurer ",
       3,
-      " and member state quota allocations are based on historical fishing of stocks. However, the blocking of the Hague Preferences has been described as \"deeply disappointing\" by both Minister Heydon and Minister Dooley. The Hague Preferences, when successfully triggered, provide for quota transfers from other ",
+      " a hero's welcome home in Cork Airport last night, after completing an almost 11,000km journey from Ireland to Mount Everest base camp by bicycle. Daragh Cronin reached the ",
       4,
-      " when Irish quotas fall below a pre-agreed level."
+      " of the world's highest mountain on 6 December, travelling 10,950km through 22 countries."
     ]
   ],
   "questions": [
     {
-      "before": "Ireland has been blocked from securing an additional €43 ",
-      "after": " in fish quotas for 2027, after a number of EU member states …",
-      "irish": "milliún",
-      "english": "million",
-      "ga": "milliún",
-      "en": "million",
+      "before": "Hero's ",
+      "after": " home for Cork man after epic Everest cycle",
+      "irish": "fáilte",
+      "english": "welcome",
+      "ga": "fáilte",
+      "en": "welcome",
       "options": [
-        "milliún",
-        "iasacht",
-        "rabhadh",
-        "ollmhór"
+        "fáilte",
+        "trácht",
+        "dalta",
+        "imreoir"
       ]
     },
     {
-      "before": "… securing an additional €43 million in fish quotas for 2027, after a ",
-      "after": " of EU member states opposed the \"Hague Preferences\" during annual negotiations in …",
-      "irish": "líon",
-      "english": "number",
-      "ga": "líon",
-      "en": "number",
+      "before": "Hero's welcome home for Cork ",
+      "after": " after epic Everest cycle",
+      "irish": "fear",
+      "english": "man",
+      "ga": "fear",
+      "en": "man",
       "options": [
-        "molta",
-        "banc",
-        "líon",
-        "madra"
+        "beag",
+        "fear",
+        "dúnta",
+        "teip"
       ]
     },
     {
-      "before": "… by Minister Heydon, concluded in Brussels in the early hours of this ",
-      "after": " with political agreement reached on fishing opportunities for 2027.",
-      "irish": "maidin",
-      "english": "morning",
-      "ga": "maidin",
-      "en": "morning",
+      "before": "An endurance ",
+      "after": " and adventurer received a hero's welcome home in Cork Airport last night, …",
+      "irish": "rothaí",
+      "english": "cyclist",
+      "ga": "rothaí",
+      "en": "cyclist",
       "options": [
-        "maidin",
-        "capall",
-        "bliain",
-        "éirigh"
+        "brabús",
+        "nuacht",
+        "fógair",
+        "rothaí"
       ]
     },
     {
-      "before": "… what unfolded was anticipated, given that catch limits are underpinned by scientific ",
-      "after": " and member state quota allocations are based on historical fishing of stocks.",
-      "irish": "sonraí",
-      "english": "data",
-      "ga": "sonraí",
-      "en": "data",
+      "before": "An endurance cyclist and adventurer ",
+      "after": " a hero's welcome home in Cork Airport last night, after completing an …",
+      "irish": "fuair",
+      "english": "received",
+      "ga": "fuair",
+      "en": "received",
       "options": [
-        "sonraí",
-        "cultúr",
-        "tograí",
-        "domhan"
+        "baile",
+        "fuair",
+        "tuile",
+        "féile"
       ]
     },
     {
-      "before": "The Hague Preferences, when successfully triggered, provide for quota transfers from other ",
-      "after": " when Irish quotas fall below a pre-agreed level.",
-      "irish": "ballstáit",
-      "english": "member states",
-      "ga": "ballstáit",
-      "en": "member states",
+      "before": "Daragh Cronin reached the ",
+      "after": " of the world's highest mountain on 6 December, travelling 10,950km through 22 …",
+      "irish": "bun",
+      "english": "foot",
+      "ga": "bun",
+      "en": "foot",
       "options": [
-        "suntasach",
-        "leasuithe",
-        "fadliosta",
-        "ballstáit"
+        "ceo",
+        "bun",
+        "gnó",
+        "sín"
       ]
     }
   ]
