@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-12-18",
+  "from": "2026-12-17",
+  "source": "post",
+  "title": "Hero's welcome home for Cork man after epic Everest cycle",
+  "link": "https://www.rte.ie/news/2026/1217/1603192-daragh-cronin-everest/",
+  "story": [
+    [
+      "Hero's ",
+      0,
+      " home for Cork ",
+      1,
+      " after epic Everest cycle"
+    ],
+    [
+      "An endurance ",
+      2,
+      " and adventurer ",
+      3,
+      " a hero's welcome home in Cork Airport last night, after completing an almost 11,000km journey from Ireland to Mount Everest base camp by bicycle. Daragh Cronin reached the ",
+      4,
+      " of the world's highest mountain on 6 December, travelling 10,950km through 22 countries."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Hero's ",
+      "after": " home for Cork man after epic Everest cycle",
+      "irish": "fáilte",
+      "english": "welcome",
+      "ga": "fáilte",
+      "en": "welcome",
+      "options": [
+        "fáilte",
+        "trácht",
+        "dalta",
+        "imreoir"
+      ]
+    },
+    {
+      "before": "Hero's welcome home for Cork ",
+      "after": " after epic Everest cycle",
+      "irish": "fear",
+      "english": "man",
+      "ga": "fear",
+      "en": "man",
+      "options": [
+        "beag",
+        "fear",
+        "dúnta",
+        "teip"
+      ]
+    },
+    {
+      "before": "An endurance ",
+      "after": " and adventurer received a hero's welcome home in Cork Airport last night, …",
+      "irish": "rothaí",
+      "english": "cyclist",
+      "ga": "rothaí",
+      "en": "cyclist",
+      "options": [
+        "brabús",
+        "nuacht",
+        "fógair",
+        "rothaí"
+      ]
+    },
+    {
+      "before": "An endurance cyclist and adventurer ",
+      "after": " a hero's welcome home in Cork Airport last night, after completing an …",
+      "irish": "fuair",
+      "english": "received",
+      "ga": "fuair",
+      "en": "received",
+      "options": [
+        "baile",
+        "fuair",
+        "tuile",
+        "féile"
+      ]
+    },
+    {
+      "before": "Daragh Cronin reached the ",
+      "after": " of the world's highest mountain on 6 December, travelling 10,950km through 22 …",
+      "irish": "bun",
+      "english": "foot",
+      "ga": "bun",
+      "en": "foot",
+      "options": [
+        "ceo",
+        "bun",
+        "gnó",
+        "sín"
+      ]
+    }
+  ]
+}
