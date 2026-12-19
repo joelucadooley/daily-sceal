@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-12-19",
+  "from": "2026-12-18",
+  "source": "post",
+  "title": "Fórsa suspends planned Aer Lingus strike action",
+  "link": "https://www.rte.ie/news/ireland/2026/1218/1603323-aer-lingus-forsa/",
+  "story": [
+    [
+      "Fórsa suspends planned Aer Lingus ",
+      0,
+      " action"
+    ],
+    [
+      "The ",
+      1,
+      " Fórsa has suspended its planned industrial action next week following overnight talks with Aer Lingus at the Workplace Relations Commission. The discussions were taking place in a bid to avert strike action, due to planned compulsory ",
+      2,
+      " at Aer Lingus. Cabin crew and ",
+      3,
+      " at Aer Lingus were due to engage in a 14-hour work stoppage on St Stephen's Day, 26 December, in addition to a 12-hour strike on 23 December. A work-to-rule was also due to commence from 23 December. However, in a ",
+      4,
+      ", Fórsa said that there was a breakthrough in talks overnight following \"intensive and constructive engagement\"."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Fórsa suspends planned Aer Lingus ",
+      "after": " action",
+      "irish": "stailc",
+      "english": "strike",
+      "ga": "stailc",
+      "en": "strike",
+      "options": [
+        "stailc",
+        "curadh",
+        "sraith",
+        "chaill"
+      ]
+    },
+    {
+      "before": "The ",
+      "after": " Fórsa has suspended its planned industrial action next week following overnight talks …",
+      "irish": "ceardchumann",
+      "english": "trade union",
+      "ga": "ceardchumann",
+      "en": "trade union",
+      "options": [
+        "feirmeoireacht",
+        "sráidbhaile",
+        "foghlaimeoir",
+        "ceardchumann"
+      ]
+    },
+    {
+      "before": "… place in a bid to avert strike action, due to planned compulsory ",
+      "after": " at Aer Lingus.",
+      "irish": "iomarcaíochtaí",
+      "english": "redundancies",
+      "ga": "iomarcaíochtaí",
+      "en": "redundancies",
+      "options": [
+        "poitéinseal",
+        "iomarcaíochtaí",
+        "bochtaineacht",
+        "seachtainiúil"
+      ]
+    },
+    {
+      "before": "Cabin crew and ",
+      "after": " at Aer Lingus were due to engage in a 14-hour work stoppage …",
+      "irish": "foireann oifige",
+      "english": "office staff",
+      "ga": "foireann oifige",
+      "en": "office staff",
+      "options": [
+        "daoine óga",
+        "costais iompair",
+        "foireann oifige",
+        "buille talún"
+      ]
+    },
+    {
+      "before": "However, in a ",
+      "after": ", Fórsa said that there was a breakthrough in talks overnight following …",
+      "irish": "ráiteas",
+      "english": "statement",
+      "ga": "ráiteas",
+      "en": "statement",
+      "options": [
+        "cathair",
+        "d'eitil",
+        "bóithre",
+        "ráiteas"
+      ]
+    }
+  ]
+}
