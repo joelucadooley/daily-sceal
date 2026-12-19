@@ -1,97 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-18",
-  "from": "2026-12-17",
+  "date": "2026-12-19",
+  "from": "2026-12-18",
   "source": "post",
-  "title": "Hero's welcome home for Cork man after epic Everest cycle",
-  "link": "https://www.rte.ie/news/2026/1217/1603192-daragh-cronin-everest/",
+  "title": "Fórsa suspends planned Aer Lingus strike action",
+  "link": "https://www.rte.ie/news/ireland/2026/1218/1603323-aer-lingus-forsa/",
   "story": [
     [
-      "Hero's ",
+      "Fórsa suspends planned Aer Lingus ",
       0,
-      " home for Cork ",
-      1,
-      " after epic Everest cycle"
+      " action"
     ],
     [
-      "An endurance ",
+      "The ",
+      1,
+      " Fórsa has suspended its planned industrial action next week following overnight talks with Aer Lingus at the Workplace Relations Commission. The discussions were taking place in a bid to avert strike action, due to planned compulsory ",
       2,
-      " and adventurer ",
+      " at Aer Lingus. Cabin crew and ",
       3,
-      " a hero's welcome home in Cork Airport last night, after completing an almost 11,000km journey from Ireland to Mount Everest base camp by bicycle. Daragh Cronin reached the ",
+      " at Aer Lingus were due to engage in a 14-hour work stoppage on St Stephen's Day, 26 December, in addition to a 12-hour strike on 23 December. A work-to-rule was also due to commence from 23 December. However, in a ",
       4,
-      " of the world's highest mountain on 6 December, travelling 10,950km through 22 countries."
+      ", Fórsa said that there was a breakthrough in talks overnight following \"intensive and constructive engagement\"."
     ]
   ],
   "questions": [
     {
-      "before": "Hero's ",
-      "after": " home for Cork man after epic Everest cycle",
-      "irish": "fáilte",
-      "english": "welcome",
-      "ga": "fáilte",
-      "en": "welcome",
+      "before": "Fórsa suspends planned Aer Lingus ",
+      "after": " action",
+      "irish": "stailc",
+      "english": "strike",
+      "ga": "stailc",
+      "en": "strike",
       "options": [
-        "fáilte",
-        "trácht",
-        "dalta",
-        "imreoir"
+        "stailc",
+        "curadh",
+        "sraith",
+        "chaill"
       ]
     },
     {
-      "before": "Hero's welcome home for Cork ",
-      "after": " after epic Everest cycle",
-      "irish": "fear",
-      "english": "man",
-      "ga": "fear",
-      "en": "man",
+      "before": "The ",
+      "after": " Fórsa has suspended its planned industrial action next week following overnight talks …",
+      "irish": "ceardchumann",
+      "english": "trade union",
+      "ga": "ceardchumann",
+      "en": "trade union",
       "options": [
-        "beag",
-        "fear",
-        "dúnta",
-        "teip"
+        "feirmeoireacht",
+        "sráidbhaile",
+        "foghlaimeoir",
+        "ceardchumann"
       ]
     },
     {
-      "before": "An endurance ",
-      "after": " and adventurer received a hero's welcome home in Cork Airport last night, …",
-      "irish": "rothaí",
-      "english": "cyclist",
-      "ga": "rothaí",
-      "en": "cyclist",
+      "before": "… place in a bid to avert strike action, due to planned compulsory ",
+      "after": " at Aer Lingus.",
+      "irish": "iomarcaíochtaí",
+      "english": "redundancies",
+      "ga": "iomarcaíochtaí",
+      "en": "redundancies",
       "options": [
-        "brabús",
-        "nuacht",
-        "fógair",
-        "rothaí"
+        "poitéinseal",
+        "iomarcaíochtaí",
+        "bochtaineacht",
+        "seachtainiúil"
       ]
     },
     {
-      "before": "An endurance cyclist and adventurer ",
-      "after": " a hero's welcome home in Cork Airport last night, after completing an …",
-      "irish": "fuair",
-      "english": "received",
-      "ga": "fuair",
-      "en": "received",
+      "before": "Cabin crew and ",
+      "after": " at Aer Lingus were due to engage in a 14-hour work stoppage …",
+      "irish": "foireann oifige",
+      "english": "office staff",
+      "ga": "foireann oifige",
+      "en": "office staff",
       "options": [
-        "baile",
-        "fuair",
-        "tuile",
-        "féile"
+        "daoine óga",
+        "costais iompair",
+        "foireann oifige",
+        "buille talún"
       ]
     },
     {
-      "before": "Daragh Cronin reached the ",
-      "after": " of the world's highest mountain on 6 December, travelling 10,950km through 22 …",
-      "irish": "bun",
-      "english": "foot",
-      "ga": "bun",
-      "en": "foot",
+      "before": "However, in a ",
+      "after": ", Fórsa said that there was a breakthrough in talks overnight following …",
+      "irish": "ráiteas",
+      "english": "statement",
+      "ga": "ráiteas",
+      "en": "statement",
       "options": [
-        "ceo",
-        "bun",
-        "gnó",
-        "sín"
+        "cathair",
+        "d'eitil",
+        "bóithre",
+        "ráiteas"
       ]
     }
   ]
