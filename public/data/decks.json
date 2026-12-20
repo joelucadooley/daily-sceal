@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T08:38:26.906Z",
-  "days": 202,
+  "generated": "2026-12-20T08:37:43.820Z",
+  "days": 203,
   "decks": [
     {
       "id": "eire",
@@ -13,16 +13,16 @@
           "title": "Universities warn of €24m hit as student-visa refusal rates rise"
         },
         {
+          "ga": "oibrithe",
+          "en": "workers",
+          "context": "Speaking on the programme, Adrian Cummins, Chief Executive Officer of the Restaurants Association of Ireland, said the proposed changes are going to have a \"big impact\" on the industry in which 40% of staff are international workers from outside the EU.",
+          "title": "Key labour sectors criticise citizenship changes"
+        },
+        {
           "ga": "ospidéal",
           "en": "hospital",
           "context": "Figures released by the HSE have shown that the average delayed discharge from a public hospital is 51.9 days, though it was over 100 days at two hospitals.",
           "title": "Average delayed discharge from hospital 51.9 days - HSE"
-        },
-        {
-          "ga": "oibrithe",
-          "en": "workers",
-          "context": "My Future Fund, established in January, has seen approximately 130,000 employers register, 870,000 workers enroll and €715 million in contributions accumulate in ten months.",
-          "title": "State-backed saving scheme sees 4% dropout rate - dept"
         },
         {
           "ga": "reachtaíocht",
@@ -97,12 +97,6 @@
           "title": "No rural wastewater facilities built under new initiative"
         },
         {
-          "ga": "múinteoirí",
-          "en": "teachers",
-          "context": "Last week the committee heard strong criticism from teachers and academics as to how they had been treated on subject development groups set up by the NCCA to advise on curriculum change.",
-          "title": "Naughton unveils new Senior Cycle redevelopment measures"
-        },
-        {
           "ga": "urlabhraí",
           "en": "spokesperson",
           "context": "A spokesperson for the group said the crisis had \"effectively frozen parts of the property market, leaving families financially trapped through no fault of their own\".",
@@ -115,16 +109,22 @@
           "title": "Possible data breach at Dublin crèche software provider"
         },
         {
+          "ga": "múinteoirí",
+          "en": "teachers",
+          "context": "Last week the committee heard strong criticism from teachers and academics as to how they had been treated on subject development groups set up by the NCCA to advise on curriculum change.",
+          "title": "Naughton unveils new Senior Cycle redevelopment measures"
+        },
+        {
           "ga": "díospóireacht",
           "en": "debate",
           "context": "Opposition senators criticised the move and accused the Government of curtailing debate on the Triple Lock.",
           "title": "Council of State to examine bill to remove Triple Lock"
         },
         {
-          "ga": "teaghlaigh",
-          "en": "families",
-          "context": "A spokesperson for the group said the crisis had \"effectively frozen parts of the property market, leaving families financially trapped through no fault of their own\".",
-          "title": "Banks, insurers urged to help defective block homeowners"
+          "ga": "práinneach",
+          "en": "urgent",
+          "context": "The Independent Living Movement of Ireland (ILMI) has called for an urgent amendment to road traffic legislation, warning that new driver number rules are infringing on the human rights of disabled people.",
+          "title": "Disability group calls for change to motor insurance law"
         }
       ]
     },
@@ -135,32 +135,32 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "If he is to make that leap, then showing he can play multiple positions will be key, and a first start on the right wing this evening – in a vital game for Leinster - is an opportunity to prove it.",
-          "title": "Opportunity knocks for Leinster pair against URC leaders"
+          "context": "Because we felt we let ourselves down against Leinster in our last home game.",
+          "title": "Lancaster hails 'west of Ireland defiance' after big win"
         },
         {
           "ga": "imreoirí",
           "en": "players",
-          "context": "The club are working behind the scenes and Pochettino wants players that can slot straight in having previously called for United to be \"clinical\" in their business.",
-          "title": "Pochettino: United's stature still a pull for new players"
+          "context": "The Connacht players and coaching staff have had ample time to stew on their home humbling at the hands of Leinster.",
+          "title": "Lancaster hails 'west of Ireland defiance' after big win"
         },
         {
           "ga": "bua",
           "en": "victory",
-          "context": "Keane Barry quietened the Alexandra Palace crowd with a 3-1 victory over Fallon Sherrock on a mixed day for the Irish competitors at the 2027 PDC World Championship.",
-          "title": "Barry quietens hostile crowd with victory over Sherrock"
+          "context": "It was however a huge defensive effort in the end that sealed victory, holding out against 30 phases of Edinburgh pressure as replacement lock Darragh Murray claimed the all-important turnover.",
+          "title": "Lancaster hails 'west of Ireland defiance' after big win"
         },
         {
           "ga": "cluiche ceannais",
           "en": "final",
-          "context": "The Enniskillen swimmer McCartney also picked up gold in the final of the women’s 100 metres breaststroke winning in 1:06.30, ahead of Ashley McMillan in second and Ava Jones in third.",
-          "title": "McCartney, Cullen among winners at Winter Championships"
+          "context": "Fry, who hails from Worthing in England and now competes for Swim Ulster, had won the men’s 100-metre freestyle on the opening day of the three-day meet in a very respectable 46.96 seconds Having broken the 50m butterfly Irish record, he had hoped to go under that time again in the final.",
+          "title": "Fry breaks Ryan's record at National Winter Championships"
         },
         {
           "ga": "foireann",
           "en": "team",
-          "context": "Of those to come into the starting team for this evening's meeting with Glasgow Warriors (5.30pm), two in particular stand out, with James Culhane brought in at number 8 as Dan Sheehan goes back to his regular spot at hooker, while the season's breakout star Todd Lawlor swaps in for O'Brien, testing the 21-year-old out in a new position.",
-          "title": "Opportunity knocks for Leinster pair against URC leaders"
+          "context": "Buffalo wide receiver DJ Moore scored twice against his former team as the Bills recovered from a half-time deficit to take a third-quarter lead.",
+          "title": "NFL: Bills secure AFC East title, Seahawks see off Eagles"
         },
         {
           "ga": "cumann",
@@ -177,14 +177,14 @@
         {
           "ga": "cúl",
           "en": "goal",
-          "context": "However, a successful two-point conversion was followed by Donte Jackson's touchdown after a blocked field goal to suddenly bring the Chargers to within 10 points.",
-          "title": "NFL: 49ers endure late rally before seeing off Chargers"
+          "context": "But Liverpool would triumph 2-1 as the Netherlands international nodded home his sixth goal in his last seven home appearances against Spurs.",
+          "title": "Gakpo Liverpool's Christmas star as Spurs' spirit broken"
         },
         {
           "ga": "curaidh",
           "en": "champions",
-          "context": "Back then, it would have been fanciful to suggest that a year later the province would have two wins from two in a Champions Cup pool, with convincing victories against two former champions.",
-          "title": "Connacht all in on Edinburgh clash ahead of daunting run"
+          "context": "Leo Cullen wanted a response from his Leinster side after last week's Champions Cup dud against the Sale Sharks last Saturday, and the defending URC champions returned to Laya Arena in determined fashion with a 39-14 thrashing of the previously unbeaten Glasgow Warriors.",
+          "title": "Leinster 'intensity' pleases Cullen in Glasgow thrashing"
         },
         {
           "ga": "peil",
@@ -225,8 +225,8 @@
         {
           "ga": "bhuaigh",
           "en": "won",
-          "context": "Adam Bradley, who swims out of the national centre in Limerick won the men's 100 breaststroke in 58.99 seconds, while 19-year-old Artem Chobot won the men’s 200 I.M in a respectable 2.00.35.",
-          "title": "McCartney, Cullen among winners at Winter Championships"
+          "context": "Fry, who hails from Worthing in England and now competes for Swim Ulster, had won the men’s 100-metre freestyle on the opening day of the three-day meet in a very respectable 46.96 seconds Having broken the 50m butterfly Irish record, he had hoped to go under that time again in the final.",
+          "title": "Fry breaks Ryan's record at National Winter Championships"
         },
         {
           "ga": "contae",
@@ -237,8 +237,8 @@
         {
           "ga": "idirnáisiúnta",
           "en": "international",
-          "context": "Ulster have been boosted by the return of Ireland international Rob Baloucone to training, with the winger in contention to feature in Friday's URC clash against Ospreys at Affidea Stadium.",
-          "title": "Baloucoune boost for Ulster, injury concerns at hooker"
+          "context": "But Liverpool would triumph 2-1 as the Netherlands international nodded home his sixth goal in his last seven home appearances against Spurs.",
+          "title": "Gakpo Liverpool's Christmas star as Spurs' spirit broken"
         },
         {
           "ga": "buaiteoir",
@@ -417,8 +417,8 @@
         {
           "ga": "scannán",
           "en": "film",
-          "context": "Titled Celine Dion: I Will Go On, the film reunites the Canadian singer with Oscar-nominated director Irene Taylor, who made the 2024 documentary I Am: Celine Dion.",
-          "title": "Celine Dion's comeback captured in new documentary"
+          "context": "The Chinese premiere of the new Dune film has been cancelled, according to the film's official Weibo account, after a reported furore over one of star Timothée Chalamet's costumes being inspired by the Dalai Lama.",
+          "title": "China pulls Dune screenings in reported Dalai Lama furore"
         },
         {
           "ga": "praghsanna",
@@ -439,16 +439,16 @@
           "title": "Muster the love - Dagogo Hart goes deep for First Fortnight"
         },
         {
+          "ga": "scéal",
+          "en": "story",
+          "context": "\"So, your mother is a story you need to tell, is it?\"",
+          "title": "Claire Keegan shares plans for new book"
+        },
+        {
           "ga": "méadú",
           "en": "increase",
           "context": "The directors state that the visitor numbers of 930,056 marked a 7% increase on visitor numbers of 869,628 for the prior year and also ahead of forecast of 819,523.",
           "title": "Titanic Belfast delivers £5.36m profit as revenues rise"
-        },
-        {
-          "ga": "scéal",
-          "en": "story",
-          "context": "I write poems and story poems, mainly scripted but with improvisation.",
-          "title": "First Fortnight takes you on a mindful musical journey"
         },
         {
           "ga": "féile",
@@ -477,8 +477,8 @@
         {
           "ga": "le chéile",
           "en": "together",
-          "context": "If you’re interested in doing some taster workshops and the local library doesn’t have what you want, try contacting your community centre, parish hall, LGBTQI+ centre, or gender-specific groups like Men’s Groups and Women’s Centres, which are all places that also offer a range of options for local communities to create together.",
-          "title": "How to find the perfect craft to take up"
+          "context": "Steve Garrigan, Mark Prendergast, Vinny May, and Jason Boland announced in October 2025 that they were splitting up after more than a decade together.",
+          "title": "Kodaline salute fans as the curtain comes down"
         },
         {
           "ga": "léiríonn",

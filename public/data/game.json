@@ -1,97 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-19",
-  "from": "2026-12-18",
-  "source": "post",
-  "title": "Fórsa suspends planned Aer Lingus strike action",
-  "link": "https://www.rte.ie/news/ireland/2026/1218/1603323-aer-lingus-forsa/",
+  "date": "2026-12-20",
+  "from": "2026-12-19",
+  "source": "auto",
+  "title": "UK PM in dispute with King Charles over abolishing Lords",
+  "link": "https://www.rte.ie/news/uk/2026/1219/1603460-burnham-king-lords/",
   "story": [
     [
-      "Fórsa suspends planned Aer Lingus ",
+      "The UK Prime Minister has found himself locked in a dispute with the British King over his ",
       0,
-      " action"
-    ],
-    [
-      "The ",
+      " to abolish the House of Lords. Andy Burnham has pushed back against an unusual intervention by Buckingham Palace, insisting Britain cannot be a \"museum state\". The palace appeared to express concern about protecting the \"",
       1,
-      " Fórsa has suspended its planned industrial action next week following overnight talks with Aer Lingus at the Workplace Relations Commission. The discussions were taking place in a bid to avert strike action, due to planned compulsory ",
+      "\" and \"scrutiny\" of the Lords following the publication of the ",
       2,
-      " at Aer Lingus. Cabin crew and ",
+      " in Mr Burnham's ten-year plan on Thursday. In that document, the prime minister advocated replacing the House of Lords with an upper chamber called the Senate of the Nations and Regions. This would be indirectly elected, with party appointments likely to be made through a ",
       3,
-      " at Aer Lingus were due to engage in a 14-hour work stoppage on St Stephen's Day, 26 December, in addition to a 12-hour strike on 23 December. A work-to-rule was also due to commence from 23 December. However, in a ",
+      " system. Following the publication of the plans, a Buckingham Palace ",
       4,
-      ", Fórsa said that there was a breakthrough in talks overnight following \"intensive and constructive engagement\"."
+      " it was \"now discussing with Government further details about the practicalities of what is proposed, the means of reaching that point, the proposed future relationship between the two Houses, and how the existing strengths of the upper chamber, including in terms of experience and legislative scrutiny, will be safeguarded\"."
     ]
   ],
   "questions": [
     {
-      "before": "Fórsa suspends planned Aer Lingus ",
-      "after": " action",
-      "irish": "stailc",
-      "english": "strike",
-      "ga": "stailc",
-      "en": "strike",
+      "before": "… found himself locked in a dispute with the British King over his ",
+      "after": " to abolish the House of Lords.",
+      "irish": "pleananna",
+      "english": "plans",
+      "ga": "pleananna",
+      "en": "plans",
       "options": [
-        "stailc",
-        "curadh",
-        "sraith",
-        "chaill"
+        "oifigiúil",
+        "géarchéim",
+        "tráchtála",
+        "pleananna"
       ]
     },
     {
-      "before": "The ",
-      "after": " Fórsa has suspended its planned industrial action next week following overnight talks …",
-      "irish": "ceardchumann",
-      "english": "trade union",
-      "ga": "ceardchumann",
-      "en": "trade union",
+      "before": "The palace appeared to express concern about protecting the \"",
+      "after": "\" and \"scrutiny\" of the Lords following the publication of the proposals …",
+      "irish": "eispéireas",
+      "english": "experience",
+      "ga": "eispéireas",
+      "en": "experience",
       "options": [
-        "feirmeoireacht",
-        "sráidbhaile",
-        "foghlaimeoir",
-        "ceardchumann"
+        "contaetha",
+        "eispéireas",
+        "fostaíocht",
+        "caiteachas"
       ]
     },
     {
-      "before": "… place in a bid to avert strike action, due to planned compulsory ",
-      "after": " at Aer Lingus.",
-      "irish": "iomarcaíochtaí",
-      "english": "redundancies",
-      "ga": "iomarcaíochtaí",
-      "en": "redundancies",
+      "before": "… the \"experience\" and \"scrutiny\" of the Lords following the publication of the ",
+      "after": " in Mr Burnham's ten-year plan on Thursday.",
+      "irish": "tograí",
+      "english": "proposals",
+      "ga": "tograí",
+      "en": "proposals",
       "options": [
-        "poitéinseal",
-        "iomarcaíochtaí",
-        "bochtaineacht",
-        "seachtainiúil"
+        "robáil",
+        "aimsir",
+        "aeráid",
+        "tograí"
       ]
     },
     {
-      "before": "Cabin crew and ",
-      "after": " at Aer Lingus were due to engage in a 14-hour work stoppage …",
-      "irish": "foireann oifige",
-      "english": "office staff",
-      "ga": "foireann oifige",
-      "en": "office staff",
+      "before": "… be indirectly elected, with party appointments likely to be made through a ",
+      "after": " system.",
+      "irish": "liosta",
+      "english": "list",
+      "ga": "liosta",
+      "en": "list",
       "options": [
-        "daoine óga",
-        "costais iompair",
-        "foireann oifige",
-        "buille talún"
+        "saoire",
+        "liosta",
+        "ainmhí",
+        "íseal"
       ]
     },
     {
-      "before": "However, in a ",
-      "after": ", Fórsa said that there was a breakthrough in talks overnight following …",
-      "irish": "ráiteas",
-      "english": "statement",
-      "ga": "ráiteas",
-      "en": "statement",
+      "before": "Following the publication of the plans, a Buckingham Palace ",
+      "after": " it was \"now discussing with Government further details about the practicalities of …",
+      "irish": "urlabhraí",
+      "english": "spokesperson",
+      "ga": "urlabhraí",
+      "en": "spokesperson",
       "options": [
-        "cathair",
-        "d'eitil",
-        "bóithre",
-        "ráiteas"
+        "tithíocht",
+        "geilleagar",
+        "urlabhraí",
+        "cuardaigh"
       ]
     }
   ]
