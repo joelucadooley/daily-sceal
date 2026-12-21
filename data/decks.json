@@ -1,11 +1,17 @@
 {
-  "generated": "2026-12-20T08:37:43.820Z",
-  "days": 203,
+  "generated": "2026-12-21T08:38:06.679Z",
+  "days": 204,
   "decks": [
     {
       "id": "eire",
       "label": "Éire",
       "words": [
+        {
+          "ga": "ospidéal",
+          "en": "hospital",
+          "context": "Around 7,500 people over the age of 15 were surveyed as part of the study, which asked about hospital and GP attendance, alcohol and smoking, and oral health.",
+          "title": "Alcohol consumption falls between 2015 and 2026 - survey"
+        },
         {
           "ga": "pá",
           "en": "pay",
@@ -17,12 +23,6 @@
           "en": "workers",
           "context": "Speaking on the programme, Adrian Cummins, Chief Executive Officer of the Restaurants Association of Ireland, said the proposed changes are going to have a \"big impact\" on the industry in which 40% of staff are international workers from outside the EU.",
           "title": "Key labour sectors criticise citizenship changes"
-        },
-        {
-          "ga": "ospidéal",
-          "en": "hospital",
-          "context": "Figures released by the HSE have shown that the average delayed discharge from a public hospital is 51.9 days, though it was over 100 days at two hospitals.",
-          "title": "Average delayed discharge from hospital 51.9 days - HSE"
         },
         {
           "ga": "reachtaíocht",
@@ -139,46 +139,46 @@
           "title": "Lancaster hails 'west of Ireland defiance' after big win"
         },
         {
-          "ga": "imreoirí",
-          "en": "players",
-          "context": "The Connacht players and coaching staff have had ample time to stew on their home humbling at the hands of Leinster.",
-          "title": "Lancaster hails 'west of Ireland defiance' after big win"
-        },
-        {
           "ga": "bua",
           "en": "victory",
-          "context": "It was however a huge defensive effort in the end that sealed victory, holding out against 30 phases of Edinburgh pressure as replacement lock Darragh Murray claimed the all-important turnover.",
-          "title": "Lancaster hails 'west of Ireland defiance' after big win"
+          "context": "The 22-year-old backed her superb success against James Wade with a 3-2 second-round victory against German Gabriel Clemens to match Sherrock's 2020 achievement.",
+          "title": "Greaves sends Alexandra Palace wild with stunning win"
+        },
+        {
+          "ga": "imreoirí",
+          "en": "players",
+          "context": "Ballygunner manager Jason Ryan hailed the \"phenomenal\" determination of his players after they battled past Loughrea to reach another All-Ireland club SHC final.",
+          "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
         },
         {
           "ga": "cluiche ceannais",
           "en": "final",
-          "context": "Fry, who hails from Worthing in England and now competes for Swim Ulster, had won the men’s 100-metre freestyle on the opening day of the three-day meet in a very respectable 46.96 seconds Having broken the 50m butterfly Irish record, he had hoped to go under that time again in the final.",
-          "title": "Fry breaks Ryan's record at National Winter Championships"
+          "context": "Ballygunner are chasing a second title on the bounce, having beaten Loughrea in last January's final.",
+          "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
         },
         {
           "ga": "foireann",
           "en": "team",
-          "context": "Buffalo wide receiver DJ Moore scored twice against his former team as the Bills recovered from a half-time deficit to take a third-quarter lead.",
-          "title": "NFL: Bills secure AFC East title, Seahawks see off Eagles"
+          "context": "The 36-year-old stepped away from Kilkenny in 2021 having won Liam MacCarthy twice – his second success in 2015 was as team captain – and his Ballyhale Shamrocks career has yielded even more silverware.",
+          "title": "Something in the water for All-Ireland-bound Ballyhale"
         },
         {
           "ga": "cumann",
           "en": "club",
-          "context": "\"Listen, when I first watched him playing, initially club rugby for Lansdowne, he featured quite a lot on the wing.",
-          "title": "Opportunity knocks for Leinster pair against URC leaders"
+          "context": "Joey Holden has no shortage of All-Ireland medals with club and county, and is just 60 minutes away from adding to his impressive haul.",
+          "title": "Something in the water for All-Ireland-bound Ballyhale"
         },
         {
           "ga": "bainisteoir",
           "en": "manager",
-          "context": "City manager Maresca dropped the 23-year-old for last month's trip to Arsenal because of his attitude in training and he has featured only sporadically since, but he made the most of his opportunity against the Bantams.",
-          "title": "Maresca hails Cherki for inspiring 'serious' Man City"
+          "context": "Ballygunner manager Jason Ryan hailed the \"phenomenal\" determination of his players after they battled past Loughrea to reach another All-Ireland club SHC final.",
+          "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
         },
         {
           "ga": "cúl",
           "en": "goal",
-          "context": "But Liverpool would triumph 2-1 as the Netherlands international nodded home his sixth goal in his last seven home appearances against Spurs.",
-          "title": "Gakpo Liverpool's Christmas star as Spurs' spirit broken"
+          "context": "Eoin Cody's fourth-minute goal put them in the driving seat early on and they never looked seriously in danger of losing.",
+          "title": "Something in the water for All-Ireland-bound Ballyhale"
         },
         {
           "ga": "curaidh",
@@ -207,8 +207,8 @@
         {
           "ga": "gortú",
           "en": "injury",
-          "context": "Leo Cullen was always likely to make changes to his side after last week's shock defeat to Sale Sharks in the Investec Champions Cup, and injury has forced his hand on a few.",
-          "title": "Opportunity knocks for Leinster pair against URC leaders"
+          "context": "Only Pauric Mahony's free deep into injury time denied Loughrea victory in normal time, with Ballygunner eventually swinging it by a point after extra-time to set up a final showdown with Ballyhale Shamrocks on 17 January.",
+          "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
         },
         {
           "ga": "craobh",
@@ -225,26 +225,26 @@
         {
           "ga": "bhuaigh",
           "en": "won",
-          "context": "Fry, who hails from Worthing in England and now competes for Swim Ulster, had won the men’s 100-metre freestyle on the opening day of the three-day meet in a very respectable 46.96 seconds Having broken the 50m butterfly Irish record, he had hoped to go under that time again in the final.",
-          "title": "Fry breaks Ryan's record at National Winter Championships"
+          "context": "The 36-year-old stepped away from Kilkenny in 2021 having won Liam MacCarthy twice – his second success in 2015 was as team captain – and his Ballyhale Shamrocks career has yielded even more silverware.",
+          "title": "Something in the water for All-Ireland-bound Ballyhale"
         },
         {
           "ga": "contae",
           "en": "county",
-          "context": "Louth midfielder Tommy Durnin has retired from inter-county football after 12 seasons, the county confirmed in a statement this evening.",
-          "title": "Louth stalwart Durnin retires from inter-county game"
+          "context": "The defender has amassed 11 county titles, eight Leinster titles and will be bidding for a sixth All-Ireland club title when they face Ballygunner in Croke Park next month.",
+          "title": "Something in the water for All-Ireland-bound Ballyhale"
         },
         {
           "ga": "idirnáisiúnta",
           "en": "international",
-          "context": "But Liverpool would triumph 2-1 as the Netherlands international nodded home his sixth goal in his last seven home appearances against Spurs.",
-          "title": "Gakpo Liverpool's Christmas star as Spurs' spirit broken"
+          "context": "The Japan international netted four minutes into time added on after the late sending-off of Angelo Stiller.",
+          "title": "European wrap: Birthday boy Mbappe fires brace for Real"
         },
         {
           "ga": "buaiteoir",
           "en": "winner",
-          "context": "Tipperary-born Loughnane created history when The Anthony Gover provided him with a 270th winner of the year and he is still adding to his tally.",
-          "title": "RTÉ Sport Young Sportsperson award nominees revealed"
+          "context": "Freiburg climbed to second in the Bundesliga after snatching a dramatic 2-1 victory over 10-man Stuttgart with a stoppage-time winner from Keisuke Goto.",
+          "title": "European wrap: Birthday boy Mbappe fires brace for Real"
         },
         {
           "ga": "scór",
@@ -387,20 +387,20 @@
         {
           "ga": "ceol",
           "en": "music",
-          "context": "I’m one of those very rare types that doesn’t listen to music.",
-          "title": "Something for the Weekend: Jessica Scott-Whyte's cultural picks"
-        },
-        {
-          "ga": "fás",
-          "en": "growth",
-          "context": "The increase in visitor numbers \"can be attributed to steady growth in the year by tour operators, ad hoc & school groups and the GB market,\" the directors say.",
-          "title": "Titanic Belfast delivers £5.36m profit as revenues rise"
+          "context": "While audiences from across the world can still watch amazing performances from St James' Church (including a viral collaboration between Madra Salach and The Waterboys), punters on the ground were treated to some of the best in upcoming music, both from Ireland and abroad.",
+          "title": "Missed Other Voices? Five rising acts you need to see in 2027"
         },
         {
           "ga": "margadh",
           "en": "market",
-          "context": "The increase in visitor numbers \"can be attributed to steady growth in the year by tour operators, ad hoc & school groups and the GB market,\" the directors say.",
-          "title": "Titanic Belfast delivers £5.36m profit as revenues rise"
+          "context": "\"American consumers have been the major growth driver for the luxury industry in 2026, a stock market adjustment would move them to the back foot.\"",
+          "title": "European luxury stocks shed €350 billion in bruising 2026"
+        },
+        {
+          "ga": "fás",
+          "en": "growth",
+          "context": "Europe's biggest luxury stocks have lost a combined €350 billion in market value this year, as hopes of a sector rebound fade and weakness in the biggest potential growth market China has persisted.",
+          "title": "European luxury stocks shed €350 billion in bruising 2026"
         },
         {
           "ga": "comhlacht",
@@ -411,8 +411,8 @@
         {
           "ga": "billiún",
           "en": "billion",
-          "context": "He said that while fare hikes of 10% would fully offset an estimated €1 billion increase next year in Ryanair's oil bill at current jet fuel prices, the airline did not know if they would go up by that much.",
-          "title": "Ryanair seeing high single-digit percentage fare rises"
+          "context": "Altria and Japan Tobacco said today they had submitted a fourth, higher joint takeover bid of up to £29.87 billion to Imperial Brands after the British tobacco group had rejected their previous proposals.",
+          "title": "Altria, Japan Tobacco submit 4th bid for Imperial Brands"
         },
         {
           "ga": "scannán",
@@ -423,8 +423,8 @@
         {
           "ga": "praghsanna",
           "en": "prices",
-          "context": "He said that while fare hikes of 10% would fully offset an estimated €1 billion increase next year in Ryanair's oil bill at current jet fuel prices, the airline did not know if they would go up by that much.",
-          "title": "Ryanair seeing high single-digit percentage fare rises"
+          "context": "Oil prices rose today as focus returned to attacks on Saudi oil and gas facilities by Yemen's Iran-aligned Houthis and a recent uptick in tanker attacks in the Middle East, raising concern about shipping disruptions.",
+          "title": "Oil up as Middle East attacks stoke supply uncertainty"
         },
         {
           "ga": "brabús",
@@ -435,14 +435,14 @@
         {
           "ga": "ealaín",
           "en": "art",
-          "context": "I found this ‘art of writing’ quite late; I was almost forced to.",
-          "title": "Muster the love - Dagogo Hart goes deep for First Fortnight"
+          "context": "Some of my most soulful experiences have been in the audience at gigs, in art galleries, in lecture halls as an English Literature student, and in nature (the universe's own art-making).",
+          "title": "First Fortnight: Niamh Bury on the subtle art of rock collecting"
         },
         {
           "ga": "scéal",
           "en": "story",
-          "context": "\"So, your mother is a story you need to tell, is it?\"",
-          "title": "Claire Keegan shares plans for new book"
+          "context": "Fresh from performing her sold-out tour The Devil's In The Dancehall in Halla na Feothanaí, Edwina Guckian represented the best of Irish storytelling culture, incorporating music and dance to tell the story of the worm that became the River Shannon.",
+          "title": "Missed Other Voices? Five rising acts you need to see in 2027"
         },
         {
           "ga": "méadú",
@@ -453,8 +453,8 @@
         {
           "ga": "féile",
           "en": "festival",
-          "context": "Ahead of their concert at the 2027 First Fortnight festival, Mark and Josh discuss MindTravels: Forward Echo, and how their unique combination of spoken word and improvised piano invites each individual to bring all of themselves forward.",
-          "title": "First Fortnight takes you on a mindful musical journey"
+          "context": "BABYRAT have been a live highlight on every festival lineup this year, and the \"outwork everyone\" attitude has paid off with a dedicated fanbase ready to dance at the drop of a hat.",
+          "title": "Missed Other Voices? Five rising acts you need to see in 2027"
         },
         {
           "ga": "costais",
@@ -481,28 +481,28 @@
           "title": "Kodaline salute fans as the curtain comes down"
         },
         {
+          "ga": "beagnach",
+          "en": "almost",
+          "context": "Rocks of every shape and colour cover almost every surface, alongside a number of letters she wrote over the years.",
+          "title": "First Fortnight: Niamh Bury on the subtle art of rock collecting"
+        },
+        {
           "ga": "léiríonn",
           "en": "show",
           "context": "Mary is Missing is an Oscar-qualified Irish short film that features an ensemble of Irish intellectually disabled performers, including award-winning Irish actor and theatre maker Mark Smith – known for his semi-autobiographical one-man stage show Making a Mark – as well as Derek McSweeney, Eoghan Ashe, Ella-Jane Moore, Jackie O’Hagan, John Egan, Keith Foley, Maurice Coll, Neil Coffey, Teresa Flood, Wesley Fairbrother, Lucy Smith and Conor Begley.",
           "title": "Mescal to produce film starring 13 intellectually disabled actors"
         },
         {
+          "ga": "cultúr",
+          "en": "culture",
+          "context": "Fresh from performing her sold-out tour The Devil's In The Dancehall in Halla na Feothanaí, Edwina Guckian represented the best of Irish storytelling culture, incorporating music and dance to tell the story of the worm that became the River Shannon.",
+          "title": "Missed Other Voices? Five rising acts you need to see in 2027"
+        },
+        {
           "ga": "banc",
           "en": "bank",
           "context": "The central bank maintained its policy guidance pledging to continue raising rates, and its assessment that financial conditions remain loose.",
           "title": "Bank of Japan raises interest rates to 31-year high"
-        },
-        {
-          "ga": "leabhair",
-          "en": "books",
-          "context": "Ok, so, for the young kiddies: A Monster’s Meal by Meritxell Martí, probably one of the most entertaining picture books I’ve ever come across.",
-          "title": "Something for the Weekend: Jessica Scott-Whyte's cultural picks"
-        },
-        {
-          "ga": "cultúr",
-          "en": "culture",
-          "context": "Yep, it is fair to say that I have no music culture whatsoever.",
-          "title": "Something for the Weekend: Jessica Scott-Whyte's cultural picks"
         }
       ]
     }

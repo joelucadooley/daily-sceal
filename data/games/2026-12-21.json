@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-12-21",
+  "from": "2026-12-20",
+  "source": "auto",
+  "title": "Lancaster hails 'west of Ireland defiance' after big win",
+  "link": "https://www.rte.ie/sport/rugby/2026/1219/1603521-lancaster-hails-west-of-ireland-defiance-after-big-win/",
+  "story": [
+    [
+      "The Connacht ",
+      0,
+      " and coaching staff have had ample time to stew on their home humbling at the hands of Leinster. The 50-5 defeat to Leinster came at the end of October, and some seven weeks later, their next outing at the Dexcom Stadium had a very different feel to it. In a thrilling URC encounter in the Galway ",
+      1,
+      " and rain, Stuart Lancaster's side ran in five tries to edge out Edinburgh 31-28, in a contest where the lead changed hands on a number of occasions in the second period. It was however a huge defensive effort in the end that sealed victory, holding out against 30 phases of Edinburgh ",
+      2,
+      " as replacement lock Darragh Murray claimed the all-important turnover. For Lancaster it was the manner of the performance that was most pleasing after some soul-searching following the Leinster hammering. \"We talk about defiance as one of our values, you know, coming from the ",
+      3,
+      " of Ireland and showing that to our supporters. Because we felt we let ourselves down against Leinster in our last home ",
+      4,
+      "."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "The Connacht ",
+      "after": " and coaching staff have had ample time to stew on their home …",
+      "irish": "imreoirí",
+      "english": "players",
+      "ga": "imreoirí",
+      "en": "players",
+      "options": [
+        "deontas",
+        "múinteoir",
+        "idirlíon",
+        "imreoirí"
+      ]
+    },
+    {
+      "before": "In a thrilling URC encounter in the Galway ",
+      "after": " and rain, Stuart Lancaster's side ran in five tries to edge out …",
+      "irish": "gaoth",
+      "english": "wind",
+      "ga": "gaoth",
+      "en": "wind",
+      "options": [
+        "baile",
+        "plean",
+        "smiot",
+        "gaoth"
+      ]
+    },
+    {
+      "before": "… the end that sealed victory, holding out against 30 phases of Edinburgh ",
+      "after": " as replacement lock Darragh Murray claimed the all-important turnover.",
+      "irish": "brú",
+      "english": "pressure",
+      "ga": "brú",
+      "en": "pressure",
+      "options": [
+        "ceo",
+        "brú",
+        "fear",
+        "sín"
+      ]
+    },
+    {
+      "before": "… about defiance as one of our values, you know, coming from the ",
+      "after": " of Ireland and showing that to our supporters.",
+      "irish": "iarthar",
+      "english": "west",
+      "ga": "iarthar",
+      "en": "west",
+      "options": [
+        "iarthar",
+        "margadh",
+        "cumainn",
+        "píolóta"
+      ]
+    },
+    {
+      "before": "… we felt we let ourselves down against Leinster in our last home ",
+      "after": ".",
+      "irish": "cluiche",
+      "english": "game",
+      "ga": "cluiche",
+      "en": "game",
+      "options": [
+        "cluiche",
+        "costais",
+        "méadair",
+        "iasacht"
+      ]
+    }
+  ]
+}
