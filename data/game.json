@@ -1,94 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-21",
-  "from": "2026-12-20",
-  "source": "auto",
-  "title": "Lancaster hails 'west of Ireland defiance' after big win",
-  "link": "https://www.rte.ie/sport/rugby/2026/1219/1603521-lancaster-hails-west-of-ireland-defiance-after-big-win/",
+  "date": "2026-12-22",
+  "from": "2026-12-21",
+  "source": "post",
+  "title": "Hundreds gathering at Newgrange for winter solstice",
+  "link": "https://www.rte.ie/news/leinster/2026/1221/1603582-newgrange-winter-solstice/",
   "story": [
     [
-      "The Connacht ",
+      "Hundreds gathering at Newgrange for winter solstice"
+    ],
+    [
+      "Hundreds of ",
       0,
-      " and coaching staff have had ample time to stew on their home humbling at the hands of Leinster. The 50-5 defeat to Leinster came at the end of October, and some seven weeks later, their next outing at the Dexcom Stadium had a very different feel to it. In a thrilling URC encounter in the Galway ",
+      " are gathering at the passage tomb at Newgrange in Co Meath to celebrate the winter solstice. The ancient passage ",
       1,
-      " and rain, Stuart Lancaster's side ran in five tries to edge out Edinburgh 31-28, in a contest where the lead changed hands on a number of occasions in the second period. It was however a huge defensive effort in the end that sealed victory, holding out against 30 phases of Edinburgh ",
+      " is aligned for the rising ",
       2,
-      " as replacement lock Darragh Murray claimed the all-important turnover. For Lancaster it was the manner of the performance that was most pleasing after some soul-searching following the Leinster hammering. \"We talk about defiance as one of our values, you know, coming from the ",
+      " to illuminate its inner chamber on the shortest day of the ",
       3,
-      " of Ireland and showing that to our supporters. Because we felt we let ourselves down against Leinster in our last home ",
+      ". However, it is a damp ",
       4,
-      "."
+      " in Newgrange with rain forecast to continue and the heavy cloud cover could obstruct the sun from entering the chamber."
     ]
   ],
   "questions": [
     {
-      "before": "The Connacht ",
-      "after": " and coaching staff have had ample time to stew on their home …",
-      "irish": "imreoirí",
-      "english": "players",
-      "ga": "imreoirí",
-      "en": "players",
+      "before": "Hundreds of ",
+      "after": " are gathering at the passage tomb at Newgrange in Co Meath to …",
+      "irish": "daoine",
+      "english": "people",
+      "ga": "daoine",
+      "en": "people",
       "options": [
-        "deontas",
-        "múinteoir",
-        "idirlíon",
-        "imreoirí"
+        "briste",
+        "daoine",
+        "sliabh",
+        "nuacht"
       ]
     },
     {
-      "before": "In a thrilling URC encounter in the Galway ",
-      "after": " and rain, Stuart Lancaster's side ran in five tries to edge out …",
-      "irish": "gaoth",
-      "english": "wind",
-      "ga": "gaoth",
-      "en": "wind",
+      "before": "The ancient passage ",
+      "after": " is aligned for the rising sun to illuminate its inner chamber on …",
+      "irish": "tuama",
+      "english": "tomb",
+      "ga": "tuama",
+      "en": "tomb",
       "options": [
+        "scoil",
+        "tithe",
+        "alcól",
+        "tuama"
+      ]
+    },
+    {
+      "before": "The ancient passage tomb is aligned for the rising ",
+      "after": " to illuminate its inner chamber on the shortest day of the year.",
+      "irish": "grian",
+      "english": "sun",
+      "ga": "grian",
+      "en": "sun",
+      "options": [
+        "brabús",
         "baile",
-        "plean",
-        "smiot",
-        "gaoth"
+        "grian",
+        "uisce"
       ]
     },
     {
-      "before": "… the end that sealed victory, holding out against 30 phases of Edinburgh ",
-      "after": " as replacement lock Darragh Murray claimed the all-important turnover.",
-      "irish": "brú",
-      "english": "pressure",
-      "ga": "brú",
-      "en": "pressure",
-      "options": [
-        "ceo",
-        "brú",
-        "fear",
-        "sín"
-      ]
-    },
-    {
-      "before": "… about defiance as one of our values, you know, coming from the ",
-      "after": " of Ireland and showing that to our supporters.",
-      "irish": "iarthar",
-      "english": "west",
-      "ga": "iarthar",
-      "en": "west",
-      "options": [
-        "iarthar",
-        "margadh",
-        "cumainn",
-        "píolóta"
-      ]
-    },
-    {
-      "before": "… we felt we let ourselves down against Leinster in our last home ",
+      "before": "… sun to illuminate its inner chamber on the shortest day of the ",
       "after": ".",
-      "irish": "cluiche",
-      "english": "game",
-      "ga": "cluiche",
-      "en": "game",
+      "irish": "bliain",
+      "english": "year",
+      "ga": "bliain",
+      "en": "year",
       "options": [
-        "cluiche",
-        "costais",
-        "méadair",
-        "iasacht"
+        "capall",
+        "siopa",
+        "Béarla",
+        "bliain"
+      ]
+    },
+    {
+      "before": "However, it is a damp ",
+      "after": " in Newgrange with rain forecast to continue and the heavy cloud cover …",
+      "irish": "maidin",
+      "english": "morning",
+      "ga": "maidin",
+      "en": "morning",
+      "options": [
+        "maidin",
+        "díbirt",
+        "soilse",
+        "sagart"
       ]
     }
   ]
