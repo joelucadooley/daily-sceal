@@ -1,11 +1,17 @@
 {
-  "generated": "2026-12-21T08:38:06.679Z",
-  "days": 204,
+  "generated": "2026-12-22T08:38:21.047Z",
+  "days": 205,
   "decks": [
     {
       "id": "eire",
       "label": "Éire",
       "words": [
+        {
+          "ga": "oibrithe",
+          "en": "workers",
+          "context": "Ministers from the multi-party executive are all arguing for more funding from the UK treasury in order to agree a package that meets a yet-to-be-paid uplift for public sector workers - a move that will cost in the region of £500 million (€597m) this financial year.",
+          "title": "Sinn Féin's O'Dowd preparing NI budget paper after talks"
+        },
         {
           "ga": "ospidéal",
           "en": "hospital",
@@ -19,16 +25,10 @@
           "title": "Universities warn of €24m hit as student-visa refusal rates rise"
         },
         {
-          "ga": "oibrithe",
-          "en": "workers",
-          "context": "Speaking on the programme, Adrian Cummins, Chief Executive Officer of the Restaurants Association of Ireland, said the proposed changes are going to have a \"big impact\" on the industry in which 40% of staff are international workers from outside the EU.",
-          "title": "Key labour sectors criticise citizenship changes"
-        },
-        {
           "ga": "reachtaíocht",
           "en": "legislation",
-          "context": "The Council of State is to meet next week to consider whether legislation that would remove the Triple Lock is constitutional.",
-          "title": "Council of State to examine bill to remove Triple Lock"
+          "context": "The Council of State will today meet to consider legislation to remove the Triple Lock and advise President Catherine Connolly on whether it is constitutional.",
+          "title": "Council of State to advise on bill to remove Triple Lock"
         },
         {
           "ga": "aire",
@@ -99,8 +99,8 @@
         {
           "ga": "urlabhraí",
           "en": "spokesperson",
-          "context": "A spokesperson for the group said the crisis had \"effectively frozen parts of the property market, leaving families financially trapped through no fault of their own\".",
-          "title": "Banks, insurers urged to help defective block homeowners"
+          "context": "A Northern Ireland Office spokesperson suggested they are \"not there yet\" in terms of a deal, adding: \"Nothing is agreed until everything is agreed.\"",
+          "title": "Sinn Féin's O'Dowd preparing NI budget paper after talks"
         },
         {
           "ga": "iarratas",
@@ -115,16 +115,16 @@
           "title": "Naughton unveils new Senior Cycle redevelopment measures"
         },
         {
+          "ga": "teaghlaigh",
+          "en": "families",
+          "context": "\"These are often people who have been living and working in Ireland for years, paying taxes, raising families and contributing to their communities.",
+          "title": "Immigration registration and renewal queries double - ICI"
+        },
+        {
           "ga": "díospóireacht",
           "en": "debate",
           "context": "Opposition senators criticised the move and accused the Government of curtailing debate on the Triple Lock.",
           "title": "Council of State to examine bill to remove Triple Lock"
-        },
-        {
-          "ga": "práinneach",
-          "en": "urgent",
-          "context": "The Independent Living Movement of Ireland (ILMI) has called for an urgent amendment to road traffic legislation, warning that new driver number rules are infringing on the human rights of disabled people.",
-          "title": "Disability group calls for change to motor insurance law"
         }
       ]
     },
@@ -135,20 +135,26 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "Because we felt we let ourselves down against Leinster in our last home game.",
-          "title": "Lancaster hails 'west of Ireland defiance' after big win"
+          "context": "Edinburgh scored early in the second half to take the lead for the first time in the game.",
+          "title": "Connacht finding their form at just the right time"
         },
         {
           "ga": "bua",
           "en": "victory",
-          "context": "The 22-year-old backed her superb success against James Wade with a 3-2 second-round victory against German Gabriel Clemens to match Sherrock's 2020 achievement.",
-          "title": "Greaves sends Alexandra Palace wild with stunning win"
+          "context": "The 17-year-old, dubbed the next Luke Littler, nailed double 20 for a 13-dart leg in the final set tie-breaker to edge out Hunt – before greeting his victory with a mighty roar at Alexandra Palace.",
+          "title": "Teenage star Self battles back to reach the third round"
         },
         {
           "ga": "imreoirí",
           "en": "players",
-          "context": "Ballygunner manager Jason Ryan hailed the \"phenomenal\" determination of his players after they battled past Loughrea to reach another All-Ireland club SHC final.",
-          "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
+          "context": "When Alysson too saw red shortly afterwards for a clumsy foul, Villa looked to be rocking but a protracted VAR check saw the decision reversed and, restored to 10 players, Villa were comfortable.",
+          "title": "Villa survive red card drama to take victory from Chelsea"
+        },
+        {
+          "ga": "foireann",
+          "en": "team",
+          "context": "Connacht are a team finding some rhythm at this stage of the season.",
+          "title": "Connacht finding their form at just the right time"
         },
         {
           "ga": "cluiche ceannais",
@@ -157,22 +163,16 @@
           "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
         },
         {
-          "ga": "foireann",
-          "en": "team",
-          "context": "The 36-year-old stepped away from Kilkenny in 2021 having won Liam MacCarthy twice – his second success in 2015 was as team captain – and his Ballyhale Shamrocks career has yielded even more silverware.",
-          "title": "Something in the water for All-Ireland-bound Ballyhale"
-        },
-        {
           "ga": "cumann",
           "en": "club",
-          "context": "Joey Holden has no shortage of All-Ireland medals with club and county, and is just 60 minutes away from adding to his impressive haul.",
-          "title": "Something in the water for All-Ireland-bound Ballyhale"
+          "context": "It is now eight goals for the 20-year-old in his first full campaign since moving from his home country, his performance emphasising the wisdom in Villa cashing in on £117million Morgan Rogers, who was again poor against his former club.",
+          "title": "Villa survive red card drama to take victory from Chelsea"
         },
         {
           "ga": "bainisteoir",
           "en": "manager",
-          "context": "Ballygunner manager Jason Ryan hailed the \"phenomenal\" determination of his players after they battled past Loughrea to reach another All-Ireland club SHC final.",
-          "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
+          "context": "Munster's general manager Ian Costello was pleased to have brought in cover for this side.",
+          "title": "Munster sign out-half Thompson on a short-term deal"
         },
         {
           "ga": "cúl",
@@ -189,14 +189,14 @@
         {
           "ga": "peil",
           "en": "football",
-          "context": "Louth midfielder Tommy Durnin has retired from inter-county football after 12 seasons, the county confirmed in a statement this evening.",
-          "title": "Louth stalwart Durnin retires from inter-county game"
+          "context": "Gaelic Games (Gaelic football, ladies Gaelic football, hurling and camogie) takes second place on a combined 19%, followed by rugby (men's, women’s and 7s) on 12%.",
+          "title": "Women's World Cup the most highly-anticipated 2027 event"
         },
         {
           "ga": "sraith",
           "en": "league",
-          "context": "Brian Gleeson got the only try of the game with JJ Hanrahan kicking the remaining five points as Clayton McMillan's men moved marginally up the league table.",
-          "title": "Munster overcome Scarlets and monsoon conditions in Cork"
+          "context": "Their two home games against both Shamrock Rovers and St Patrick's Athletic will be moved to the recently renovated 20,600 capacity ground, suggesting that both Rovers and Pat's have already played their last league games at Dalymount Park, barring any further delays.",
+          "title": "Five LOI Dublin derbies confirmed for RDS in 2027"
         },
         {
           "ga": "captaen",
@@ -207,8 +207,8 @@
         {
           "ga": "gortú",
           "en": "injury",
-          "context": "Only Pauric Mahony's free deep into injury time denied Loughrea victory in normal time, with Ballygunner eventually swinging it by a point after extra-time to set up a final showdown with Ballyhale Shamrocks on 17 January.",
-          "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
+          "context": "Munster have moved to address their injury issues at out-half by signing Ross Thompson from Edinburgh on a short-term loan deal.",
+          "title": "Munster sign out-half Thompson on a short-term deal"
         },
         {
           "ga": "craobh",
@@ -219,14 +219,14 @@
         {
           "ga": "feachtas",
           "en": "campaign",
-          "context": "This block of games between the November internationals and the Six Nations usually defines a campaign, and while Connacht defied that last season with eight wins from nine in the second half of the URC, repeating that run would be nigh on impossible, and not advised.",
-          "title": "Connacht all in on Edinburgh clash ahead of daunting run"
+          "context": "It is now eight goals for the 20-year-old in his first full campaign since moving from his home country, his performance emphasising the wisdom in Villa cashing in on £117million Morgan Rogers, who was again poor against his former club.",
+          "title": "Villa survive red card drama to take victory from Chelsea"
         },
         {
           "ga": "bhuaigh",
           "en": "won",
-          "context": "The 36-year-old stepped away from Kilkenny in 2021 having won Liam MacCarthy twice – his second success in 2015 was as team captain – and his Ballyhale Shamrocks career has yielded even more silverware.",
-          "title": "Something in the water for All-Ireland-bound Ballyhale"
+          "context": "Only Littler has won a World Championship game at a younger age and 'The Archer', who dispatched Cristo Reyes 3-1 on his tournament debut six days ago, admits he is riding the crest of a wave.",
+          "title": "Teenage star Self battles back to reach the third round"
         },
         {
           "ga": "contae",
@@ -249,8 +249,8 @@
         {
           "ga": "scór",
           "en": "score",
-          "context": "Leinster went in at the break with a five point advantage but a 10 minute period just after half-time saw Sale score three tries and set a commanding lead that Leinster will unable to break down.",
-          "title": "Henshaw: Losses 'sting harder' later in career"
+          "context": "They’d score plenty of points but would concede many more and they would lose games that they could well have won.",
+          "title": "Connacht finding their form at just the right time"
         }
       ]
     },
@@ -261,8 +261,8 @@
         {
           "ga": "toghchán",
           "en": "election",
-          "context": "However, because of his defeat in the Spanish election, Pedro Sánchez said he could not negotiate the budget as a caretaker prime minister.",
-          "title": "Taoiseach draws a close to Ireland's presidency of the EU"
+          "context": "Mr Eisenkot, who ⁠took office this month after ousting Benjamin Netanyahu following an October election, is the first Israeli prime minister Mr Trump has worked with other than Netanyahu.",
+          "title": "Iran, Gaza on agenda as Eisenkot to meet Trump in Florida"
         },
         {
           "ga": "parlaimint",
@@ -289,6 +289,12 @@
           "title": "UK police charge man with spying for Iran"
         },
         {
+          "ga": "aire",
+          "en": "minister",
+          "context": "US President Donald Trump will host Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate today for their first face-to-face encounter, a meeting that could shape how the two allies address conflicts involving Iran, Gaza, Syria and Lebanon.",
+          "title": "Iran, Gaza on agenda as Eisenkot to meet Trump in Florida"
+        },
+        {
           "ga": "reifreann",
           "en": "referendum",
           "context": "British Prime Minister Andy Burnham came under criticism in August when he told the media in Belfast that a referendum on a United Ireland was \"off the table\".",
@@ -299,12 +305,6 @@
           "en": "peace",
           "context": "\"When we speak on any level about (peace) negotiations or about how to do or how to stop or who didn't stop, or who can mediate.",
           "title": "Russia aiming to 'destroy financial markets' - Zelensky"
-        },
-        {
-          "ga": "aire",
-          "en": "minister",
-          "context": "In that document, the prime minister advocated replacing the House of Lords with an upper chamber called the Senate of the Nations and Regions.",
-          "title": "UK PM in dispute with King Charles over abolishing Lords"
         },
         {
           "ga": "breitheamh",
@@ -325,16 +325,16 @@
           "title": "UK firms explore 'pre-nups' amid unfair dismissal reforms"
         },
         {
-          "ga": "dlí",
-          "en": "law",
-          "context": "The bloc's foreign ministers had been expected on Monday to lift sanctions on Ms Rodriguez, imposed in 2018 over actions that the EU said \"undermined democracy and the rule of law in Venezuela\".",
-          "title": "Spain calls on EU to postpone lift on Venezuela sanctions"
-        },
-        {
           "ga": "ballstáit",
           "en": "member states",
           "context": "Ireland has been blocked from securing an additional €43 million in fish quotas for 2027, after a number of EU member states opposed the \"Hague Preferences\" during annual negotiations in Brussels.",
           "title": "Minister accuses EU partners of 'betrayal' on fish quotas"
+        },
+        {
+          "ga": "dlí",
+          "en": "law",
+          "context": "The bloc's foreign ministers had been expected on Monday to lift sanctions on Ms Rodriguez, imposed in 2018 over actions that the EU said \"undermined democracy and the rule of law in Venezuela\".",
+          "title": "Spain calls on EU to postpone lift on Venezuela sanctions"
         },
         {
           "ga": "tonn teasa",
@@ -343,16 +343,16 @@
           "title": "Bordeaux braced for heatwave as wildfire battle continues"
         },
         {
-          "ga": "inimirce",
-          "en": "immigration",
-          "context": "Mr Trump compared Mr Miller, an immigration hardliner, favourably to Vice President JD Vance and Secretary of State Marco Rubio, who stood behind them on the podium.",
-          "title": "Trump proposes Miller as a presidential candidate in 2028"
-        },
-        {
           "ga": "ceadúnas",
           "en": "licence",
           "context": "Currently the licence fee only applies to households using the BBC's ‌iPlayer streaming ⁠platform and watching or recording live television on any channel or service, including those of commercial rivals.",
           "title": "UK to replace TV licence fee with levy on all households"
+        },
+        {
+          "ga": "inimirce",
+          "en": "immigration",
+          "context": "Mr Trump compared Mr Miller, an immigration hardliner, favourably to Vice President JD Vance and Secretary of State Marco Rubio, who stood behind them on the podium.",
+          "title": "Trump proposes Miller as a presidential candidate in 2028"
         },
         {
           "ga": "bhris",
@@ -391,28 +391,28 @@
           "title": "Missed Other Voices? Five rising acts you need to see in 2027"
         },
         {
-          "ga": "margadh",
-          "en": "market",
-          "context": "\"American consumers have been the major growth driver for the luxury industry in 2026, a stock market adjustment would move them to the back foot.\"",
-          "title": "European luxury stocks shed €350 billion in bruising 2026"
-        },
-        {
           "ga": "fás",
           "en": "growth",
-          "context": "Europe's biggest luxury stocks have lost a combined €350 billion in market value this year, as hopes of a sector rebound fade and weakness in the biggest potential growth market China has persisted.",
-          "title": "European luxury stocks shed €350 billion in bruising 2026"
+          "context": "Demand for electrified vehicles drove growth in Europe's car market in November, offsetting a sharp decline in petrol and diesel car sales, data from the European Automobile Manufacturers' Association (ACEA) showed today.",
+          "title": "Chinese car makers gaining market share in Europe"
+        },
+        {
+          "ga": "margadh",
+          "en": "market",
+          "context": "Demand for electrified vehicles drove growth in Europe's car market in November, offsetting a sharp decline in petrol and diesel car sales, data from the European Automobile Manufacturers' Association (ACEA) showed today.",
+          "title": "Chinese car makers gaining market share in Europe"
         },
         {
           "ga": "comhlacht",
           "en": "company",
-          "context": "Nike has missed Wall Street estimates for second-quarter revenue and posted its steepest China sales slump since the company began breaking out results for the region, underscoring the challenges facing CEO Elliott Hill's turnaround efforts.",
-          "title": "Nike misses sales estimates amid record China slump"
+          "context": "Porsche, after all, was a company built on low-slung sports cars and motorsport pedigree, not two-tonne family SUVs.",
+          "title": "Review: Can Porsche's new Cayenne repeat the original's success?"
         },
         {
           "ga": "billiún",
           "en": "billion",
-          "context": "Altria and Japan Tobacco said today they had submitted a fourth, higher joint takeover bid of up to £29.87 billion to Imperial Brands after the British tobacco group had rejected their previous proposals.",
-          "title": "Altria, Japan Tobacco submit 4th bid for Imperial Brands"
+          "context": "The revised offer valued Imperial at £29.87 billion.",
+          "title": "Imperial Brands rejects sweetened $38bn takeover bid"
         },
         {
           "ga": "scannán",
@@ -457,34 +457,28 @@
           "title": "Missed Other Voices? Five rising acts you need to see in 2027"
         },
         {
+          "ga": "gnó",
+          "en": "business",
+          "context": "However, some recent data - including official inflation figures and a business survey - have suggested a slowdown at the end of the year and last week the Bank of England kept interest rates on hold.",
+          "title": "UK economic growth revised down in third quarter"
+        },
+        {
           "ga": "costais",
           "en": "costs",
           "context": "Mr O'Leary said pricing has improved because all airlines, including Ryanair, cut winter capacity due to a jump in fuel costs and that fare increases would continue into next year.",
           "title": "Ryanair seeing high single-digit percentage fare rises"
         },
         {
-          "ga": "gnó",
-          "en": "business",
-          "context": "New accounts filed by Titanic Belfast Ltd with Companies House in the UK show that profits at the business increased as revenues rose by 9.5% from £22.7m to £24.86m in the 12 months to the end of March this year.",
-          "title": "Titanic Belfast delivers £5.36m profit as revenues rise"
+          "ga": "le chéile",
+          "en": "together",
+          "context": "Battery-electric, plug-in hybrid and hybrid car registrations climbed 52.9%, 16.6% and 1.9%, respectively, together accounting for about 77% of all new vehicles.",
+          "title": "Chinese car makers gaining market share in Europe"
         },
         {
           "ga": "bia",
           "en": "food",
           "context": "Patrick Hanlon and Russell Alford are freelance food and travel writers who write at gastrogays.com and can be found on social media as @gastrogays As many of us can attest, cheese is life.",
           "title": "Say Cheese: Ireland's destination cheese counters"
-        },
-        {
-          "ga": "le chéile",
-          "en": "together",
-          "context": "Steve Garrigan, Mark Prendergast, Vinny May, and Jason Boland announced in October 2025 that they were splitting up after more than a decade together.",
-          "title": "Kodaline salute fans as the curtain comes down"
-        },
-        {
-          "ga": "beagnach",
-          "en": "almost",
-          "context": "Rocks of every shape and colour cover almost every surface, alongside a number of letters she wrote over the years.",
-          "title": "First Fortnight: Niamh Bury on the subtle art of rock collecting"
         },
         {
           "ga": "léiríonn",
@@ -503,6 +497,12 @@
           "en": "bank",
           "context": "The central bank maintained its policy guidance pledging to continue raising rates, and its assessment that financial conditions remain loose.",
           "title": "Bank of Japan raises interest rates to 31-year high"
+        },
+        {
+          "ga": "leabhair",
+          "en": "books",
+          "context": "Ok, so, for the young kiddies: A Monster’s Meal by Meritxell Martí, probably one of the most entertaining picture books I’ve ever come across.",
+          "title": "Something for the Weekend: Jessica Scott-Whyte's cultural picks"
         }
       ]
     }

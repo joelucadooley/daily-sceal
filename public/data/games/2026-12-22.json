@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-12-22",
+  "from": "2026-12-21",
+  "source": "post",
+  "title": "Hundreds gathering at Newgrange for winter solstice",
+  "link": "https://www.rte.ie/news/leinster/2026/1221/1603582-newgrange-winter-solstice/",
+  "story": [
+    [
+      "Hundreds gathering at Newgrange for winter solstice"
+    ],
+    [
+      "Hundreds of ",
+      0,
+      " are gathering at the passage tomb at Newgrange in Co Meath to celebrate the winter solstice. The ancient passage ",
+      1,
+      " is aligned for the rising ",
+      2,
+      " to illuminate its inner chamber on the shortest day of the ",
+      3,
+      ". However, it is a damp ",
+      4,
+      " in Newgrange with rain forecast to continue and the heavy cloud cover could obstruct the sun from entering the chamber."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Hundreds of ",
+      "after": " are gathering at the passage tomb at Newgrange in Co Meath to …",
+      "irish": "daoine",
+      "english": "people",
+      "ga": "daoine",
+      "en": "people",
+      "options": [
+        "briste",
+        "daoine",
+        "sliabh",
+        "nuacht"
+      ]
+    },
+    {
+      "before": "The ancient passage ",
+      "after": " is aligned for the rising sun to illuminate its inner chamber on …",
+      "irish": "tuama",
+      "english": "tomb",
+      "ga": "tuama",
+      "en": "tomb",
+      "options": [
+        "scoil",
+        "tithe",
+        "alcól",
+        "tuama"
+      ]
+    },
+    {
+      "before": "The ancient passage tomb is aligned for the rising ",
+      "after": " to illuminate its inner chamber on the shortest day of the year.",
+      "irish": "grian",
+      "english": "sun",
+      "ga": "grian",
+      "en": "sun",
+      "options": [
+        "brabús",
+        "baile",
+        "grian",
+        "uisce"
+      ]
+    },
+    {
+      "before": "… sun to illuminate its inner chamber on the shortest day of the ",
+      "after": ".",
+      "irish": "bliain",
+      "english": "year",
+      "ga": "bliain",
+      "en": "year",
+      "options": [
+        "capall",
+        "siopa",
+        "Béarla",
+        "bliain"
+      ]
+    },
+    {
+      "before": "However, it is a damp ",
+      "after": " in Newgrange with rain forecast to continue and the heavy cloud cover …",
+      "irish": "maidin",
+      "english": "morning",
+      "ga": "maidin",
+      "en": "morning",
+      "options": [
+        "maidin",
+        "díbirt",
+        "soilse",
+        "sagart"
+      ]
+    }
+  ]
+}
