@@ -1,97 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-22",
-  "from": "2026-12-21",
+  "date": "2026-12-23",
+  "from": "2026-12-22",
   "source": "post",
-  "title": "Hundreds gathering at Newgrange for winter solstice",
-  "link": "https://www.rte.ie/news/leinster/2026/1221/1603582-newgrange-winter-solstice/",
+  "title": "Cyclist 'heartbroken' after medals stolen from car in UK",
+  "link": "https://www.rte.ie/news/ireland/2026/1222/1603739-cyclist-alice-sharpe-medals/",
   "story": [
     [
-      "Hundreds gathering at Newgrange for winter solstice"
+      "Cyclist '",
+      0,
+      "' after ",
+      1,
+      " stolen from car in UK"
     ],
     [
-      "Hundreds of ",
-      0,
-      " are gathering at the passage tomb at Newgrange in Co Meath to celebrate the winter solstice. The ancient passage ",
-      1,
-      " is aligned for the rising ",
+      "Cyclist Alice Sharpe, who represented Ireland at the Paris Olympics, has said that she is \"heartbroken\" after medals were stolen from her car in England. In a post on social ",
       2,
-      " to illuminate its inner chamber on the shortest day of the ",
+      ", she said that two silver world championship medals, two European medals and several World Cup medals were taken. The 32-year-old has appealed for ",
       3,
-      ". However, it is a damp ",
+      " in getting her medals back after thieves broke into her car in Cambridge between 5.50pm and 7.10pm yesterday. \"Please can everyone share this and help me find my medals! I worked incredibly hard to achieve these medals and I am heartbroken ",
       4,
-      " in Newgrange with rain forecast to continue and the heavy cloud cover could obstruct the sun from entering the chamber."
+      " would steal them from me,\" she wrote."
     ]
   ],
   "questions": [
     {
-      "before": "Hundreds of ",
-      "after": " are gathering at the passage tomb at Newgrange in Co Meath to …",
-      "irish": "daoine",
-      "english": "people",
-      "ga": "daoine",
-      "en": "people",
+      "before": "Cyclist '",
+      "after": "' after medals stolen from car in UK",
+      "irish": "croíbhriste",
+      "english": "heartbroken",
+      "ga": "croíbhriste",
+      "en": "heartbroken",
       "options": [
-        "briste",
-        "daoine",
-        "sliabh",
-        "nuacht"
+        "saoránacht",
+        "taispeántas",
+        "croíbhriste",
+        "tuarascáil"
       ]
     },
     {
-      "before": "The ancient passage ",
-      "after": " is aligned for the rising sun to illuminate its inner chamber on …",
-      "irish": "tuama",
-      "english": "tomb",
-      "ga": "tuama",
-      "en": "tomb",
+      "before": "Cyclist 'heartbroken' after ",
+      "after": " stolen from car in UK",
+      "irish": "boinn",
+      "english": "medals",
+      "ga": "boinn",
+      "en": "medals",
       "options": [
-        "scoil",
-        "tithe",
-        "alcól",
-        "tuama"
+        "sheol",
+        "cultúr",
+        "cumas",
+        "boinn"
       ]
     },
     {
-      "before": "The ancient passage tomb is aligned for the rising ",
-      "after": " to illuminate its inner chamber on the shortest day of the year.",
-      "irish": "grian",
-      "english": "sun",
-      "ga": "grian",
-      "en": "sun",
+      "before": "In a post on social ",
+      "after": ", she said that two silver world championship medals, two European medals …",
+      "irish": "meáin",
+      "english": "media",
+      "ga": "meáin",
+      "en": "media",
       "options": [
-        "brabús",
-        "baile",
-        "grian",
-        "uisce"
-      ]
-    },
-    {
-      "before": "… sun to illuminate its inner chamber on the shortest day of the ",
-      "after": ".",
-      "irish": "bliain",
-      "english": "year",
-      "ga": "bliain",
-      "en": "year",
-      "options": [
-        "capall",
-        "siopa",
-        "Béarla",
-        "bliain"
-      ]
-    },
-    {
-      "before": "However, it is a damp ",
-      "after": " in Newgrange with rain forecast to continue and the heavy cloud cover …",
-      "irish": "maidin",
-      "english": "morning",
-      "ga": "maidin",
-      "en": "morning",
-      "options": [
-        "maidin",
-        "díbirt",
-        "soilse",
+        "tógáil",
+        "meáin",
+        "sheol",
         "sagart"
+      ]
+    },
+    {
+      "before": "The 32-year-old has appealed for ",
+      "after": " in getting her medals back after thieves broke into her car in …",
+      "irish": "cabhair",
+      "english": "help",
+      "ga": "cabhair",
+      "en": "help",
+      "options": [
+        "cabhair",
+        "eaglais",
+        "trasnán",
+        "síneadh"
+      ]
+    },
+    {
+      "before": "I worked incredibly hard to achieve these medals and I am heartbroken ",
+      "after": " would steal them from me,\" she wrote.",
+      "irish": "duine éigin",
+      "english": "someone",
+      "ga": "duine éigin",
+      "en": "someone",
+      "options": [
+        "gach maidin",
+        "taighde nua",
+        "mac léinn",
+        "duine éigin"
       ]
     }
   ]
