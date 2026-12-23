@@ -22,9 +22,8 @@ concurrency:
 jobs:
   add:
     runs-on: ubuntu-latest
-    # One story is a page read and three levels of MyMemory calls: a few
-    # minutes at most.
-    timeout-minutes: 30
+    # One story is one page read: a minute or two at most.
+    timeout-minutes: 15
     permissions:
       contents: write
       actions: write

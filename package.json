@@ -14,7 +14,6 @@
     "cases": "node scripts/test/cases.mjs",
     "replay": "node scripts/test/replay.mjs",
     "categories": "node scripts/test/categories.mjs",
-    "report": "node scripts/test/report.mjs",
     "sections": "node scripts/test/sections.mjs"
   },
   "dependencies": {

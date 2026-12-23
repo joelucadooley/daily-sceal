@@ -633,6 +633,6 @@ await test("the morning run saves the sharpened label", async () => {
   } finally { console.log = log; console.warn = warn; }
 });
 
-assert(net.calls === 0, "MyMemory was called");
+assert(!net.blocked.length, `network calls attempted: ${net.blocked.join(", ")}`);
 console.log(`${passed} passed, ${failed} failed`);
 if (failed) process.exit(1);

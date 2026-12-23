@@ -17,7 +17,7 @@ Each morning at 08:30 Irish time, a GitHub Action automatically:
 
 1. Fetches the top stories from RTÉ News
 2. Scrapes the full article text from each story page
-3. Translates words into Irish at the preset levels, checking a curated dictionary of verified translations first and falling back to the free [MyMemory](https://mymemory.translated.net/) translation API
+3. Swaps words for Irish at the preset levels, from the word lists in `scripts/`. A word on none of the lists stays in English
 4. Saves everything as a static `today.json` file
 5. Deploys the updated site to GitHub Pages
 
@@ -41,7 +41,7 @@ Every user gets the same pre-generated content. No AI calls per user, no ongoing
 | Advanced | 75% | Near-fluent |
 | As Gaeilge | 100% | Full Irish (in development) |
 
-The four active levels combine a growing, hand-verified dictionary of common news vocabulary with free machine translation for everything else. Corrections are curated over time in `scripts/overrides.json`, so translation quality steadily improves. Full, accurate Irish at the **As Gaeilge** level requires specialist linguistic resources and is the next goal for the project; in the app it is shown as a locked preview.
+Every Irish word comes from the lists in `scripts/`, and corrections go in `scripts/overrides.json`, which always wins. Full, accurate Irish at the **As Gaeilge** level requires specialist linguistic resources and is the next goal for the project; in the app it is shown as a locked preview.
 
 ## The method
 
@@ -68,7 +68,6 @@ The reading view can generate a 1080×1080 share card for any story at the chose
 - [React](https://react.dev/) and [Vite](https://vitejs.dev/)
 - [GitHub Actions](https://github.com/features/actions) for daily generation
 - [GitHub Pages](https://pages.github.com/) for hosting
-- [MyMemory](https://mymemory.translated.net/) for Irish translation
 - [GoatCounter](https://www.goatcounter.com/) for privacy-friendly analytics
 - News sourced from [RTÉ News](https://www.rte.ie/news/)
 
@@ -82,8 +81,9 @@ daily-sceal/
 ├── scripts/
 │   ├── generate.js      # Daily story generation script
 │   ├── add-story.js     # Adds one RTÉ link to today's stories (Add a story workflow)
-│   ├── overrides.json   # Curated english -> Irish dictionary, checked before MyMemory
-│   └── extra-words.json # Translator-agreed extra words; overrides win, never in focail.json
+│   ├── overrides.json   # Curated english -> Irish dictionary, always first
+│   ├── extra-words.json # Extra words; overrides win, never in focail.json
+│   └── checked-words.json # Everyday news words, by how each is used in a sentence; after both
 ├── public/
 │   ├── og-image.png     # Social preview image
 │   └── data/

@@ -2034,7 +2034,6 @@ function ExportView({ stories }) {
   const [bothCopied, setBothCopied] = useState(false);
   const [pasteOk, setPasteOk] = useState(false);
   const [coverHeadline, setCoverHeadline] = useState("");
-  const [coverBusy, setCoverBusy] = useState(false);
   const [hook, setHook] = useState("");
   const [cards, setCards] = useState([]);
   const [copiedCard, setCopiedCard] = useState(null);
@@ -2346,30 +2345,23 @@ function ExportView({ stories }) {
     });
   }
 
-  async function translateOne(word, from, to) {
-    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(word)}&langpair=${from}|${to}&de=joelucadooley@gmail.com`;
-    try {
-      const res = await fetch(url);
-      const data = await res.json();
-      if (data.responseStatus === 200) {
-        return data.responseData.translatedText.trim().replace(/^[.,;:!?]+|[.,;:!?]+$/g, "").trim();
-      }
-    } catch {}
-    return "";
-  }
-
-  async function translateWords() {
+  // The other half of each typed word, from the site's own lists: the
+  // hand-checked words and places, then the words in this week's stories. A
+  // word on none of them gets a "?" to type over (a "?" never reaches a slide).
+  async function lookUpWords() {
     setTranslating(true);
-    const pairs = [];
-    for (const line of enText.split("\n").map(s => s.trim()).filter(Boolean)) {
-      const irish = await translateOne(line, "en", "ga");
-      pairs.push({ english: line.toLowerCase(), irish: (irish || "?").toLowerCase() });
-    }
-    for (const line of gaText.split("\n").map(s => s.trim()).filter(Boolean)) {
-      const english = await translateOne(line, "ga", "en");
-      pairs.push({ irish: line.toLowerCase(), english: (english || "?").toLowerCase() });
-    }
-    setWordPairs(pairs);
+    const base = import.meta.env.BASE_URL;
+    let known = [];
+    try {
+      const r = await fetch(`${base}data/focail.json`, { cache: "no-cache", signal: timeoutSignal(5000) });
+      if (r.ok) { const f = await r.json(); known = [...f.words, ...f.places]; }
+    } catch {}
+    known.push(...(await scanArchiveWords(7, new Set(), base)).map(w => ({ ga: w.irish, en: w.english })));
+    const lines = text => text.split("\n").map(s => s.trim().toLowerCase()).filter(Boolean);
+    setWordPairs([
+      ...lines(enText).map(en => ({ english: en, irish: known.find(w => w.en.toLowerCase() === en)?.ga || "?" })),
+      ...lines(gaText).map(ga => ({ irish: ga, english: known.find(w => w.ga.toLowerCase() === ga)?.en || "?" })),
+    ]);
     setTranslating(false);
   }
 
@@ -2377,48 +2369,10 @@ function ExportView({ stories }) {
     setWordPairs(prev => prev.map((p, idx) => idx === i ? { ...p, [field]: value } : p));
   }
 
-  async function prepareCoverHeadline() {
+  // The headline as the site shows it, with hand-checked Irish only.
+  function prepareCoverHeadline() {
     const story = stories[storyIdx];
-    if (!story) return;
-    setCoverBusy(true);
-    const title = story.title;
-    let places = {};
-    try {
-      const pr = await fetch(`${import.meta.env.BASE_URL}data/places.json`, { cache: "no-cache", signal: timeoutSignal(5000) });
-      if (pr.ok) places = await pr.json();
-    } catch {}
-
-    const tokens = title.split(/(\s+)/);
-    const candidates = [];
-    tokens.forEach((tok, i) => {
-      const clean = tok.replace(/[^A-Za-z]/g, "");
-      const lower = clean.toLowerCase();
-      if (places[lower]) {
-        candidates.push({ i, clean, place: places[lower] });
-      } else if (clean.length >= 5 && /^[a-z]/.test(clean)) {
-        candidates.push({ i, clean });
-      }
-    });
-    candidates.sort((a, b) => (b.place ? 1 : 0) - (a.place ? 1 : 0) || b.clean.length - a.clean.length);
-    const chosen = candidates.slice(0, 2);
-    for (const c of chosen) {
-      if (c.place) {
-        tokens[c.i] = tokens[c.i].replace(c.clean, `[[${c.place}|${c.clean}]]`);
-        continue;
-      }
-      const irish = await translateOne(c.clean, "en", "ga");
-      const ga = (irish || "").toLowerCase().trim();
-      const ok = ga && ga !== c.clean.toLowerCase()
-        && ga.split(/\s+/).length <= 2
-        && !/[()\[\]{}]/.test(ga)
-        && !/optional|name|probably|translat|quota/.test(ga)
-        && ga.length <= c.clean.length * 4;
-      if (ok) {
-        tokens[c.i] = tokens[c.i].replace(c.clean, `[[${ga}|${c.clean.toLowerCase()}]]`);
-      }
-    }
-    setCoverHeadline(tokens.join(""));
-    setCoverBusy(false);
+    if (story) setCoverHeadline(story.titleIr || story.title || "");
   }
 
   async function loadWeekWords() {
@@ -2562,28 +2516,22 @@ function ExportView({ stories }) {
 
           {/* --- headline --- */}
           <div style={{ fontSize: "0.68rem", fontWeight: 700, color: C.navy, textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 5 }}>Headline · slide 1</div>
-          {coverBusy ? (
-            <div style={{ fontSize: "0.78rem", color: C.faint, padding: "8px 0" }}>Adding Irish to the headline...</div>
-          ) : (
-            <>
-              <textarea value={coverHeadline} onChange={e => setCoverHeadline(e.target.value)}
-                rows={2}
-                style={{ width: "100%", padding: "10px", borderRadius: 8, border: `1px solid ${C.border}`, fontSize: "0.8rem", fontFamily: "monospace", marginBottom: 6, resize: "vertical", boxSizing: "border-box", background: "#fff" }} />
-              {(() => {
-                const irishWords = parseHeadlineParts(coverHeadline).filter(p => p.irish);
-                return irishWords.length > 0 ? (
-                  <div style={{ fontSize: "0.72rem", marginBottom: 12 }}>
-                    {irishWords.map((p, i) => (
-                      <a key={i} href={`https://www.teanglann.ie/en/fgb/${encodeURIComponent(p.text)}`} target="_blank" rel="noopener noreferrer"
-                        style={{ color: C.amber, fontWeight: 700, textDecoration: "none", marginRight: 12, borderBottom: `1px solid ${C.border}` }}>
-                        {p.text} ↗
-                      </a>
-                    ))}
-                  </div>
-                ) : <div style={{ marginBottom: 12 }} />;
-              })()}
-            </>
-          )}
+          <textarea value={coverHeadline} onChange={e => setCoverHeadline(e.target.value)}
+            rows={2}
+            style={{ width: "100%", padding: "10px", borderRadius: 8, border: `1px solid ${C.border}`, fontSize: "0.8rem", fontFamily: "monospace", marginBottom: 6, resize: "vertical", boxSizing: "border-box", background: "#fff" }} />
+          {(() => {
+            const irishWords = parseHeadlineParts(coverHeadline).filter(p => p.irish);
+            return irishWords.length > 0 ? (
+              <div style={{ fontSize: "0.72rem", marginBottom: 12 }}>
+                {irishWords.map((p, i) => (
+                  <a key={i} href={`https://www.teanglann.ie/en/fgb/${encodeURIComponent(p.text)}`} target="_blank" rel="noopener noreferrer"
+                    style={{ color: C.amber, fontWeight: 700, textDecoration: "none", marginRight: 12, borderBottom: `1px solid ${C.border}` }}>
+                    {p.text} ↗
+                  </a>
+                ))}
+              </div>
+            ) : <div style={{ marginBottom: 12 }} />;
+          })()}
 
           {/* --- story --- */}
           <div style={{ fontSize: "0.68rem", fontWeight: 700, color: C.navy, textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: 5 }}>Story · slide 2</div>
@@ -2703,14 +2651,14 @@ function ExportView({ stories }) {
           rows={3} placeholder={"rialtas\ntithíocht"}
           style={{ width: "100%", padding: "10px", borderRadius: 8, border: `1px solid ${C.border}`, fontSize: "0.85rem", marginBottom: 12, resize: "vertical", boxSizing: "border-box" }} />
 
-        <button onClick={translateWords} disabled={translating}
+        <button onClick={lookUpWords} disabled={translating}
           style={{ width: "100%", background: C.amber, color: "#fff", border: "none", borderRadius: 8, padding: "12px", fontSize: "0.85rem", fontWeight: 600, cursor: translating ? "wait" : "pointer", marginBottom: 16, opacity: translating ? 0.6 : 1 }}>
-          {translating ? "Translating..." : "Translate"}
+          {translating ? "Looking..." : "Look up"}
         </button>
 
         {wordPairs.length > 0 && (
           <div style={{ marginBottom: 16 }}>
-            <p style={{ fontSize: "0.72rem", color: C.muted, marginBottom: 8 }}>Check and edit if needed:</p>
+            <p style={{ fontSize: "0.72rem", color: C.muted, marginBottom: 8 }}>Check each one, and type over any ?</p>
             {wordPairs.map((w, i) => (
               <div key={i} style={{ display: "flex", gap: 8, marginBottom: 6 }}>
                 <input value={w.irish} onChange={e => updatePair(i, "irish", e.target.value)}

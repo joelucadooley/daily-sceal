@@ -8,27 +8,23 @@ import { resolveCat } from "./categories.js";
 import { firstSentences, stripMarkers } from "./summary.js";
 import { loadDict, verifiedKeys, focailLists } from "./lib/dict.js";
 import { markStory, storyContext } from "./lib/words.js";
-import { createMyMemory } from "./lib/mymemory.js";
 import { pickStories, articleFromHtml, MIN_ARTICLE_WORDS } from "./lib/pick.js";
 import { pageInfo } from "./lib/page.js";
 import { storyFromItem, msAgo } from "./lib/feeditem.js";
 import { checkStories } from "./lib/day.js";
 import { fixedDays, placeFinder, sharpLabel } from "../src/helpers.js";
-// Stories actually processed. Every one of these costs a page scrape plus
-// three levels of MyMemory calls, so this is the expensive number. Feeds are
-// read far more widely than this and then filtered down to it.
+// Stories actually processed. Every one of these costs a page read, so this is
+// the expensive number. Feeds are read far more widely than this and then
+// filtered down to it.
 //
 // Raised from 20 to fill the section tabs on the site. The homepage only shows
-// HOMEPAGE_COUNT of these; the rest live under their section. A cold run
-// makes about 22 MyMemory lookups per story, well inside the daily allowance.
+// HOMEPAGE_COUNT of these; the rest live under their section.
 const STORY_COUNT = 30;
 
-// How many paragraphs of each article to keep. Raising this makes the stories
-// longer but multiplies the translation calls, so check the MyMemory line at
-// the end of the run log after any change.
+// How many paragraphs of each article to keep.
 const PARAGRAPH_LIMIT = 6;
-// Below this, something is wrong upstream (feeds down, RTÉ layout change,
-// MyMemory quota) and publishing would replace a good day with a broken one.
+// Below this, something is wrong upstream (feeds down, RTÉ layout change) and
+// publishing would replace a good day with a broken one.
 // Failing loudly leaves yesterday's today.json in place, which is the better
 // outcome, and the workflow raises an issue so it does not pass unnoticed.
 const MIN_STORIES = 8;
@@ -37,8 +33,8 @@ const MIN_STORIES = 8;
 // is never touched.
 const OUT_DIR = process.env.OUT_DIR || "public/data";
 
-// Curated dictionary (overrides.json, places.json, senses.json) and the
-// MyMemory client.
+// Every word list (lib/dict.js). A word on none of them stays in English:
+// nothing is translated by a machine.
 const DICT = loadDict();
 const OVERRIDES = DICT.overrides;
 const PLACES = DICT.places;
@@ -47,16 +43,7 @@ const placeIn = placeFinder(PLACES);
 console.log(`Loaded ${Object.keys(OVERRIDES).length} translation overrides`);
 console.log(`Loaded ${Object.keys(PLACES).length} place names and ${Object.keys(DICT.towns).length} towns from Logainm`);
 console.log(`Loaded ${Object.keys(DICT.senses).length} approved senses`);
-console.log(`Loaded ${Object.keys(DICT.extra).length} extra words (not hand-checked)`);
-
-const myMemory = createMyMemory();
-const wordDeps = {
-  dict: DICT,
-  lookup: myMemory.lookup,
-  onRejected: word => myMemory.noteRejected(word),
-};
-
-const sleep = ms => new Promise(r => setTimeout(r, ms));
+console.log(`Loaded ${Object.keys(DICT.extra).length} extra words and ${Object.keys(DICT.checked.words).length} checked words`);
 
 // Read one article page: { text, words } (articleFromHtml in lib/pick.js),
 // plus what the page's meta tags say (title, description, published, tags;
@@ -70,9 +57,7 @@ async function readArticle(url) {
     });
     if (!res.ok) return null;
     const html = await res.text();
-    // Six paragraphs rather than four. Longer stories read better on a wide
-    // screen, but every extra paragraph costs MyMemory calls across all three
-    // levels and all thirty stories, so this is not a free number to raise.
+    // Six paragraphs rather than four: longer stories read better on a wide screen.
     const { text, paragraphs, words } = articleFromHtml(html, { limit: PARAGRAPH_LIMIT });
     if (paragraphs) {
       console.log(`    ${paragraphs} usable paragraphs found, using ${Math.min(paragraphs, PARAGRAPH_LIMIT)} (${words} words of reporting)`);
@@ -209,11 +194,7 @@ async function processStory(story, index) {
   // Feed, section and topic, so a word can take the Irish its part of the
   // paper needs (senses.json): pitch on a sport page is not airde.
   const ctx = storyContext(story);
-  const { levels, summaryLevels, titleIr } = await markStory(
-    { title: story.title, text: baseText, rss: rssSummary, ctx },
-    wordDeps,
-    { pause: () => sleep(300), log: msg => console.log(msg), warn: msg => console.warn(msg) },
-  );
+  const { levels, summaryLevels, titleIr } = markStory({ title: story.title, text: baseText, rss: rssSummary, ctx }, DICT);
 
   // A sharper label, saved so the apps show it as the website does: Domhan
   // becomes the region the story names, Éire its county.
@@ -232,8 +213,7 @@ async function run({
 } = {}) {
   const stories = await chooseStories(buildPool(await loadItems()), scrape);
   console.log(`Fetched ${stories.length} stories`);
-  // Checked again after marking below. Checking here as well saves a full
-  // round of MyMemory calls on a day that cannot be published anyway.
+  // Checked again after marking below.
   if (stories.length < MIN_STORIES) {
     throw new Error(
       `Only ${stories.length} stories with article text (minimum ${MIN_STORIES}). ` +
@@ -242,9 +222,15 @@ async function run({
   }
   const processed = [];
   for (let i = 0; i < stories.length; i++) {
-    processed.push(await markOne(stories[i], i));
+    // One story that cannot be marked is left out; the day goes on without it.
+    try {
+      processed.push(await markOne(stories[i], i));
+    } catch (err) {
+      console.warn(`  Left out (could not be marked: ${err.message}): ${stories[i].title}`);
+    }
   }
-  console.log(`\n${myMemory.summary()}`);
+  const irish = pct => processed.reduce((n, s) => n + (s.levels?.[pct] || "").split("[[").length - 1, 0) / Math.max(1, processed.length);
+  console.log(`\nIrish words a story: Beginner ${irish(10).toFixed(1)}, Foundation ${irish(25).toFixed(1)}, Intermediate ${irish(50).toFixed(1)}`);
   // A story with a field missing or a broken marker could stop the apps
   // reading the whole file, so it is left out of the day (lib/day.js).
   const checked = checkStories(processed);

@@ -1,6 +1,6 @@
 // Fixture tests for choosing the day's stories (scripts/lib/pick.js) through
 // the real run() in generate.js: fake feed items, fake article pages read by
-// the real scrapeArticle, and a stand-in for the MyMemory marking. No network:
+// the real scrapeArticle, and a stand-in for the marking. No network:
 // archive.mjs blocks every URL that is not one of the fake pages below.
 //
 //   node scripts/test/pick.mjs
@@ -316,7 +316,7 @@ await test(`fewer than ${MIN_STORIES} good stories publishes nothing`, async () 
   let marked = 0;
   const { err } = await quietRun(items, async (story, i) => { marked++; return fakeMark(story, i); });
   assert(err && err.message.includes(`minimum ${MIN_STORIES}`), `expected a refusal, got ${err ? err.message : "a published day"}`);
-  // Refused before marking: no story is marked, so no MyMemory calls.
+  // Refused before marking.
   assert(marked === 0, `${marked} stories marked on a day that cannot publish`);
   assert(err.message.includes("stories with article text"), `refused late: ${err.message}`);
   assert(!existsSync(join(OUT, "today.json")), "today.json was written");
@@ -390,7 +390,6 @@ await test("a story the feed placed takes its tab from the page's tags", async (
   assert(out.stories.every(s => !("fromFeed" in s) && !("pageTags" in s)), "working fields left in today.json");
 });
 
-assert(net.calls === 0, "MyMemory was called");
 const stray = net.blocked.filter(u => !u.includes("/fake/"));
 if (stray.length) { failed++; console.log(`FAIL network calls attempted: ${stray.join(", ")}`); }
 

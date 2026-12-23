@@ -85,7 +85,7 @@ export function activeFeeds() {
 
 /**
  * Drop stories that cannot carry a decent translation before they cost us
- * a scrape and three levels of MyMemory calls.
+ * a page read.
  */
 export function isUsable(story) {
   const title = (story.title || "").trim();

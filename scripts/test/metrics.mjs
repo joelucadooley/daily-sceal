@@ -1,5 +1,4 @@
-// Measures marked text the same way for the frozen baseline and the new
-// rules, so the before/after table compares like with like.
+// Measures marked text: how much Irish, from which list, how it is spread.
 import { splitSentences } from "../summary.js";
 import { MARKER } from "./archive.mjs";
 
@@ -13,9 +12,17 @@ export const LIMITS = {
   50: { maxGap: 12, minBetween: 2, repeatCap: 3 },
 };
 
-// Pairs the plan lists as wrong in news context (about 40). Matching is on
-// lowercased English and Irish; `topic` limits a pair to one part of the paper.
+// Wrong Irish that was once published, nearly all of it from a translation
+// service that saw one word and no sentence (used until December 2026). None
+// of it may come back. Matching is on lowercased English and Irish.
 export const KNOWN_WRONG = [
+  ["run", "achar buille"], ["head", "ard"], ["under", "easnamhach"], ["make", "ceangail"], ["due", "dleacht"],
+  ["quarter", "ceantar"], ["penalty", "caillteanas"], ["matches", "cipíní solais"], ["row", "iomair"], ["leg", "bord"],
+  ["saw", "sábh"], ["any", "formhéadaigh"], ["close", "clós"], ["bit", "bior"], ["post", "breac"], ["systems", "inscálaithe"],
+  ["staff", "cliath"], ["line", "cluiche"], ["short", "briosc"], ["table", "capall lámhléime"], ["issue", "atheagrú"],
+  ["boss", "bas"], ["levels", "rannpháirteacha"], ["looks", "dhuine"], ["starts", "ends: date"], ["chief", "taoiseach"],
+  ["conditions", "aimsir"], ["inside", "lasmuigh"], ["left", "ar chlé"], ["must", "úrfhíon"], ["hand", "cos"],
+  ["fans", "gaothráin"], ["field", "allamuigh"], ["sector", "ceantar"], ["heart", "ceirtlín"],
   ["down", "anuas"], ["record", "barr-"], ["made", "críochnaitheach”"], ["pitch", "airde"],
   ["points", "ladhróg"], ["point", "ladhróg"], ["case", "crotal"], ["party", "buíon"], ["state", "abair"],
   ["fine", "caolchúiseach"], ["draw", "aimsiú"], ["seat", "seas"], ["race", "caise abhann"],
@@ -94,14 +101,20 @@ const quant = (arr, q) => {
   return s[Math.min(s.length - 1, Math.floor(q * (s.length - 1) + 0.5))];
 };
 
-// texts: [{ text, pct, topic, eligible? }] where eligible (optional) is a
-// list of word positions [start, end] that the new rules could mark at this
-// level, used for the "gaps that contain an eligible word" figure.
-// Each marker counts once: `verified` (Joe's overrides, places, approved
-// senses), `extra` (the extra list, when dict.extra has it and Joe's lists
-// do not) or neither (machine). Measure output made without the extra list
-// with a dict whose extra is {}, so machine Irish is never counted as extra.
-export function measure(texts, { dict, senses = {} }) {
+// True for a pair that is on one of the word lists, whatever its capitals.
+export function listedPairs(dict) {
+  const pairs = new Set();
+  const add = (en, ga) => typeof ga === "string" && pairs.add(`${en.toLowerCase().replace(/[-\s]+/g, " ")}|${ga.toLowerCase()}`);
+  for (const list of [dict.overrides, dict.extra, dict.places, dict.towns]) for (const [en, ga] of Object.entries(list || {})) add(en, ga);
+  for (const [en, entry] of Object.entries(dict.senses || {})) for (const ga of Object.values(entry)) add(en, ga);
+  for (const list of [dict.checked.words, dict.checked.phrases]) for (const [en, uses] of Object.entries(list)) for (const e of uses) add(en, e.irish);
+  return (en, ga) => pairs.has(`${en.toLowerCase().replace(/[-\s]+/g, " ")}|${ga.toLowerCase()}`);
+}
+
+// texts: [{ text, pct, topic }]. Each marker counts once: `verified` (Joe's
+// overrides, places, approved senses), `extra` (the extra list, when Joe's
+// lists do not have it) or neither (the checked list).
+export function measure(texts, { dict, senses = dict.senses || {} }) {
   const lowerOverrides = new Map(Object.entries(dict.overrides).map(([k, v]) => [k.toLowerCase(), v.toLowerCase()]));
   const lowerExtra = new Map(Object.entries(dict.extra || {}).map(([k, v]) => [k.toLowerCase(), v.toLowerCase()]));
   const placeIrish = new Set([...Object.values(dict.places), ...Object.values(dict.towns || {})]);
@@ -120,43 +133,21 @@ export function measure(texts, { dict, senses = {} }) {
   const fromExtra = (en, ga) => lowerExtra.get(en.toLowerCase().replace(/[-\s]+/g, " ")) === ga.toLowerCase();
 
   const r = {
-    texts: 0, words: 0, markers: 0, zero: 0, zeroWithEligible: 0,
-    longest: [], longestEligible: [], overMaxNoEligible: 0,
+    texts: 0, words: 0, markers: 0, zero: 0, longest: [],
     sentences6: 0, sentences6Empty: 0,
     tooClose: 0, oneApart: 0, repeats: 0, overCap: 0,
     thirds: [0, 0, 0], verified: 0, extra: 0, knownWrong: 0, knownWrongPairs: new Map(),
     edWords: 0, phrases: 0,
   };
-  for (const { text, pct, topic, eligible } of texts) {
+  for (const { text, pct, topic } of texts) {
     const lim = LIMITS[pct];
     const { markers, words, sentences } = parse(text);
     r.texts++;
     r.words += words;
     r.markers += markers.length;
-    if (!markers.length) {
-      r.zero++;
-      if (eligible && eligible.length) r.zeroWithEligible++;
-    }
+    if (!markers.length) r.zero++;
     const gaps = gapsOf(markers, words);
     r.longest.push(Math.max(...gaps.map(g => g.len)));
-    if (eligible) {
-      // A gap counts when an eligible unit fits in it with the level's
-      // spacing to the markers on either side, and its word has not used up
-      // the level's repeat cap in this text.
-      const used = new Map();
-      for (const m of markers) {
-        const k = m.en.toLowerCase().split(/[\s-]+/).join(" ");
-        used.set(k, (used.get(k) || 0) + 1);
-      }
-      const fits = g => eligible.some(([s, e, key]) =>
-        s > g.a && e < g.b &&
-        (key === undefined || (used.get(key) || 0) < lim.repeatCap) &&
-        (g.a < 0 || s - g.a - 1 >= lim.minBetween) &&
-        (g.b >= words || g.b - e - 1 >= lim.minBetween));
-      const withEl = gaps.filter(fits).map(g => g.len);
-      r.longestEligible.push(withEl.length ? Math.max(...withEl) : 0);
-      if (gaps.some(g => g.len > lim.maxGap && !fits(g))) r.overMaxNoEligible++;
-    }
     // Sentences of 6+ words with no marker.
     let p = 0;
     for (const n of sentences) {
@@ -205,15 +196,11 @@ export function measureHeadlines(items, { dict }) {
   // capital, e.g. Comhaontú Aoine an Chéasta) are names on purpose.
   const placeIrish = new Set([...Object.values(dict.places), ...Object.values(dict.towns || {}),
     ...Object.entries(dict.overrides).filter(([en, ga]) => /\s/.test(en) && /\p{Lu}/u.test(ga)).map(([, ga]) => ga)]);
-  const r = { n: 0, none: 0, noneWithEligible: 0, withEligible: 0, sideBySide: 0, nameParts: 0, nameExamples: [] };
-  for (const { titleIr, eligible } of items) {
+  const r = { n: 0, none: 0, sideBySide: 0, nameParts: 0, nameExamples: [] };
+  for (const { titleIr } of items) {
     r.n++;
     const { markers } = parse(titleIr);
-    if (eligible) r.withEligible++;
-    if (!markers.length) {
-      r.none++;
-      if (eligible) r.noneWithEligible++;
-    }
+    if (!markers.length) r.none++;
     if (markers.some((m, i) => i > 0 && m.start - markers[i - 1].end === 1)) r.sideBySide++;
     for (const m of markers) {
       const plainAfter = titleIr.slice(m.at).replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, "$1").slice(m.en.length);

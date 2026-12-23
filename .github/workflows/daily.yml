@@ -21,13 +21,11 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    # A normal run takes 6 to 10 minutes, a slow one over 30. If MyMemory
-    # hangs, the breaker stops calling it after 15 failures in a row, and
-    # generate.js stops asking it after 30 minutes. The step limit below is
-    # the last resort: it fails the step, so the issue step still runs (a
-    # job-level limit cancels the job and skips it). This one only catches
-    # a step limit that itself hangs.
-    timeout-minutes: 90
+    # A run takes a few minutes, nearly all of it reading RTÉ's pages. The step
+    # limit below is the last resort: it fails the step, so the issue step
+    # still runs (a job-level limit cancels the job and skips it). This one
+    # only catches a step limit that itself hangs.
+    timeout-minutes: 45
     permissions:
       contents: write
       actions: write
@@ -52,7 +50,7 @@ jobs:
         run: node scripts/game.js
 
       - name: Run generation script
-        timeout-minutes: 60
+        timeout-minutes: 30
         env:
           FEEDS: ${{ github.event.inputs.feeds }}
         run: node scripts/generate.js
@@ -74,9 +72,8 @@ jobs:
             if (t.date !== today) { console.error('today.json is dated ' + t.date + ', expected ' + today); process.exit(1); }
             const withLevels = t.stories.filter(s => s.levels && Object.keys(s.levels).length).length;
             if (withLevels < n * 0.8) { console.error('Only ' + withLevels + '/' + n + ' stories have levels'); process.exit(1); }
-            // Irish actually present: a day with the dictionary missing or the
-            // marking broken would otherwise pass. Beginner uses the dictionary
-            // only, so this does not fail on a MyMemory outage alone.
+            // Irish actually present: a day with the word lists missing or the
+            // marking broken would otherwise pass.
             const counts = t.stories.map(s => ((s.levels && s.levels['10']) || '').split('[[').length - 1);
             const avg = counts.reduce((a, b) => a + b, 0) / n;
             const withIrish = counts.filter(c => c >= 1).length;
@@ -141,7 +138,7 @@ jobs:
               `[View the failed run](${runUrl})`,
               ``,
               `Common causes: an RTÉ feed moved or 404s (the run log lists each feed's item count),`,
-              `MyMemory hit its daily quota, or fewer than 8 stories survived filtering.`,
+              `or fewer than 8 stories survived filtering.`,
               ``,
               `Re-run manually from the Actions tab once fixed.`,
             ].join("\n");

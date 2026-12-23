@@ -1,8 +1,11 @@
 // The curated dictionaries: overrides.json (english -> trusted Irish),
 // places.json (english -> properly capitalised Irish place name) and
-// senses.json (english -> Irish by part of the paper, approved by Joe), and
+// senses.json (english -> Irish by part of the paper, approved by Joe),
 // extra-words.json (english -> Irish the translators agreed on, not checked
-// by Joe: a second list that sits alongside overrides.json, never in it).
+// by Joe: a second list that sits alongside overrides.json, never in it) and
+// checked-words.json (the everyday words of the news, each pair looked up in
+// a dictionary, with where in a sentence it fits). A word on none of them
+// stays in English.
 //
 // Paths are resolved from this file, not the current folder, so the generator
 // and the tests load the same files wherever they are run from.
@@ -12,6 +15,7 @@ const OVERRIDES_URL = new URL("../overrides.json", import.meta.url);
 const PLACES_URL = new URL("../places.json", import.meta.url);
 const SENSES_URL = new URL("../senses.json", import.meta.url);
 const EXTRA_URL = new URL("../extra-words.json", import.meta.url);
+const CHECKED_URL = new URL("../checked-words.json", import.meta.url);
 const TOWNS_URL = new URL("../places-logainm.json", import.meta.url);
 
 function readJson(url) {
@@ -23,7 +27,7 @@ function readJson(url) {
 const bare = obj => Object.assign(Object.create(null), obj);
 
 // Overrides are the backbone of every level. A missing or empty file would
-// quietly publish a day of machine-only Irish, so it stops the run instead.
+// quietly publish a day with hardly any Irish, so it stops the run instead.
 export function loadOverrides(url = OVERRIDES_URL, warn = msg => console.warn(msg)) {
   const overrides = readJson(url);
   if (!overrides || typeof overrides !== "object" || !Object.keys(overrides).length) {
@@ -160,16 +164,55 @@ export function loadExtra(url = EXTRA_URL, warn = msg => console.warn(msg)) {
   return extra;
 }
 
-// { overrides, places, senses, extra, towns }, the shape every function in
-// words.js takes as `dict`.
+// Where in a sentence a checked word fits (the rules are FITS in words.js).
+export const CHECKED_KINDS = new Set([
+  "anywhere", "noun", "clear noun", "adjective", "before its noun",
+  "verb", "verb after to", "present", "clear present", "past", "done", "phrase", "leave in English",
+]);
+// The parts of the paper a group can be kept to, or kept out of with "not".
+const CHECKED_TOPICS = new Set(["sport", "eire", "domhan", "eile"]);
+
+// checked-words.json: { "noun": { "hospital": "ospidéal" }, ... }, one group
+// for each kind above. A group can be kept to parts of the paper ("noun, in
+// sport", "noun, not in sport domhan"). Gives { words, phrases }, each
+// english -> [{ kind, irish, only, not }], tried in the order of the file.
+// Like overrides.json it is needed for a full day, so a missing or unreadable
+// file stops the run; one bad entry is skipped with a warning.
+export function loadChecked(url = CHECKED_URL, warn = msg => console.warn(msg)) {
+  const checked = { words: bare({}), phrases: bare({}) };
+  for (const [name, group] of Object.entries(readJson(url))) {
+    if (name === "_about") continue;
+    const [kind, where = ""] = name.split(", ");
+    const topics = where.replace(/^(not )?in /, "").split(" ").filter(Boolean);
+    if (!CHECKED_KINDS.has(kind) || !topics.every(t => CHECKED_TOPICS.has(t))) {
+      warn(`checked-words.json: skipped the group "${name}" (unknown kind or part of the paper)`);
+      continue;
+    }
+    const limit = !topics.length ? {} : where.startsWith("not ") ? { not: topics } : { only: topics };
+    for (const [en, ga] of Object.entries(group)) {
+      const key = en.toLowerCase().trim();
+      const leave = kind === "leave in English";
+      if (!key || typeof ga !== "string" || (!ga.trim() && !leave) || /[[\]|]/.test(en + ga)) {
+        warn(`checked-words.json: skipped "${en}" (empty English or Irish, or a bracket)`);
+        continue;
+      }
+      const list = /[\s-]/.test(key) ? checked.phrases : checked.words;
+      (list[key] ||= []).push({ kind, irish: leave ? null : ga.trim(), ...limit });
+    }
+  }
+  return checked;
+}
+
+// { overrides, places, senses, extra, checked, towns }, the shape every
+// function in words.js takes as `dict`.
 export function loadDict() {
   const dict = { overrides: loadOverrides(), places: loadPlaces(), senses: loadSenses(), extra: loadExtra() };
-  return { ...dict, towns: loadTowns(dict) };
+  return { ...dict, checked: loadChecked(), towns: loadTowns(dict) };
 }
 
 // What generate.js publishes as hand-checked: Joe's overrides and places
-// only. Extra words are left out on purpose, so the app's verified list and
-// the Focal an lae pool stay Joe's own words.
+// only. Extra and checked words are left out on purpose, so the app's
+// verified list and the Focal an lae pool stay Joe's own words.
 export function verifiedKeys(dict) {
   return Object.keys(dict.overrides);
 }
