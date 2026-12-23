@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T08:31:53.605Z",
+  "generated": "2026-12-23T21:49:06.718Z",
   "days": 206,
   "decks": [
     {
@@ -7,10 +7,10 @@
       "label": "Éire",
       "words": [
         {
-          "ga": "ospidéal",
-          "en": "hospital",
-          "context": "In Our Lady of Lourdes Hospital in Drogheda, around 400 staff will be keeping the hospital running.",
-          "title": "Louth hospital staff to bring Christmas cheer to patients"
+          "ga": "pá",
+          "en": "pay",
+          "context": "Members of the Representative Association of Commissioned Officers (RACO) and the Garda Representative Association (GRA) have voted in favour of accepting the draft public sector pay deal that was agreed last month.",
+          "title": "RACO, GRA members vote in favour of pay deal"
         },
         {
           "ga": "oibrithe",
@@ -19,46 +19,10 @@
           "title": "Louth hospital staff to bring Christmas cheer to patients"
         },
         {
-          "ga": "pá",
-          "en": "pay",
-          "context": "Students pay as much as €30,000 in fees for masters courses.",
-          "title": "Universities warn of €24m hit as student-visa refusal rates rise"
-        },
-        {
-          "ga": "reachtaíocht",
-          "en": "legislation",
-          "context": "President Catherine Connolly will consider the views of the Council of State after it met to consider legislation to remove the Triple Lock with a decision on a potential Supreme Court referral expected by tomorrow.",
-          "title": "President considers Council of State views on Triple Lock"
-        },
-        {
-          "ga": "aire",
-          "en": "minister",
-          "context": "For some reason, he was cast in the role of the UK prime minister.",
-          "title": "It's Christmas time but Government might still be afraid"
-        },
-        {
-          "ga": "amárach",
-          "en": "tomorrow",
-          "context": "President Catherine Connolly will consider the views of the Council of State after it met to consider legislation to remove the Triple Lock with a decision on a potential Supreme Court referral expected by tomorrow.",
-          "title": "President considers Council of State views on Triple Lock"
-        },
-        {
-          "ga": "dlíthiúil",
-          "en": "legal",
-          "context": "The Secretary of State for Northern Ireland has a legal duty to call a referendum if it \"appears likely\" that a majority of those voting would favour forming a united Ireland.",
-          "title": "US politicians urge Bryant to address Irish border poll"
-        },
-        {
-          "ga": "páistí",
-          "en": "children",
-          "context": "The advocacy service for children in care, EPIC (Empowering People in Care), has called for legislative changes to strengthen protections for separated children and unaccompanied minors seeking international protection when they turn 18.",
-          "title": "Bid for support for separated children entering adulthood"
-        },
-        {
-          "ga": "daoine óga",
-          "en": "young people",
-          "context": "At a briefing in Leinster House, EPIC highlighted concerns that many young people are excluded from statutory aftercare entitlements and risk becoming homeless when they leave the care system.",
-          "title": "Bid for support for separated children entering adulthood"
+          "ga": "stailc",
+          "en": "strike",
+          "context": "The discussions were taking place in a bid to avert strike action, due to planned compulsory redundancies at Aer Lingus.",
+          "title": "Fórsa suspends planned Aer Lingus strike action"
         },
         {
           "ga": "scéim",
@@ -67,10 +31,40 @@
           "title": "State-backed saving scheme sees 4% dropout rate - dept"
         },
         {
+          "ga": "reachtaíocht",
+          "en": "legislation",
+          "context": "President Catherine Connolly will consider the views of the Council of State after it met to consider legislation to remove the Triple Lock with a decision on a potential Supreme Court referral expected by tomorrow.",
+          "title": "President considers Council of State views on Triple Lock"
+        },
+        {
+          "ga": "ospidéal",
+          "en": "hospital",
+          "context": "In Our Lady of Lourdes Hospital in Drogheda, around 400 staff will be keeping the hospital running.",
+          "title": "Louth hospital staff to bring Christmas cheer to patients"
+        },
+        {
+          "ga": "aire",
+          "en": "minister",
+          "context": "Israel's new foreign affairs minister, Yair Lapid, who took over the role after Benjamin Netanyahu was ousted as prime minister by Gadi Eisenkot's coalition, made the announcement earlier this afternoon.",
+          "title": "Government welcomes Israel's plan to reopen Irish embassy"
+        },
+        {
           "ga": "mic léinn",
           "en": "students",
           "context": "Thirty-nine students from Gaza are due to arrive in Ireland this morning in the latest evacuation from Gaza to be supported by Ireland.",
           "title": "Over 30 students from Gaza due to arrive in Ireland"
+        },
+        {
+          "ga": "daoine óga",
+          "en": "young people",
+          "context": "At a briefing in Leinster House, EPIC highlighted concerns that many young people are excluded from statutory aftercare entitlements and risk becoming homeless when they leave the care system.",
+          "title": "Bid for support for separated children entering adulthood"
+        },
+        {
+          "ga": "dlíthiúil",
+          "en": "legal",
+          "context": "The Secretary of State for Northern Ireland has a legal duty to call a referendum if it \"appears likely\" that a majority of those voting would favour forming a united Ireland.",
+          "title": "US politicians urge Bryant to address Irish border poll"
         },
         {
           "ga": "ceardchumainn",
@@ -79,22 +73,10 @@
           "title": "Public sector strike suspended as unions agree pay deal"
         },
         {
-          "ga": "scoileanna",
-          "en": "schools",
-          "context": "He warned however, that funding for schools and special education was a significant issue for INTO members.",
-          "title": "Two more unions vote to accept new public sector pay deal"
-        },
-        {
-          "ga": "othair",
-          "en": "patients",
-          "context": "According to HSE figures released to Aontú Party leader Peadar Tóibín, in response to a parliamentary question, there were 588 patients in this situation on 2 December.",
-          "title": "Average delayed discharge from hospital 51.9 days - HSE"
-        },
-        {
-          "ga": "cóireáil",
-          "en": "treatment",
-          "context": "The proposal to allow builders develop new wastewater treatment facilities for smaller housing developments of up to 40 homes, was agreed by the Government in November 2025.",
-          "title": "No rural wastewater facilities built under new initiative"
+          "ga": "páistí",
+          "en": "children",
+          "context": "The advocacy service for children in care, EPIC (Empowering People in Care), has called for legislative changes to strengthen protections for separated children and unaccompanied minors seeking international protection when they turn 18.",
+          "title": "Bid for support for separated children entering adulthood"
         },
         {
           "ga": "urlabhraí",
@@ -103,16 +85,28 @@
           "title": "Sinn Féin's O'Dowd preparing NI budget paper after talks"
         },
         {
+          "ga": "othair",
+          "en": "patients",
+          "context": "According to HSE figures released to Aontú Party leader Peadar Tóibín, in response to a parliamentary question, there were 588 patients in this situation on 2 December.",
+          "title": "Average delayed discharge from hospital 51.9 days - HSE"
+        },
+        {
+          "ga": "achomharc",
+          "en": "appeal",
+          "context": "The first of more than 50 students from Gaza, who were granted Irish study visas last week on appeal following High Court proceedings, are due to arrive in Ireland this morning.",
+          "title": "Gazans granted study visas on appeal due in Ireland"
+        },
+        {
+          "ga": "díospóireacht",
+          "en": "debate",
+          "context": "Opposition senators criticised the move and accused the Government of curtailing debate on the Triple Lock.",
+          "title": "Council of State to examine bill to remove Triple Lock"
+        },
+        {
           "ga": "iarratas",
           "en": "application",
           "context": "Little Vista, a Dublin-based childcare management software operator that describes itself as an \"all-in-one\" childcare management application, informed affected organisations of the breach, that it said resulted in unauthorised access to data.",
           "title": "Possible data breach at Dublin crèche software provider"
-        },
-        {
-          "ga": "múinteoirí",
-          "en": "teachers",
-          "context": "Last week the committee heard strong criticism from teachers and academics as to how they had been treated on subject development groups set up by the NCCA to advise on curriculum change.",
-          "title": "Naughton unveils new Senior Cycle redevelopment measures"
         },
         {
           "ga": "teaghlaigh",
@@ -121,10 +115,16 @@
           "title": "Immigration registration and renewal queries double - ICI"
         },
         {
-          "ga": "díospóireacht",
-          "en": "debate",
-          "context": "Opposition senators criticised the move and accused the Government of curtailing debate on the Triple Lock.",
-          "title": "Council of State to examine bill to remove Triple Lock"
+          "ga": "tithíocht",
+          "en": "housing",
+          "context": "In a statement, he said increasing housing supply remained central to addressing the problem.",
+          "title": "New Govt plan seeks earlier intervention on homelessness"
+        },
+        {
+          "ga": "cáin ioncaim",
+          "en": "income tax",
+          "context": "Minister for Finance Simon Harris outlined increases to tax credits as well as the standard rate cut-off point for income tax as he delivered the Budget in the Dáil today.",
+          "title": "Tax changes an 'insult to workers', says Sinn Féin"
         }
       ]
     },
@@ -139,16 +139,16 @@
           "title": "Anderson destroys Smith in battle of former champions"
         },
         {
-          "ga": "bua",
-          "en": "victory",
-          "context": "The match pitted two former world champions against each other in the last 32 but it was the newly-turned 56-year-old who had things all his own way in a rapid-fire 3-0 victory.",
-          "title": "Anderson destroys Smith in battle of former champions"
-        },
-        {
           "ga": "imreoirí",
           "en": "players",
           "context": "Liam Cahill has referenced his post-championship conversations with players and Morris, his new captain, revealed the frank nature of those discussions.",
           "title": "Captain Morris eyes new dawn for Tipperary in 2027"
+        },
+        {
+          "ga": "bua",
+          "en": "victory",
+          "context": "The match pitted two former world champions against each other in the last 32 but it was the newly-turned 56-year-old who had things all his own way in a rapid-fire 3-0 victory.",
+          "title": "Anderson destroys Smith in battle of former champions"
         },
         {
           "ga": "foireann",
@@ -169,16 +169,16 @@
           "title": "Dunne in doubt for March window after ankle surgery"
         },
         {
-          "ga": "bainisteoir",
-          "en": "manager",
-          "context": "Munster's general manager Ian Costello was pleased to have brought in cover for this side.",
-          "title": "Munster sign out-half Thompson on a short-term deal"
-        },
-        {
           "ga": "cúl",
           "en": "goal",
           "context": "Eoin Cody's fourth-minute goal put them in the driving seat early on and they never looked seriously in danger of losing.",
           "title": "Something in the water for All-Ireland-bound Ballyhale"
+        },
+        {
+          "ga": "bainisteoir",
+          "en": "manager",
+          "context": "Munster's general manager Ian Costello was pleased to have brought in cover for this side.",
+          "title": "Munster sign out-half Thompson on a short-term deal"
         },
         {
           "ga": "curaidh",
@@ -211,16 +211,16 @@
           "title": "Dunne in doubt for March window after ankle surgery"
         },
         {
-          "ga": "craobh",
-          "en": "championship",
-          "context": "O'Shea started the heavy Connacht championship defeat to Roscommon this year, but dropped out of the starting team with a substitute appearance against Tyrone in Round 2A of the qualifiers his 101st, and final championship outing for Mayo.",
-          "title": "O'Shea calls time on Mayo career after 18 seasons"
-        },
-        {
           "ga": "feachtas",
           "en": "campaign",
           "context": "Despite a short spell out with illness and a trip to Dubai, Loughnane has continued to fire in the winners, with a Thursday treble at Lingfield, two winners at Wolverhampton on Saturday and another double at Lingfield on Sunday taking him to the 288-winner mark, one short of McCoy's seasonal haul of 289, which he achieved in the 2001-02 National Hunt campaign.",
           "title": "Loughnane surpasses McCoy's record at Wolverhampton"
+        },
+        {
+          "ga": "craobh",
+          "en": "championship",
+          "context": "O'Shea started the heavy Connacht championship defeat to Roscommon this year, but dropped out of the starting team with a substitute appearance against Tyrone in Round 2A of the qualifiers his 101st, and final championship outing for Mayo.",
+          "title": "O'Shea calls time on Mayo career after 18 seasons"
         },
         {
           "ga": "bhuaigh",
@@ -229,28 +229,28 @@
           "title": "Teenage star Self battles back to reach the third round"
         },
         {
+          "ga": "iomáint",
+          "en": "hurling",
+          "context": "After the sleepless nights of 2026, Jake Morris believes that 2027 can bring a new dawn for Tipperary hurling.",
+          "title": "Captain Morris eyes new dawn for Tipperary in 2027"
+        },
+        {
           "ga": "contae",
           "en": "county",
           "context": "The 36-year-old made his senior debut for the Green and Red in 2009 and would become a key figure for the county under various managers.",
           "title": "O'Shea calls time on Mayo career after 18 seasons"
         },
         {
-          "ga": "idirnáisiúnta",
-          "en": "international",
-          "context": "Dunne picked up the injury on club duty prior to the November international window.",
-          "title": "Dunne in doubt for March window after ankle surgery"
-        },
-        {
-          "ga": "buaiteoir",
-          "en": "winner",
-          "context": "All-Ireland winner Aidan O'Shea has announced his inter-county retirement after 18 seasons with Mayo.",
-          "title": "O'Shea calls time on Mayo career after 18 seasons"
+          "ga": "taispeáint",
+          "en": "display",
+          "context": "Their misses off the tee were the only concern in an otherwise dominant display, with two tries inside six minutes sending them on their way, while they had their bons-point wrapped up before the break.",
+          "title": "Leinster 'intensity' pleases Cullen in Glasgow thrashing"
         },
         {
           "ga": "scór",
           "en": "score",
-          "context": "They’d score plenty of points but would concede many more and they would lose games that they could well have won.",
-          "title": "Connacht finding their form at just the right time"
+          "context": "\"I think the level and the standard that you play in the Champions Cup is always top quality and I think we were a little bit off in the game and that reflects in the score line and the result,\" Henshaw said.",
+          "title": "Henshaw: Losses 'sting harder' later in career"
         }
       ]
     },
@@ -267,38 +267,14 @@
         {
           "ga": "parlaimint",
           "en": "parliament",
-          "context": "The Israeli parliament is scheduled to convene this afternoon to approve a government put forward by Mr Eisenkot, who has enough votes to win, barring last-minute defections and has already named a cabinet.",
-          "title": "Eisenkot on course to become Israel's prime minister"
+          "context": "He arrived in the Catalan capital, Barcelona, on a charter flight from Brussels with dozens of supporters and was due to attend a ceremony at the regional parliament.",
+          "title": "Separatist Puigdemont returns to Spain after exile"
         },
         {
-          "ga": "daonlathas",
-          "en": "democracy",
-          "context": "The bloc's foreign ministers had been expected on Monday to lift sanctions on Ms Rodriguez, imposed in 2018 over actions that the EU said \"undermined democracy and the rule of law in Venezuela\".",
-          "title": "Spain calls on EU to postpone lift on Venezuela sanctions"
-        },
-        {
-          "ga": "sos cogaidh",
-          "en": "ceasefire",
-          "context": "Kyiv has said it would stop striking Russian energy targets only when Moscow did the same and while Ukrainian strikes subsided after Mr Trump's mid-October declaration of energy ceasefire they have picked up again since the end of last month.",
-          "title": "Kyiv hit energy targets after US request to stop - Putin"
-        },
-        {
-          "ga": "póilíní",
-          "en": "police",
-          "context": "British police have charged a British-Iranian man after he allegedly spied on foreign ministry staff for Iran.",
-          "title": "UK police charge man with spying for Iran"
-        },
-        {
-          "ga": "aire",
-          "en": "minister",
-          "context": "US President Donald Trump will host Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate today for their first face-to-face encounter, a meeting that could shape how the two allies address conflicts involving Iran, Gaza, Syria and Lebanon.",
-          "title": "Iran, Gaza on agenda as Eisenkot to meet Trump in Florida"
-        },
-        {
-          "ga": "reifreann",
-          "en": "referendum",
-          "context": "British Prime Minister Andy Burnham came under criticism in August when he told the media in Belfast that a referendum on a United Ireland was \"off the table\".",
-          "title": "Neal to table resolution on US role in United Ireland"
+          "ga": "príomhchathair",
+          "en": "capital",
+          "context": "In any case, Tripoli is the capital.\"",
+          "title": "France reopens Benghazi consulate after 42 years"
         },
         {
           "ga": "síocháin",
@@ -307,10 +283,46 @@
           "title": "Russia aiming to 'destroy financial markets' - Zelensky"
         },
         {
+          "ga": "sos cogaidh",
+          "en": "ceasefire",
+          "context": "The ad hoc group of 36 countries has pledged to support Ukraine financially and militarily, including, for some countries, providing security guarantees that might follow a ceasefire.",
+          "title": "Taoiseach joins leaders in Berlin for meeting on Ukraine"
+        },
+        {
+          "ga": "daonlathas",
+          "en": "democracy",
+          "context": "The bloc's foreign ministers had been expected on Monday to lift sanctions on Ms Rodriguez, imposed in 2018 over actions that the EU said \"undermined democracy and the rule of law in Venezuela\".",
+          "title": "Spain calls on EU to postpone lift on Venezuela sanctions"
+        },
+        {
+          "ga": "póilíní",
+          "en": "police",
+          "context": "British police have charged a British-Iranian man after he allegedly spied on foreign ministry staff for Iran.",
+          "title": "UK police charge man with spying for Iran"
+        },
+        {
+          "ga": "reifreann",
+          "en": "referendum",
+          "context": "British Prime Minister Andy Burnham came under criticism in August when he told the media in Belfast that a referendum on a United Ireland was \"off the table\".",
+          "title": "Neal to table resolution on US role in United Ireland"
+        },
+        {
           "ga": "breitheamh",
           "en": "judge",
           "context": "In a decision in an Amagasaki court on 1 December, presiding judge Yasushiro Kurachi ordered the city to accept the pair's marriage certificate.",
           "title": "Japan court recognises overseas same-sex marriage"
+        },
+        {
+          "ga": "ballstáit",
+          "en": "member states",
+          "context": "Ireland has been blocked from securing an additional €43 million in fish quotas for 2027, after a number of EU member states opposed the \"Hague Preferences\" during annual negotiations in Brussels.",
+          "title": "Minister accuses EU partners of 'betrayal' on fish quotas"
+        },
+        {
+          "ga": "ceadúnas",
+          "en": "licence",
+          "context": "Currently the licence fee only applies to households using the BBC's ‌iPlayer streaming ⁠platform and watching or recording live television on any channel or service, including those of commercial rivals.",
+          "title": "UK to replace TV licence fee with levy on all households"
         },
         {
           "ga": "dlíodóir",
@@ -319,16 +331,16 @@
           "title": "UK firms explore 'pre-nups' amid unfair dismissal reforms"
         },
         {
+          "ga": "aire",
+          "en": "minister",
+          "context": "US President Donald Trump will host Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago estate today for their first face-to-face encounter, a meeting that could shape how the two allies address conflicts involving Iran, Gaza, Syria and Lebanon.",
+          "title": "Iran, Gaza on agenda as Eisenkot to meet Trump in Florida"
+        },
+        {
           "ga": "aslonnú",
           "en": "evacuation",
           "context": "Hundreds of flights were cancelled and more than one million people were under evacuation advisories in Japan as Typhoon Dujuan approached Tokyo, potentially bringing record rainfall.",
           "title": "More than 1.6m urged to evacuate as typhoon nears Tokyo"
-        },
-        {
-          "ga": "ballstáit",
-          "en": "member states",
-          "context": "Ireland has been blocked from securing an additional €43 million in fish quotas for 2027, after a number of EU member states opposed the \"Hague Preferences\" during annual negotiations in Brussels.",
-          "title": "Minister accuses EU partners of 'betrayal' on fish quotas"
         },
         {
           "ga": "tonn teasa",
@@ -343,22 +355,16 @@
           "title": "Spain calls on EU to postpone lift on Venezuela sanctions"
         },
         {
-          "ga": "ceadúnas",
-          "en": "licence",
-          "context": "Currently the licence fee only applies to households using the BBC's ‌iPlayer streaming ⁠platform and watching or recording live television on any channel or service, including those of commercial rivals.",
-          "title": "UK to replace TV licence fee with levy on all households"
+          "ga": "crainn",
+          "en": "trees",
+          "context": "Los Angeles Mayor Karen Bass signed a local emergency declaration to mobilise city resources ahead of the storm and urged residents to work from home due to the danger of flooded roads, fallen trees and toppled power lines.",
+          "title": "California braces for widespread flooding from storm"
         },
         {
-          "ga": "inimirce",
-          "en": "immigration",
-          "context": "Mr Trump compared Mr Miller, an immigration hardliner, favourably to Vice President JD Vance and Secretary of State Marco Rubio, who stood behind them on the podium.",
-          "title": "Trump proposes Miller as a presidential candidate in 2028"
-        },
-        {
-          "ga": "ambasadóir",
-          "en": "ambassador",
-          "context": "US President Donald Trump announced that UN ambassador Mike Waltz will serve as the next White House Press Secretary.",
-          "title": "Trump names Mike Waltz as White House Press Secretary"
+          "ga": "eitleán",
+          "en": "plane",
+          "context": "Polish President Karol Nawrocki has turned back his plane en route to Senegal after police entered the premises of Poland's top court and its president was suspended.",
+          "title": "Polish riot police deployed after court chief suspended"
         },
         {
           "ga": "ollscoil",
@@ -367,16 +373,10 @@
           "title": "California braces for widespread flooding from storm"
         },
         {
-          "ga": "bhris",
-          "en": "broke",
-          "context": "It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna Zoological Park in Tamil Nadu state in southern India.",
-          "title": "Drones, darts, elephants: Tiger evades capture in India"
-        },
-        {
-          "ga": "urlabhraí",
-          "en": "spokesperson",
-          "context": "Following the publication of the plans, a Buckingham Palace spokesperson it was \"now discussing with Government further details about the practicalities of what is proposed, the means of reaching that point, the proposed future relationship between the two Houses, and how the existing strengths of the upper chamber, including in terms of experience and legislative scrutiny, will be safeguarded\".",
-          "title": "UK PM in dispute with King Charles over abolishing Lords"
+          "ga": "breithlá",
+          "en": "birthday",
+          "context": "Mr White's UFC staged a bloody cage fight on the White House South Lawn on Mr Trump's 80th birthday in June, and he appeared on stage with Mr Trump during his re-election victory speech in 2024.",
+          "title": "Trump 'only kidding' over press role offer to UFC boss"
         }
       ]
     },
@@ -427,16 +427,28 @@
           "title": "Oil up as Middle East attacks stoke supply uncertainty"
         },
         {
+          "ga": "ealaín",
+          "en": "art",
+          "context": "Some of my most soulful experiences have been in the audience at gigs, in art galleries, in lecture halls as an English Literature student, and in nature (the universe's own art-making).",
+          "title": "First Fortnight: Niamh Bury on the subtle art of rock collecting"
+        },
+        {
           "ga": "brabús",
           "en": "profit",
           "context": "EasyJet has today reported an almost 90% slump in annual profit, hit by soaring fuel costs and weaker travel demand, as the budget carrier moves towards a takeover by Apollo in early 2027.",
           "title": "EasyJet's annual profit plunges on higher fuel costs"
         },
         {
-          "ga": "ealaín",
-          "en": "art",
-          "context": "Some of my most soulful experiences have been in the audience at gigs, in art galleries, in lecture halls as an English Literature student, and in nature (the universe's own art-making).",
-          "title": "First Fortnight: Niamh Bury on the subtle art of rock collecting"
+          "ga": "costais",
+          "en": "costs",
+          "context": "S&P's downgrade, following the scandal surrounding CEO Jensen Huang, is unlikely to immediately disrupt Nvidia's financing arrangements, but further cuts could raise borrowing costs and affect companies relying on its financial support.",
+          "title": "S&P downgrades Nvidia by one notch amid govt concerns"
+        },
+        {
+          "ga": "bia",
+          "en": "food",
+          "context": "Patrick Hanlon and Russell Alford are freelance food and travel writers who write at gastrogays.com and can be found on social media as @gastrogays As many of us can attest, cheese is life.",
+          "title": "Say Cheese: Ireland's destination cheese counters"
         },
         {
           "ga": "scéal",
@@ -445,22 +457,16 @@
           "title": "Missed Other Voices? Five rising acts you need to see in 2027"
         },
         {
-          "ga": "méadú",
-          "en": "increase",
-          "context": "The directors state that the visitor numbers of 930,056 marked a 7% increase on visitor numbers of 869,628 for the prior year and also ahead of forecast of 819,523.",
-          "title": "Titanic Belfast delivers £5.36m profit as revenues rise"
-        },
-        {
           "ga": "féile",
           "en": "festival",
           "context": "BABYRAT have been a live highlight on every festival lineup this year, and the \"outwork everyone\" attitude has paid off with a dedicated fanbase ready to dance at the drop of a hat.",
           "title": "Missed Other Voices? Five rising acts you need to see in 2027"
         },
         {
-          "ga": "costais",
-          "en": "costs",
-          "context": "S&P's downgrade, following the scandal surrounding CEO Jensen Huang, is unlikely to immediately disrupt Nvidia's financing arrangements, but further cuts could raise borrowing costs and affect companies relying on its financial support.",
-          "title": "S&P downgrades Nvidia by one notch amid govt concerns"
+          "ga": "méadú",
+          "en": "increase",
+          "context": "The directors state that the visitor numbers of 930,056 marked a 7% increase on visitor numbers of 869,628 for the prior year and also ahead of forecast of 819,523.",
+          "title": "Titanic Belfast delivers £5.36m profit as revenues rise"
         },
         {
           "ga": "gnó",
@@ -475,34 +481,28 @@
           "title": "Inside the CCI, Ireland's cultural flagship in the heart of Paris"
         },
         {
-          "ga": "bia",
-          "en": "food",
-          "context": "Patrick Hanlon and Russell Alford are freelance food and travel writers who write at gastrogays.com and can be found on social media as @gastrogays As many of us can attest, cheese is life.",
-          "title": "Say Cheese: Ireland's destination cheese counters"
+          "ga": "beagnach",
+          "en": "almost",
+          "context": "Rocks of every shape and colour cover almost every surface, alongside a number of letters she wrote over the years.",
+          "title": "First Fortnight: Niamh Bury on the subtle art of rock collecting"
         },
         {
-          "ga": "banc",
-          "en": "bank",
-          "context": "Santander said it respected the court's December 21 ruling, but remained confident that its decision not to proceed with Orcel's appointment was the right one, adding that the cost to the bank of paying the compensation would be €26.4m.",
-          "title": "Spanish court orders Santander to pay Orcel €41.4m"
+          "ga": "boilsciú",
+          "en": "inflation",
+          "context": "US Federal Reserve policymaker forecasts for stickier inflation, and two if not three more rate hikes next year, delivered a hawkish surprise that prompted several Wall Street firms to rewrite their ⁠own forecasts.",
+          "title": "Fed raises rates, signals more increases in 2027"
         },
         {
-          "ga": "léiríonn",
-          "en": "show",
-          "context": "Mary is Missing is an Oscar-qualified Irish short film that features an ensemble of Irish intellectually disabled performers, including award-winning Irish actor and theatre maker Mark Smith – known for his semi-autobiographical one-man stage show Making a Mark – as well as Derek McSweeney, Eoghan Ashe, Ella-Jane Moore, Jackie O’Hagan, John Egan, Keith Foley, Maurice Coll, Neil Coffey, Teresa Flood, Wesley Fairbrother, Lucy Smith and Conor Begley.",
-          "title": "Mescal to produce film starring 13 intellectually disabled actors"
+          "ga": "amharclann",
+          "en": "theatre",
+          "context": "Bringing together exhibitions, music, theatre, literature and public conversations, the programme at CCI creates connections between Irish artists and European audiences.",
+          "title": "Inside the CCI, Ireland's cultural flagship in the heart of Paris"
         },
         {
           "ga": "cultúr",
           "en": "culture",
           "context": "Fresh from performing her sold-out tour The Devil's In The Dancehall in Halla na Feothanaí, Edwina Guckian represented the best of Irish storytelling culture, incorporating music and dance to tell the story of the worm that became the River Shannon.",
           "title": "Missed Other Voices? Five rising acts you need to see in 2027"
-        },
-        {
-          "ga": "leabhair",
-          "en": "books",
-          "context": "Ok, so, for the young kiddies: A Monster’s Meal by Meritxell Martí, probably one of the most entertaining picture books I’ve ever come across.",
-          "title": "Something for the Weekend: Jessica Scott-Whyte's cultural picks"
         }
       ]
     }
