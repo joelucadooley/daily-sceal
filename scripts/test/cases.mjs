@@ -492,6 +492,8 @@ await test("A word stays in English where it means something else", async () => 
     ["full", "He read the full report.", true], ["full", "There is a full moon tonight.", false],
     ["live", "They live in Galway.", true], ["live", "These are the times we live in.", false],
     ["application", "She made a planning application.", true], ["application", "It is a childcare management application.", false],
+    ["attacks", "There were attacks on the city.", true], ["attacks", "He has had two heart attacks.", false],
+    ["agency", "The space agency said so.", true], ["agency", "He joined in free agency.", false],
     ["never", "She has never lost a race.", false], ["nothing", "There is nothing to say.", false], ["no longer", "He is no longer part of the group.", false],
     ["bill", "The bill passed by 86 votes.", true], ["bill", "She played on the same bill as Bob Dylan.", false], ["bill", "He would certainly fit the bill.", false],
     ["poll", "The latest Gallup poll put the No side ahead.", true], ["poll", "He won his seat by topping the poll.", false], ["polls", "Israel heads to the polls today.", false],

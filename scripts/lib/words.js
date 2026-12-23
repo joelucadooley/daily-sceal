@@ -733,7 +733,9 @@ const ONE_MEANING = {
   // obair is a job of work, not "how will it work for you", "make light work of"
   work: set => !/^for (you|me|us|them|him|her)\b/.test(set.ahead) && set.prev !== "light",
   // ionsaí, not "heart attack"; gabháil, not "police arrest man"
-  attack: set => !/^(heart|panic|asthma|anxiety)$/.test(set.prev),
+  attack: set => !/^(heart|panic|asthma|anxiety)$/.test(set.prev), attacks: set => !/^(heart|panic|asthma|anxiety)$/.test(set.prev),
+  // gníomhaireacht is an office, not "human agency" or a player's "free agency"
+  agency: set => !/^(human|free)$/.test(set.prev),
   arrest: set => set.afterDet || !/^(\p{N}+|two|three|four|five|six|seven|eight|nine|ten|man|men|woman|women|teen\w*|suspects?|boys?|girls?|pair|trio|duo)$/u.test(set.next),
   // Headline verbs: "talks to Sarah Gilmartin", "EU plans to curb"
   talks: set => (set.detNear || !/^to \p{Lu}/u.test(set.ahead)) && !headlineVerb(set),
