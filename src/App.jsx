@@ -1099,6 +1099,23 @@ function desktopRows(rest, sectionId, cols, onPage, spares) {
   }
 }
 
+// Where the news and the place names come from, at the foot of every page.
+// Logainm's licence (CC BY 4.0) asks for the second line. The Support and
+// Privacy pages in public/ carry the same two lines.
+function Credits() {
+  return (
+    <>
+      <div>News from RTÉ · Updated daily</div>
+      <div>
+        Irish-language placename data by{" "}
+        <a href="https://www.logainm.ie/en/" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>Logainm</a>
+        {" "}© Government of Ireland and licensed under{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>CC BY 4.0</a>.
+      </div>
+    </>
+  );
+}
+
 function FeedView({ stories, loading, onStoryClick, sectionLabel, sectionId = null, highlights = false, avoidLeadId = null, spares = [] }) {
   const isDesktop = useIsDesktop();
   const cols = useGridCols(highlights);
@@ -1167,7 +1184,7 @@ function FeedView({ stories, loading, onStoryClick, sectionLabel, sectionId = nu
           Daily Scéal for iPhone ·{" "}
           <a href="https://apps.apple.com/app/id6813254896" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, fontWeight: 600, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>App Store →</a>
         </div>
-        <div>News from RTÉ · Updated daily</div>
+        <Credits />
         <div>Created by <a href="https://github.com/joelucadooley/daily-sceal" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>Joe Luca Dooley</a></div>
         <div style={{ height: "1rem" }} />
       </div>
@@ -1994,13 +2011,7 @@ function AboutView() {
       </div>
 
       <div style={{ paddingTop: 32, textAlign: "center", fontFamily: "system-ui, sans-serif", fontSize: "0.7rem", color: C.faint, lineHeight: 1.9 }}>
-        <div>News from RTÉ · Updated daily</div>
-        <div>
-          Irish-language placename data by{" "}
-          <a href="https://www.logainm.ie/en/" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>Logainm</a>
-          {" "}© Government of Ireland and licensed under{" "}
-          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>CC BY 4.0</a>.
-        </div>
+        <Credits />
         <div>
           <a href="/support.html" style={{ color: C.navy, textDecoration: "none", borderBottom: `1px solid ${C.border}` }}>Support</a>
           {" · "}
