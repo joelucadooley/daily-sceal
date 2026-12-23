@@ -736,6 +736,12 @@ const ONE_MEANING = {
   attack: set => !/^(heart|panic|asthma|anxiety)$/.test(set.prev), attacks: set => !/^(heart|panic|asthma|anxiety)$/.test(set.prev),
   // gníomhaireacht is an office, not "human agency" or a player's "free agency"
   agency: set => !/^(human|free)$/.test(set.prev),
+  // cumann is a body of people, not a link: "a festive association", "the association between them"
+  association: set => !/^(of|between)$/.test(set.next) && (set.afterDet || /^(football|housing|residents|condominium|trade|players|golf|teachers|farmers)$/.test(set.prev)),
+  // fada is a length, go leor is plenty: not "as long as a deal is done", "as many as 50"
+  long: set => !(set.prev === "as" && set.next === "as"), many: set => !(set.prev === "as" && set.next === "as"),
+  // saor, not "for free"
+  free: set => set.prev !== "for" || /^(speech|movement|trade|elections?|kicks?|travel|transport|school)$/.test(set.next),
   arrest: set => set.afterDet || !/^(\p{N}+|two|three|four|five|six|seven|eight|nine|ten|man|men|woman|women|teen\w*|suspects?|boys?|girls?|pair|trio|duo)$/u.test(set.next),
   // Headline verbs: "talks to Sarah Gilmartin", "EU plans to curb"
   talks: set => (set.detNear || !/^to \p{Lu}/u.test(set.ahead)) && !headlineVerb(set),
