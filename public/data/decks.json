@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T21:49:06.718Z",
+  "generated": "2026-12-23T21:56:18.239Z",
   "days": 206,
   "decks": [
     {
@@ -103,12 +103,6 @@
           "title": "Council of State to examine bill to remove Triple Lock"
         },
         {
-          "ga": "iarratas",
-          "en": "application",
-          "context": "Little Vista, a Dublin-based childcare management software operator that describes itself as an \"all-in-one\" childcare management application, informed affected organisations of the breach, that it said resulted in unauthorised access to data.",
-          "title": "Possible data breach at Dublin crèche software provider"
-        },
-        {
           "ga": "teaghlaigh",
           "en": "families",
           "context": "\"These are often people who have been living and working in Ireland for years, paying taxes, raising families and contributing to their communities.",
@@ -119,6 +113,12 @@
           "en": "housing",
           "context": "In a statement, he said increasing housing supply remained central to addressing the problem.",
           "title": "New Govt plan seeks earlier intervention on homelessness"
+        },
+        {
+          "ga": "iarratas",
+          "en": "application",
+          "context": "Changes to the application process for leave to bring judicial review proceedings on planning issues could deliver a time saving of around eight weeks.",
+          "title": "Planning board set for new decision-making timelines"
         },
         {
           "ga": "cáin ioncaim",

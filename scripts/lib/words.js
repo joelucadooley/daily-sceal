@@ -884,8 +884,15 @@ const ONE_MEANING = {
   // céad is a hundred years, not a snooker break; faoi, not golf's "26 under"; gníomh, not "a hard act to follow"
   century: set => !/\b(knock\w*( in)?|hit|scor\w*|compil\w*|made) a$/.test(set.run), under: set => !/^\p{N}+$/u.test(set.prev),
   act: set => !/^(each|every|opening|headline|support|musical|live|hard|tough|balancing)$/.test(set.prev) && !/\bin on the$/.test(set.run),
-  // iarratas is a form you send in, not "its application of principles"; bealach, not "by the way"
-  application: set => set.next !== "of", way: set => !/\b(by the|under)$/.test(set.run),
+  // iarratas is a form you send in, not "its application of principles" or a computer program; bealach, not "by the way"
+  application: set => set.next !== "of" && !/^(management|software|web|mobile|phone|dating|workplace|computer)$/.test(set.prev),
+  applications: set => !/^(management|software|web|mobile|phone|dating|workplace|computer)$/.test(set.prev) && !/\bplatforms and$/.test(set.run), way: set => !/\b(by the|under)$/.test(set.run),
+  // iomlán, not a full moon or "full swing"; cuid is a part, not a section of a law
+  full: set => !/^(moon|throttle|swing|stretch|time|house|stop|circle|steam|back|backs|forward)$/.test(set.next),
+  section: set => !/\b(act|bill|law|amendment|constitution)\b/i.test(set.ahead) && !/^comments?$/.test(set.prev),
+  // cónaigh is to have a home somewhere, not "live in the moment" or "the times we live in"
+  live: set => !/^(through|with|on|now|like|to|up|out|by|forever)$/.test(set.next) && !/\b(moment|life|lives)\b/.test(set.ahead) &&
+    !(set.next === "in" && /\b(times?|world|era|age|society|that) (that )?we$/.test(set.run)),
   // oscailt, not "the opening set"
   opening: set => set.next === "of" || /^(grand|official)$/.test(set.prev),
   // scaireanna, not "Rihanna shares three children"
