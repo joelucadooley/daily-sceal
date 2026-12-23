@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2026-12-23",
+  "from": "2026-12-22",
+  "source": "post",
+  "title": "Cyclist 'heartbroken' after medals stolen from car in UK",
+  "link": "https://www.rte.ie/news/ireland/2026/1222/1603739-cyclist-alice-sharpe-medals/",
+  "story": [
+    [
+      "Cyclist '",
+      0,
+      "' after ",
+      1,
+      " stolen from car in UK"
+    ],
+    [
+      "Cyclist Alice Sharpe, who represented Ireland at the Paris Olympics, has said that she is \"heartbroken\" after medals were stolen from her car in England. In a post on social ",
+      2,
+      ", she said that two silver world championship medals, two European medals and several World Cup medals were taken. The 32-year-old has appealed for ",
+      3,
+      " in getting her medals back after thieves broke into her car in Cambridge between 5.50pm and 7.10pm yesterday. \"Please can everyone share this and help me find my medals! I worked incredibly hard to achieve these medals and I am heartbroken ",
+      4,
+      " would steal them from me,\" she wrote."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Cyclist '",
+      "after": "' after medals stolen from car in UK",
+      "irish": "croíbhriste",
+      "english": "heartbroken",
+      "ga": "croíbhriste",
+      "en": "heartbroken",
+      "options": [
+        "saoránacht",
+        "taispeántas",
+        "croíbhriste",
+        "tuarascáil"
+      ]
+    },
+    {
+      "before": "Cyclist 'heartbroken' after ",
+      "after": " stolen from car in UK",
+      "irish": "boinn",
+      "english": "medals",
+      "ga": "boinn",
+      "en": "medals",
+      "options": [
+        "sheol",
+        "cultúr",
+        "cumas",
+        "boinn"
+      ]
+    },
+    {
+      "before": "In a post on social ",
+      "after": ", she said that two silver world championship medals, two European medals …",
+      "irish": "meáin",
+      "english": "media",
+      "ga": "meáin",
+      "en": "media",
+      "options": [
+        "tógáil",
+        "meáin",
+        "sheol",
+        "sagart"
+      ]
+    },
+    {
+      "before": "The 32-year-old has appealed for ",
+      "after": " in getting her medals back after thieves broke into her car in …",
+      "irish": "cabhair",
+      "english": "help",
+      "ga": "cabhair",
+      "en": "help",
+      "options": [
+        "cabhair",
+        "eaglais",
+        "trasnán",
+        "síneadh"
+      ]
+    },
+    {
+      "before": "I worked incredibly hard to achieve these medals and I am heartbroken ",
+      "after": " would steal them from me,\" she wrote.",
+      "irish": "duine éigin",
+      "english": "someone",
+      "ga": "duine éigin",
+      "en": "someone",
+      "options": [
+        "gach maidin",
+        "taighde nua",
+        "mac léinn",
+        "duine éigin"
+      ]
+    }
+  ]
+}
