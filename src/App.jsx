@@ -1117,7 +1117,17 @@ function Credits() {
   );
 }
 
-function FeedView({ stories, loading, onStoryClick, sectionLabel, sectionId = null, highlights = false, avoidLeadId = null, spares = [] }) {
+// For someone new: what the site is, and what to do. It goes once they have
+// picked a level with the slider, so regular readers don't see it.
+function Intro() {
+  return (
+    <p className="ds-intro" style={{ margin: 0, padding: "18px 0 0", fontFamily: "system-ui, sans-serif", fontSize: "0.82rem", lineHeight: 1.55, color: C.muted, textWrap: "balance" }}>
+      <strong style={{ color: C.navy }}>Learn Irish through today's news.</strong> Open a story and tap any <span style={{ color: C.amber, fontWeight: 600, whiteSpace: "nowrap" }}>gold word</span> to see the translation.
+    </p>
+  );
+}
+
+function FeedView({ stories, loading, onStoryClick, sectionLabel, sectionId = null, highlights = false, intro = false, avoidLeadId = null, spares = [] }) {
   const isDesktop = useIsDesktop();
   const cols = useGridCols(highlights);
   // Lead with the first story that is not already leading Inniu. If this
@@ -1146,6 +1156,7 @@ function FeedView({ stories, loading, onStoryClick, sectionLabel, sectionId = nu
 
       {!loading && lead && (
         <>
+          {intro && <Intro />}
           <div className="ds-lead-title-wrap">
             <StoryRow story={lead} index={0} onClick={onStoryClick} fullSummary lead />
           </div>
@@ -1842,7 +1853,7 @@ function ReadingView({ story, onBack, backLabel = "Nuacht", startLevel, onLevel 
                 onToggle={i => setActiveWord(a => a === i ? null : i)} />
             </div>
             <div style={{ paddingTop: 14, borderTop: `1px solid ${C.border}`, fontFamily: "system-ui, sans-serif", fontSize: "0.73rem", color: C.faint }}>
-              Tap any <span style={{ color: C.amber, fontWeight: 600 }}>gold word</span> to see the English
+              Tap any <span style={{ color: C.amber, fontWeight: 600 }}>gold word</span> to see the translation
             </div>
           </div>
           <button className="ds-share" onClick={handleShare} disabled={shareLoading}
@@ -2998,6 +3009,8 @@ export default function DailySceal() {
         .sceal-range { background: linear-gradient(to right, ${C.border} 0%, ${C.border} 80%, #ede8e0 80%, #f0ede8 100%) !important; }
         .sceal-sections::-webkit-scrollbar { display: none; }
         button:active { opacity: 0.7; }
+        /* The intro's first sentence has its own line until there's room for both. */
+        .ds-intro strong { display: block; }
         /* Changing tab: the navy line slides, the stories come in from the
            side of the tab picked. None of it with reduced motion. */
         .ds-tab-bar-move { transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), width 0.32s cubic-bezier(0.2, 0.8, 0.2, 1); }
@@ -3099,6 +3112,9 @@ export default function DailySceal() {
           /* The catch-all group has no one label, so each story keeps its own. */
           .ds-group-mixed .ds-cat { display: inline; }
           .ds-group-mixed .ds-meta { justify-content: space-between; }
+
+          .ds-intro { font-size: 1rem !important; }
+          .ds-intro strong { display: inline; }
 
           /* Tabs sized for a big screen: the phone sizes read as a thin
              strip across a wide page. */
@@ -3206,7 +3222,7 @@ export default function DailySceal() {
               <div key={`${viewDay || "today"}/${section}`} {...swipeHandlers}
                 className={slideFrom ? `ds-slide ds-in-${slideFrom}` : "ds-slide"}
                 onAnimationEnd={e => { if (e.target === e.currentTarget) setSlideFrom(null); }}>
-              <FeedView stories={shown} loading={dayLoading} onStoryClick={openStory} sectionLabel={sectionLabel} sectionId={section} spares={daySpares} highlights={section === "inniu"} avoidLeadId={section === "inniu" ? null : inniuLeadId} />
+              <FeedView stories={shown} loading={dayLoading} onStoryClick={openStory} sectionLabel={sectionLabel} sectionId={section} spares={daySpares} highlights={section === "inniu"} intro={section === "inniu" && !onOther && rememberedLevel() === null} avoidLeadId={section === "inniu" ? null : inniuLeadId} />
               </div>
             </>
           )}
