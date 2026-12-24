@@ -808,7 +808,7 @@ function WordChip({ part, active, onToggle }) {
         <span style={{
           position: "absolute", bottom: "calc(100% + 8px)", left: "50%", transform: "translateX(-50%)",
           background: C.navy, color: "#fff", borderRadius: 8, padding: "8px 12px",
-          whiteSpace: "nowrap", zIndex: 20, boxShadow: "0 8px 32px rgba(13,33,55,0.2)",
+          whiteSpace: "nowrap", zIndex: 70, boxShadow: "0 8px 32px rgba(13,33,55,0.2)",
           fontSize: "0.82rem", fontFamily: "system-ui, sans-serif",
           display: "flex", alignItems: "center", gap: 8,
         }}>
@@ -912,7 +912,7 @@ function SectionBar({ sections, active, onSelect }) {
     return () => window.removeEventListener("resize", onResize);
   }, [active, sections.map(s => s.id + s.label).join("|")]);
   return (
-    <nav style={{
+    <nav className="ds-tabbar" style={{
       position: "sticky", top: 0, zIndex: 50, margin: "0 -20px",
       background: "rgba(255,255,255,0.97)",
       backdropFilter: "blur(12px)", WebkitBackdropFilter: "blur(12px)",
@@ -2703,6 +2703,16 @@ export default function DailySceal() {
       ? { view: "feed", tab: "inniu" }
       : routeForLocation(window.location, TAB_IDS);
   }
+  // On a phone the heading stays at the top and the tabs stop right under it,
+  // so the styles need to know how tall it is.
+  const head = useRef(null);
+  useLayoutEffect(() => {
+    const measure = () => document.documentElement.style.setProperty("--ds-head", `${Math.floor(head.current.getBoundingClientRect().height)}px`);
+    measure();
+    const ro = typeof ResizeObserver === "function" ? new ResizeObserver(measure) : null;
+    ro?.observe(head.current);
+    return () => ro?.disconnect();
+  }, []);
   // A story address shows a spinner ("opening") until the story is found.
   const [view, setView] = useState(() => (startRoute.current.view === "story" ? "opening" : startRoute.current.view));
   const [stories, setStories] = useState(FALLBACK_STORIES);
@@ -3011,6 +3021,13 @@ export default function DailySceal() {
           }
         }
 
+        /* A phone or tablet held upright: the heading stays at the top, the
+           tabs right under it. On its side, the two would fill the screen. */
+        @media (max-width: 999px) and (orientation: portrait) {
+          .ds-head { position: sticky; top: 0; z-index: 60; }
+          .ds-tabbar { top: var(--ds-head, 0px) !important; }
+        }
+
         /* ------------------------------------------------------------------
            Desktop only. Everything below 1000px is left exactly as it was, so
            the phone layout is untouched. Above it the shell widens, the feed
@@ -3161,7 +3178,7 @@ export default function DailySceal() {
       `}</style>
 
       {/* Header */}
-      <header style={{ background: C.navy, borderBottom: `3px solid ${C.amber}` }}>
+      <header ref={head} className="ds-head" style={{ background: C.navy, borderBottom: `3px solid ${C.amber}` }}>
         <div className="ds-shell ds-head-pad" style={{ padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div>
             <div onClick={goToday} style={{ cursor: "pointer" }} role="link" tabIndex={0} onKeyDown={onActivate(goToday)}>
