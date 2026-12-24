@@ -990,7 +990,8 @@ function StoryRow({ story, index, onClick, showSummary = true, noBorder = false,
       </div>
       <h3 style={{
         margin: "0 0 10px",
-        fontSize: lead ? "clamp(1.15rem, 3.4vw, 2.5rem)" : "clamp(1rem,2.8vw,1.15rem)",
+        fontSize: lead ? "clamp(1.8rem, 3.4vw, 2.5rem)" : "clamp(1rem,2.8vw,1.15rem)",
+        overflowWrap: "break-word",
         lineHeight: lead ? 1.12 : 1.3,
         letterSpacing: lead ? "-0.015em" : "normal",
         fontWeight: 700, color: C.text, fontFamily: "Georgia, serif", transition: "color 0.15s",
