@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T08:31:09.060Z",
+  "generated": "2026-12-24T15:35:48.305Z",
   "days": 207,
   "decks": [
     {
@@ -283,6 +283,12 @@
           "title": "Russia aiming to 'destroy financial markets' - Zelensky"
         },
         {
+          "ga": "réigiún",
+          "en": "region",
+          "context": "\"Together, Brazil, Canada and Mexico will work to build a more resilient, competitive, sustainable and prosperous inter-American region, delivering concrete benefits for our citizens and contributing to a stronger future for the Americas,\" the countries said in a joint statement.",
+          "title": "Winds of change blow through Trump's G20"
+        },
+        {
           "ga": "sos cogaidh",
           "en": "ceasefire",
           "context": "The ad hoc group of 36 countries has pledged to support Ukraine financially and militarily, including, for some countries, providing security guarantees that might follow a ceasefire.",
@@ -370,12 +376,6 @@
           "ga": "trádáil",
           "en": "trade",
           "context": "The United States and China have agreed to a six-month extension of their trade truce, the Trump administration said, but the threat of further friction persisted as Beijing weighed retaliation against new US legislation curbing China's access to advanced artificial intelligence chips.",
-          "title": "US, China agree to extend trade truce for six months"
-        },
-        {
-          "ga": "geilleagar",
-          "en": "economy",
-          "context": "\"This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" the pair said.",
           "title": "US, China agree to extend trade truce for six months"
         }
       ]
