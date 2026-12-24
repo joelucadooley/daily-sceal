@@ -23,6 +23,10 @@ a:hover { opacity: 0.75; }
 
 /* Masthead */
 .ds-head { background: var(--navy); border-bottom: 3px solid var(--amber); }
+/* A phone or tablet held upright: the heading stays at the top, as on the other pages. */
+@media (max-width: 999px) and (orientation: portrait) {
+  .ds-head { position: sticky; top: 0; z-index: 60; }
+}
 .ds-head-inner {
   max-width: 640px; margin: 0 auto; padding: 16px 20px;
   display: flex; justify-content: space-between; align-items: center;
