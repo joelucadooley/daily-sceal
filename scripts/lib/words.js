@@ -664,6 +664,8 @@ const DAY = /^(mon|tues|wednes|thurs|fri|satur|sun)day$|^(jan|febr)uary$|^(march
 // time: "talks began", "plans announced", "questions today".
 const headlineVerb = set => !set.detNear && set.modifies && !/(ing|ed|ly)$/.test(set.next) &&
   !/^(begin|began|begun|come|came|fail|pass|follow|stop|remain|resume|continue|start|end|collapse|break|include|mean|show|make|go|get|take|need|held|set|put|led|due|today|tomorrow|tonight|yesterday|overnight|this|next|last|later|earlier|again|such|rather|more|amid|understood|aimed|even|once|alone|processes)$/.test(set.next);
+// "deny Kevin Mahony", "denied them a clean sheet": a keeper stops a shot, no one says it isn't so.
+const saysNo = set => !/^(him|her|them|us|me|you|\p{Lu}.*)$/u.test(set.next);
 const ONE_MEANING = {
   // oifigiúil, not "a White House official"; poiblí, not "told the public"
   official: describing, public: describing, national: describing, international: describing,
@@ -711,8 +713,10 @@ const ONE_MEANING = {
   // ábhar, not "subject to"; líon is an amount, not "number one"
   subject: set => set.next !== "to" && set.prev !== "on", number: set => set.next === "of",
   numbers: set => !/^(show-stopping|musical|dance)$/.test(set.prev) && !/\bup the$/.test(set.run),
-  // go léir, not "all over the country"; trí, not "through to the final", "break through"
-  all: set => !/^(over|about)$/.test(set.next), through: set => !!set.next && !/^(to|on|with|at|and|or|but|as|when|until|after)$/.test(set.next),
+  // go léir, not "all over the country", "after all", "first of all"; trí, not "through to the final", "break through"
+  all: set => !/^(over|about|right|intents)$/.test(set.next) &&
+    !(/\b(after|above|first of)$/.test(set.run) && !/^(the|these|those|this|that|of|his|her|its|our|their|my|your)$/.test(set.next)),
+  through: set => !!set.next && !/^(to|on|with|at|and|or|but|as|when|until|after)$/.test(set.next),
   // dúshlán, not a tackle: "a late challenge on Palmer"; codanna are pieces, not an actor's or a car's parts
   challenge: set => !/^(on|by|from)$/.test(set.next), stands: set => !/\bas (it|things)$/.test(set.run),
   parts: set => !/^(spare|quintessential|acting|leading|speaking|body|car|engine|their|his|her)$/.test(set.prev) && !/^suppliers?$/.test(set.next),
@@ -730,18 +734,34 @@ const ONE_MEANING = {
   score: set => !/^\p{Lu}/u.test(set.before) && !/['’]d$/.test(set.prev) && set.prev !== "old" && !/^\p{N}/u.test(set.next),
   // trádáil, not "trade threats", "trade-offs", "plies his trade"
   trade: set => !/^(offs?|threats|strikes|blows|barbs|insults|accusations|words|fire|places)$/.test(set.next) && !/\bpl(y|ies|ied|ying)\b/.test(set.run),
-  // obair is a job of work, not "how will it work for you", "make light work of"
-  work: set => !/^for (you|me|us|them|him|her)\b/.test(set.ahead) && set.prev !== "light",
+  // obair is a job of work, not "how will it work for you", "make light work of", "work out why"
+  work: set => !/^for (you|me|us|them|him|her)\b/.test(set.ahead) && set.prev !== "light" && set.next !== "out",
   // ionsaí, not "heart attack"; gabháil, not "police arrest man"
   attack: set => !/^(heart|panic|asthma|anxiety)$/.test(set.prev), attacks: set => !/^(heart|panic|asthma|anxiety)$/.test(set.prev),
   // gníomhaireacht is an office, not "human agency" or a player's "free agency"
   agency: set => !/^(human|free)$/.test(set.prev),
   // cumann is a body of people, not a link: "a festive association", "the association between them"
   association: set => !/^(of|between)$/.test(set.next) && (set.afterDet || /^(football|housing|residents|condominium|trade|players|golf|teachers|farmers)$/.test(set.prev)),
-  // fada is a length, go leor is plenty: not "as long as a deal is done", "as many as 50"
-  long: set => !(set.prev === "as" && set.next === "as"), many: set => !(set.prev === "as" && set.next === "as"),
+  // fada is a length, go leor is plenty: not "as long as a deal is done", "in the long run", "as many as 50"
+  long: set => !(set.prev === "as" && set.next === "as") && !(set.next === "run" && /\bin the$/.test(set.run)), many: set => !(set.prev === "as" && set.next === "as"),
   // saor, not "for free"
   free: set => set.prev !== "for" || /^(speech|movement|trade|elections?|kicks?|travel|transport|school)$/.test(set.next),
+  // Set phrases. nasc is a link, not "charged in connection with"; duine, not "meet in person"; imeacht, not "in the
+  // event of a win"; meas, not "in respect of"; cártaí, not "on the cards"; pointí are scored, not "points of view"
+  connection: set => !(set.prev === "in" && /^(with|to)$/.test(set.next)), person: set => set.prev !== "in",
+  event: set => !(set.next === "of" && /\bin the$/.test(set.run)), respect: set => !(/^(in|with)$/.test(set.prev) && /^(of|to)$/.test(set.next)),
+  cards: set => !/\bon the$/.test(set.run), points: set => !/^of view\b/.test(set.ahead),
+  // foghlaim is study, not "sad to learn of"; áit is a spot, not "in the first place", "taking place"; dún is to shut, not "rose to close to"
+  learn: set => set.next !== "of", learned: set => set.next !== "of", close: set => set.next !== "to",
+  place: set => !/\bin the first$/.test(set.run) && !/^(take|takes|taken|taking|took)$/.test(set.prev),
+  // réigiún is on a map, not "in the region of €3,000"; stát is a country, not "a state of emergency"; mór, not "by and large"
+  region: set => !(/\bin the$/.test(set.run) && /^of( \p{N}|$)/u.test(set.ahead)),
+  state: set => !/^of (?!(their|our|its) own)\p{Ll}/u.test(set.ahead), large: set => !/\bby and$/.test(set.run),
+  // séan is to say it isn't so; treo is a way to go, not a court's order; cur i láthair is a talk, not handing over a trophy
+  deny: saysNo, denied: saysNo, denies: saysNo,
+  direction: set => !/^(clear|clearer|artistic|musical|creative|stage)$/.test(set.prev) && !/^of the (court|judge)\b/i.test(set.ahead) &&
+    !/\bunder the$|\bat (\S+ ){0,3}\S+['’]s$/.test(set.run),
+  presentation: set => !/^(pre-match|match|trophy|medal|medals|award|awards|cup|cheque)$/.test(set.prev) && !/^of the \p{Lu}/u.test(set.ahead) && !/\bafter the$/.test(set.run),
   arrest: set => set.afterDet || !/^(\p{N}+|two|three|four|five|six|seven|eight|nine|ten|man|men|woman|women|teen\w*|suspects?|boys?|girls?|pair|trio|duo)$/u.test(set.next),
   // Headline verbs: "talks to Sarah Gilmartin", "EU plans to curb"
   talks: set => (set.detNear || !/^to \p{Lu}/u.test(set.ahead)) && !headlineVerb(set),
@@ -776,9 +796,10 @@ const ONE_MEANING = {
   jobs: set => !/^(household|cleaning|odd|diy|cooking|domestic|garden|gardening)$/.test(set.prev),
   spring: set => !/^(chickens?|clean\w*|to|into|up|from)$/.test(set.next),
   food: set => !/^for thought\b/.test(set.ahead), business: set => !/^(end|casual)$/.test(set.next),
-  // guthán and saoire are things, not "asks firms to phone"; comhlacht, not "parts company"
+  // guthán and saoire are things, not "asks firms to phone"; comhlacht is a business, not "parts company", "in the company of a writer"
   phone: set => set.prev !== "to", holiday: set => set.prev !== "to",
-  company: set => !/^(part|parts|parted|parting|keep|keeps|kept|keeping|good|great)$/.test(set.prev),
+  company: set => !/^(part|parts|parted|parting|keep|keeps|kept|keeping|good|great)$/.test(set.prev) &&
+    !(set.next === "of" && /\bin the$/.test(set.run)) && !/\btime in (his|her|their|your|our|my)$/.test(set.run),
   // riamh looks back, so not "all they'll ever need"
   ever: set => !/^(will|shall|would)$|['’](ll|d)$/.test(set.prev),
   // dálaí are circumstances, not illnesses or the terms of a deal
@@ -873,8 +894,8 @@ const ONE_MEANING = {
   look: set => /^(at|back|around|closely|through|inside|again)$/.test(set.next),
   // freasúra is the other side in parliament, not "their opposition to"; ordú is a command, not "running order"
   opposition: set => set.next !== "to", order: set => !/^(running|in|reverse|alphabetical|batting|pecking|working)$/.test(set.prev) && !/^of (acts|play|service|merit|business|events)\b/.test(set.ahead),
-  // brú is a push, not to push; aghaidh, not "the challenges Ireland face"; lámh, not "hand over"
-  push: set => set.detNear, hand: set => set.prev !== "to" && set.next !== "over",
+  // brú is a push, not to push; aghaidh, not "the challenges Ireland face"; lámh, not "hand over", "on hand to help"
+  push: set => set.detNear, hand: set => !/^(to|on)$/.test(set.prev) && set.next !== "over" && !/\bgames? in$/.test(set.run),
   face: set => set.afterDet || (!set.nameBefore && !/^(sides?|teams?|that|which|who|we|they|you|i|all|also|now|could|and|to|will|may|must|can)$/.test(set.prev)),
   // machnamh is thinking, not "a reflection of"; creideamh is belief, not "in good faith"; seasta, not "fixed for 9 July"
   reflection: set => set.next !== "of", faith: set => set.prev !== "good", fixed: set => set.next !== "for",
