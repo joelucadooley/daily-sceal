@@ -1,0 +1,5 @@
+# Everything may be searched.
+User-agent: *
+Disallow:
+
+Sitemap: https://dailysceal.com/sitemap.xml

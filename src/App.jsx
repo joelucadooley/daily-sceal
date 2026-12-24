@@ -9,7 +9,7 @@ import places from "../scripts/places.json";
 import {
   parseText, steadyUnits, focalFor, timeoutSignal,
   storyAddress, routeFor, routeForLocation, addressFor, withSearch, withAddresses, storyAt,
-  rememberedLevel, rememberLevel, regionIn, packGroups, placeFinder, sharpLabel,
+  rememberedLevel, rememberLevel, titleFor, regionIn, packGroups, placeFinder, sharpLabel,
   recentDays, dayLabel, dayTabLabel,
 } from "./helpers.js";
 import GameView from "./Game.jsx";
@@ -691,10 +691,6 @@ async function scanArchiveWords(days, verified, base) {
   // Verified first, then alphabetical
   return [...seen.values()].sort((a, b) => (b.verified - a.verified) || a.irish.localeCompare(b.irish));
 }
-
-// The page title from index.html; a story shows its headline there instead,
-// so bookmarks and the browser's history tell stories apart.
-const BASE_TITLE = typeof document !== "undefined" ? document.title : "Daily Scéal";
 
 // The story an address names: today's file when the day is today, otherwise
 // that day's copy in the archive. null when there is no such story.
@@ -2758,7 +2754,7 @@ export default function DailySceal() {
   // between them replaces the address rather than adding a Back step. A
   // story writes its own address when it opens (openStory).
   useEffect(() => {
-    if (view !== "reading") document.title = BASE_TITLE;
+    if (view !== "reading") document.title = titleFor({ view, tab: section });
     if (isExport || view === "reading" || view === "opening") return;
     const want = addressFor({ view, tab: section, day: onOther ? viewDay : null });
     if (window.location.pathname + window.location.hash !== want) {

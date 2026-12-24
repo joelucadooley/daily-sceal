@@ -206,6 +206,24 @@ export function routeForLocation({ pathname = "/", hash = "" } = {}, tabs = []) 
     ? route : { view: "feed", tab: "inniu" };
 }
 
+// Each page's title, so browser tabs, bookmarks and search results tell them
+// apart. scripts/pages.mjs writes the same ones into the built pages. A story
+// shows its headline instead.
+const TAB_TITLES = {
+  eire: "Éire · Learn Irish through news from Ireland",
+  sport: "Spórt · Learn Irish through sport",
+  domhan: "Domhan · Learn Irish through world news",
+  eile: "Eile · Learn Irish through business, food and film",
+};
+
+/** The title of a page other than a story. The home page's is also in index.html and the game's in public/bearnai.html (npm test checks they match). */
+export function titleFor({ view, tab } = {}) {
+  if (view === "feed" && TAB_TITLES[tab]) return TAB_TITLES[tab];
+  if (view === "about") return "Faoi · About Daily Scéal";
+  if (view === "game") return "Bearnaí · An Irish word game";
+  return "Daily Scéal · Learn Irish through today's news";
+}
+
 /** An address with the page's ?query kept, which goes before any #. */
 export function withSearch(address, search = "") {
   const i = address.indexOf("#");

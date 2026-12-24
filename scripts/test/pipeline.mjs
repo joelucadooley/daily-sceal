@@ -22,7 +22,7 @@ const { RTE_FEEDS, feedById } = await import("../feeds.js");
 const { run } = await import("../generate.js");
 const {
   fixArticle, parseText, steadyUnits, focalFor, fnv1a64, timeoutSignal,
-  storyAddress, parseStoryAddress, routeFor, routeForLocation, addressFor, withSearch, withAddresses, storyAt, rememberedLevel, rememberLevel,
+  storyAddress, parseStoryAddress, routeFor, routeForLocation, addressFor, titleFor, withSearch, withAddresses, storyAt, rememberedLevel, rememberLevel,
   regionIn, packGroups, fixedDays, focalForKey, recentDays, dayLabel, dayTabLabel, placeFinder, sharpLabel,
 } = await import("../../src/helpers.js");
 
@@ -404,6 +404,15 @@ await test("addresses are read back, and anything else is not an address", () =>
 });
 
 const TABS = ["inniu", "eire", "sport", "domhan", "eile"];
+
+await test("every page has its own title, the same as in its file", () => {
+  const titles = [...TABS.map(tab => titleFor({ view: "feed", tab })), titleFor({ view: "game" }), titleFor({ view: "about" })];
+  eq(new Set(titles).size, titles.length, "titles that differ");
+  for (const t of titles) assert(t.length <= 60, `"${t}" is cut short in search results`);
+  const inFile = f => /<title>(.*)<\/title>/.exec(readFileSync(new URL(`../../${f}`, import.meta.url), "utf8"))[1];
+  eq(inFile("index.html"), titleFor(), "index.html");
+  eq(inFile("public/bearnai.html"), titleFor({ view: "game" }), "public/bearnai.html");
+});
 
 await test("every page has an address, and the address opens that page", () => {
   const pages = [
