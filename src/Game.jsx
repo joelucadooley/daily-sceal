@@ -14,6 +14,7 @@ const C = {
 const SANS = "system-ui, sans-serif";
 const SERIF = "Georgia, serif";
 const KEY = "ds-game";
+const APP = "https://apps.apple.com/app/id6813254896";
 // How long a result shows before the next gap: longer when wrong, to see the right word.
 const PAUSE_RIGHT = 850;
 const PAUSE_WRONG = 1500;
@@ -295,6 +296,13 @@ export default function GameView({ onStories }) {
           <div aria-live="polite" style={{ fontFamily: SANS, fontSize: "0.85rem", color: C.gold, minHeight: 22, marginTop: 8 }}>
             {shared === "copied" ? "Copied ✓" : ""}
           </div>
+          {/* The site has today's game only; the iPhone app has them all. Left out on Android phones, which can't use it. */}
+          {!/Android/i.test(navigator.userAgent) && (
+            <a href={APP} target="_blank" rel="noopener noreferrer" style={{
+              display: "block", padding: "13px 8px", marginBottom: 16, borderRadius: 14, border: `1px solid ${C.border}`, background: "#fff",
+              color: C.navy, fontFamily: SANS, fontWeight: 600, fontSize: "0.92rem", textDecoration: "none",
+            }}>Play past games in the iPhone app{"\u00a0"}→</a>
+          )}
           {onStories && (
             <p style={{ fontFamily: SANS, fontSize: "0.85rem", color: C.muted, margin: "0 0 18px" }}>
               Tomorrow's words are in{" "}
