@@ -1,97 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-23",
-  "from": "2026-12-22",
+  "date": "2026-12-24",
+  "from": "2026-12-23",
   "source": "post",
-  "title": "Cyclist 'heartbroken' after medals stolen from car in UK",
-  "link": "https://www.rte.ie/news/ireland/2026/1222/1603739-cyclist-alice-sharpe-medals/",
+  "title": "Lotto jackpot worth €4m won by player in Co Kerry",
+  "link": "https://www.rte.ie/news/regional/2026/1223/1603869-lottery-win-kerry/",
   "story": [
     [
-      "Cyclist '",
+      "Lotto jackpot worth €4m won by ",
       0,
-      "' after ",
-      1,
-      " stolen from car in UK"
+      " in Co Kerry"
     ],
     [
-      "Cyclist Alice Sharpe, who represented Ireland at the Paris Olympics, has said that she is \"heartbroken\" after medals were stolen from her car in England. In a post on social ",
+      "A National Lottery player in Co Kerry has won over €4 ",
+      1,
+      " following Monday night's draw. The jackpot-winning ",
       2,
-      ", she said that two silver world championship medals, two European medals and several World Cup medals were taken. The 32-year-old has appealed for ",
+      ", worth a total of €4,094,391, was sold in Tesco at Killarney Park on Deer Park Road. The winning Quick Pick ticket was purchased on the day of the draw in the Kerry store. The winning ",
       3,
-      " in getting her medals back after thieves broke into her car in Cambridge between 5.50pm and 7.10pm yesterday. \"Please can everyone share this and help me find my medals! I worked incredibly hard to achieve these medals and I am heartbroken ",
+      " were 11, 24, 27, 28, 36, 40 and the bonus number was 22. Tesco Area Manager James Scully said there was going to be plenty to celebrate this Christmas for one household this ",
       4,
-      " would steal them from me,\" she wrote."
+      "."
     ]
   ],
   "questions": [
     {
-      "before": "Cyclist '",
-      "after": "' after medals stolen from car in UK",
-      "irish": "croíbhriste",
-      "english": "heartbroken",
-      "ga": "croíbhriste",
-      "en": "heartbroken",
+      "before": "Lotto jackpot worth €4m won by ",
+      "after": " in Co Kerry",
+      "irish": "imreoir",
+      "english": "player",
+      "ga": "imreoir",
+      "en": "player",
       "options": [
-        "saoránacht",
-        "taispeántas",
-        "croíbhriste",
-        "tuarascáil"
+        "imreoir",
+        "pinsean",
+        "cumann",
+        "samhradh"
       ]
     },
     {
-      "before": "Cyclist 'heartbroken' after ",
-      "after": " stolen from car in UK",
-      "irish": "boinn",
-      "english": "medals",
-      "ga": "boinn",
-      "en": "medals",
+      "before": "A National Lottery player in Co Kerry has won over €4 ",
+      "after": " following Monday night's draw.",
+      "irish": "milliún",
+      "english": "million",
+      "ga": "milliún",
+      "en": "million",
       "options": [
-        "sheol",
-        "cultúr",
-        "cumas",
-        "boinn"
+        "iasacht",
+        "iarthar",
+        "milliún",
+        "suirbhé"
       ]
     },
     {
-      "before": "In a post on social ",
-      "after": ", she said that two silver world championship medals, two European medals …",
-      "irish": "meáin",
-      "english": "media",
-      "ga": "meáin",
-      "en": "media",
+      "before": "The jackpot-winning ",
+      "after": ", worth a total of €4,094,391, was sold in Tesco at Killarney …",
+      "irish": "ticéad",
+      "english": "ticket",
+      "ga": "ticéad",
+      "en": "ticket",
       "options": [
-        "tógáil",
-        "meáin",
-        "sheol",
-        "sagart"
+        "ticéad",
+        "costas",
+        "leanbh",
+        "bhris"
       ]
     },
     {
-      "before": "The 32-year-old has appealed for ",
-      "after": " in getting her medals back after thieves broke into her car in …",
-      "irish": "cabhair",
-      "english": "help",
-      "ga": "cabhair",
-      "en": "help",
+      "before": "The winning ",
+      "after": " were 11, 24, 27, 28, 36, 40 and the bonus number was …",
+      "irish": "uimhreacha",
+      "english": "numbers",
+      "ga": "uimhreacha",
+      "en": "numbers",
       "options": [
-        "cabhair",
-        "eaglais",
-        "trasnán",
-        "síneadh"
+        "uimhreacha",
+        "ceisteanna",
+        "praghsanna",
+        "oifigiúil"
       ]
     },
     {
-      "before": "I worked incredibly hard to achieve these medals and I am heartbroken ",
-      "after": " would steal them from me,\" she wrote.",
-      "irish": "duine éigin",
-      "english": "someone",
-      "ga": "duine éigin",
-      "en": "someone",
+      "before": "… going to be plenty to celebrate this Christmas for one household this ",
+      "after": ".",
+      "irish": "bliain",
+      "english": "year",
+      "ga": "bliain",
+      "en": "year",
       "options": [
-        "gach maidin",
-        "taighde nua",
-        "mac léinn",
-        "duine éigin"
+        "traein",
+        "fógair",
+        "bliain",
+        "liosta"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:56:18.239Z",
-  "days": 206,
+  "generated": "2026-12-24T08:31:09.060Z",
+  "days": 207,
   "decks": [
     {
       "id": "eire",
@@ -31,12 +31,6 @@
           "title": "State-backed saving scheme sees 4% dropout rate - dept"
         },
         {
-          "ga": "reachtaíocht",
-          "en": "legislation",
-          "context": "President Catherine Connolly will consider the views of the Council of State after it met to consider legislation to remove the Triple Lock with a decision on a potential Supreme Court referral expected by tomorrow.",
-          "title": "President considers Council of State views on Triple Lock"
-        },
-        {
           "ga": "ospidéal",
           "en": "hospital",
           "context": "In Our Lady of Lourdes Hospital in Drogheda, around 400 staff will be keeping the hospital running.",
@@ -47,6 +41,12 @@
           "en": "minister",
           "context": "Israel's new foreign affairs minister, Yair Lapid, who took over the role after Benjamin Netanyahu was ousted as prime minister by Gadi Eisenkot's coalition, made the announcement earlier this afternoon.",
           "title": "Government welcomes Israel's plan to reopen Irish embassy"
+        },
+        {
+          "ga": "reachtaíocht",
+          "en": "legislation",
+          "context": "President Catherine Connolly will consider the views of the Council of State after it met to consider legislation to remove the Triple Lock with a decision on a potential Supreme Court referral expected by tomorrow.",
+          "title": "President considers Council of State views on Triple Lock"
         },
         {
           "ga": "mic léinn",
@@ -103,12 +103,6 @@
           "title": "Council of State to examine bill to remove Triple Lock"
         },
         {
-          "ga": "teaghlaigh",
-          "en": "families",
-          "context": "\"These are often people who have been living and working in Ireland for years, paying taxes, raising families and contributing to their communities.",
-          "title": "Immigration registration and renewal queries double - ICI"
-        },
-        {
           "ga": "tithíocht",
           "en": "housing",
           "context": "In a statement, he said increasing housing supply remained central to addressing the problem.",
@@ -125,6 +119,12 @@
           "en": "income tax",
           "context": "Minister for Finance Simon Harris outlined increases to tax credits as well as the standard rate cut-off point for income tax as he delivered the Budget in the Dáil today.",
           "title": "Tax changes an 'insult to workers', says Sinn Féin"
+        },
+        {
+          "ga": "práinneach",
+          "en": "urgent",
+          "context": "The Independent Living Movement of Ireland (ILMI) has called for an urgent amendment to road traffic legislation, warning that new driver number rules are infringing on the human rights of disabled people.",
+          "title": "Disability group calls for change to motor insurance law"
         }
       ]
     },
@@ -135,8 +135,14 @@
         {
           "ga": "cluiche",
           "en": "game",
-          "context": "\"Michael’s first game he was hitting everything, bit he missed a few doubles here…a bit sketchy I thought and I just stuck in,\" Anderson concluded.",
-          "title": "Anderson destroys Smith in battle of former champions"
+          "context": "\"He hasn’t trained today but we still have three days before the game so we have to wait but it is true he hasn’t trained these two days of training this week,\" Iraola said of Van Dijk.",
+          "title": "Iraola waiting on Van Dijk return to ease defensive worry"
+        },
+        {
+          "ga": "bua",
+          "en": "victory",
+          "context": "That 10-0 victory was the province's third on the bounce, following a 26-5 defeat of Zebre, and a brilliant 15-14 Champions Cup success at Bristol Bears.",
+          "title": "Farrell hungry to help Munster maintain momentum"
         },
         {
           "ga": "imreoirí",
@@ -145,28 +151,22 @@
           "title": "Captain Morris eyes new dawn for Tipperary in 2027"
         },
         {
-          "ga": "bua",
-          "en": "victory",
-          "context": "The match pitted two former world champions against each other in the last 32 but it was the newly-turned 56-year-old who had things all his own way in a rapid-fire 3-0 victory.",
-          "title": "Anderson destroys Smith in battle of former champions"
-        },
-        {
           "ga": "foireann",
           "en": "team",
-          "context": "O'Shea started the heavy Connacht championship defeat to Roscommon this year, but dropped out of the starting team with a substitute appearance against Tyrone in Round 2A of the qualifiers his 101st, and final championship outing for Mayo.",
-          "title": "O'Shea calls time on Mayo career after 18 seasons"
+          "context": "Joey Carbery will make his return to Thomond Park on Sunday after being named in Leinster's starting team for the United Rugby Championship Interpro derby against Munster.",
+          "title": "URC teams: Carbery returns to Thomond, Farrell to start"
+        },
+        {
+          "ga": "cumann",
+          "en": "club",
+          "context": "The 21-year-old came through the ranks at the Danish club after joining from FC Ebedei in his native Nigeria in February 2023.",
+          "title": "LOI transfers: Bohs bring in Midtjylland striker Musa"
         },
         {
           "ga": "cluiche ceannais",
           "en": "final",
           "context": "Ballygunner are chasing a second title on the bounce, having beaten Loughrea in last January's final.",
           "title": "Ryan hails 'phenomenal' Ballygunner grit as final beckons"
-        },
-        {
-          "ga": "cumann",
-          "en": "club",
-          "context": "The 29-year old Dundalk-born defender has made over 200 appearances for QPR since joining the club in 2021.",
-          "title": "Dunne in doubt for March window after ankle surgery"
         },
         {
           "ga": "cúl",
@@ -195,26 +195,26 @@
         {
           "ga": "sraith",
           "en": "league",
-          "context": "Their two home games against both Shamrock Rovers and St Patrick's Athletic will be moved to the recently renovated 20,600 capacity ground, suggesting that both Rovers and Pat's have already played their last league games at Dalymount Park, barring any further delays.",
-          "title": "Five LOI Dublin derbies confirmed for RDS in 2027"
+          "context": "The pacy forward won the Under-19 league three times with Midtjylland and played in the UEFA Youth League.",
+          "title": "LOI transfers: Bohs bring in Midtjylland striker Musa"
         },
         {
           "ga": "captaen",
           "en": "captain",
-          "context": "Liam Cahill has referenced his post-championship conversations with players and Morris, his new captain, revealed the frank nature of those discussions.",
-          "title": "Captain Morris eyes new dawn for Tipperary in 2027"
-        },
-        {
-          "ga": "gortú",
-          "en": "injury",
-          "context": "Dunne picked up the injury on club duty prior to the November international window.",
-          "title": "Dunne in doubt for March window after ankle surgery"
+          "context": "Liverpool head coach Andoni Iraola is hoping captain Virgil van Dijk is fit enough to return on St Stephen's Day to help ease defensive concerns.",
+          "title": "Iraola waiting on Van Dijk return to ease defensive worry"
         },
         {
           "ga": "feachtas",
           "en": "campaign",
-          "context": "Despite a short spell out with illness and a trip to Dubai, Loughnane has continued to fire in the winners, with a Thursday treble at Lingfield, two winners at Wolverhampton on Saturday and another double at Lingfield on Sunday taking him to the 288-winner mark, one short of McCoy's seasonal haul of 289, which he achieved in the 2001-02 National Hunt campaign.",
-          "title": "Loughnane surpasses McCoy's record at Wolverhampton"
+          "context": "Musa, who turns 22 next month, is Bohs' sixth new arrival ahead of the new SSE Airtricity Men's Premier Division campaign following the additions of Jad Hakiki, Clarke Oduor, Sam Sargeant, Tyreke Wilson and Andrew Wogan.",
+          "title": "LOI transfers: Bohs bring in Midtjylland striker Musa"
+        },
+        {
+          "ga": "gortú",
+          "en": "injury",
+          "context": "Munster have made three changes to the team that beat Scarlets last week with Tom Farrell (above) making his first start of the season after returning from a shoulder injury off the bench last week.",
+          "title": "URC teams: Carbery returns to Thomond, Farrell to start"
         },
         {
           "ga": "craobh",
@@ -225,8 +225,8 @@
         {
           "ga": "bhuaigh",
           "en": "won",
-          "context": "Only Littler has won a World Championship game at a younger age and 'The Archer', who dispatched Cristo Reyes 3-1 on his tournament debut six days ago, admits he is riding the crest of a wave.",
-          "title": "Teenage star Self battles back to reach the third round"
+          "context": "He won six of the first seven legs to ease into a 2-0 lead and then rallied to hold off a Barry fightback.",
+          "title": "Barry makes exit as Van Gerwen sets sights on final"
         },
         {
           "ga": "iomáint",
@@ -351,8 +351,8 @@
         {
           "ga": "dlí",
           "en": "law",
-          "context": "The bloc's foreign ministers had been expected on Monday to lift sanctions on Ms Rodriguez, imposed in 2018 over actions that the EU said \"undermined democracy and the rule of law in Venezuela\".",
-          "title": "Spain calls on EU to postpone lift on Venezuela sanctions"
+          "context": "But a new source of potential trade friction emerged as Reuters reported that China was considering broad new controls on exports of rare earth minerals, including an outright ban, if President Donald Trump signs into law US legislation passed this week that curbs exports of advanced chips and chipmaking equipment.",
+          "title": "US, China agree to extend trade truce for six months"
         },
         {
           "ga": "crainn",
@@ -367,16 +367,16 @@
           "title": "Polish riot police deployed after court chief suspended"
         },
         {
-          "ga": "ollscoil",
-          "en": "university",
-          "context": "A growing number of public school districts, college and university campuses announced they were suspending classes today, or shifting to online-only instruction for the day.",
-          "title": "California braces for widespread flooding from storm"
+          "ga": "trádáil",
+          "en": "trade",
+          "context": "The United States and China have agreed to a six-month extension of their trade truce, the Trump administration said, but the threat of further friction persisted as Beijing weighed retaliation against new US legislation curbing China's access to advanced artificial intelligence chips.",
+          "title": "US, China agree to extend trade truce for six months"
         },
         {
-          "ga": "breithlá",
-          "en": "birthday",
-          "context": "Mr White's UFC staged a bloody cage fight on the White House South Lawn on Mr Trump's 80th birthday in June, and he appeared on stage with Mr Trump during his re-election victory speech in 2024.",
-          "title": "Trump 'only kidding' over press role offer to UFC boss"
+          "ga": "geilleagar",
+          "en": "economy",
+          "context": "\"This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" the pair said.",
+          "title": "US, China agree to extend trade truce for six months"
         }
       ]
     },
@@ -387,8 +387,8 @@
         {
           "ga": "ceol",
           "en": "music",
-          "context": "\"I’m in Sweden so basically I’ve been over there playing a lot of music, I get to play live music a lot more there but it’s great to be back home on the tv.\"",
-          "title": "The Buck stops here: the return of Eddie Durkan"
+          "context": "I’m late to the Joshua Burnside party, given that I know the esteem in which he’s held on the Belfast music scene.",
+          "title": "Something for the Weekend: Brian Finnegan's cultural picks"
         },
         {
           "ga": "fás",
@@ -399,8 +399,8 @@
         {
           "ga": "margadh",
           "en": "market",
-          "context": "The ratings agency maintained a negative outlook, indicating the possibility of further downgrades, even as it said Nvidia's market position and financial strength remained strong.",
-          "title": "S&P downgrades Nvidia by one notch amid govt concerns"
+          "context": "\"China has quite a big amount of leverage here,\" said Tapas Strickland, chief market strategist at brokerage Moomoo in Sydney, since it dominates rare earth mining and export.",
+          "title": "Stocks up on Christmas Eve on US-China trade deal"
         },
         {
           "ga": "comhlacht",
@@ -411,8 +411,8 @@
         {
           "ga": "billiún",
           "en": "billion",
-          "context": "The revised offer valued Imperial at £29.87 billion.",
-          "title": "Imperial Brands rejects sweetened $38bn takeover bid"
+          "context": "Davidoff maker Imperial Brands said today it would be \"minded to recommend\" a £30.06 billion joint takeover offer from Altria and Japan Tobacco, and a regulatory deadline had been extended to allow more time for talks.",
+          "title": "Imperial Brands minded to back £30bn takeover offer"
         },
         {
           "ga": "scannán",
@@ -447,14 +447,14 @@
         {
           "ga": "bia",
           "en": "food",
-          "context": "Patrick Hanlon and Russell Alford are freelance food and travel writers who write at gastrogays.com and can be found on social media as @gastrogays As many of us can attest, cheese is life.",
-          "title": "Say Cheese: Ireland's destination cheese counters"
+          "context": "After the lead-up to Christmas and the family-filled chaos of the day itself, St Stephen's Day can feel like a welcome relief of proper rest, more festive films and, most importantly, making your way through the ample leftovers of food.",
+          "title": "What do top chefs eat on St Stephen's Day?"
         },
         {
           "ga": "scéal",
           "en": "story",
-          "context": "Fresh from performing her sold-out tour The Devil's In The Dancehall in Halla na Feothanaí, Edwina Guckian represented the best of Irish storytelling culture, incorporating music and dance to tell the story of the worm that became the River Shannon.",
-          "title": "Missed Other Voices? Five rising acts you need to see in 2027"
+          "context": "A story of lost love and a childhood crush, conjuring a world in which every decision we make has transformative power.",
+          "title": "Something for the Weekend: Brian Finnegan's cultural picks"
         },
         {
           "ga": "féile",
@@ -481,16 +481,16 @@
           "title": "Inside the CCI, Ireland's cultural flagship in the heart of Paris"
         },
         {
+          "ga": "boilsciú",
+          "en": "inflation",
+          "context": "Stocks climbed on Christmas Eve jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years.",
+          "title": "Stocks up on Christmas Eve on US-China trade deal"
+        },
+        {
           "ga": "beagnach",
           "en": "almost",
           "context": "Rocks of every shape and colour cover almost every surface, alongside a number of letters she wrote over the years.",
           "title": "First Fortnight: Niamh Bury on the subtle art of rock collecting"
-        },
-        {
-          "ga": "boilsciú",
-          "en": "inflation",
-          "context": "US Federal Reserve policymaker forecasts for stickier inflation, and two if not three more rate hikes next year, delivered a hawkish surprise that prompted several Wall Street firms to rewrite their ⁠own forecasts.",
-          "title": "Fed raises rates, signals more increases in 2027"
         },
         {
           "ga": "amharclann",
