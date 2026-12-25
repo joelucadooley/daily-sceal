@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T08:31:08.864Z",
+  "generated": "2026-12-25T08:31:08.138Z",
   "words": [
     {
       "ga": "cumas",
@@ -2585,10 +2585,6 @@
     }
   ],
   "days": {
-    "2026-12-23": {
-      "ga": "freagairt",
-      "en": "response"
-    },
     "2026-12-24": {
       "ga": "d'fhógair",
       "en": "announced"
@@ -2596,6 +2592,10 @@
     "2026-12-25": {
       "ga": "scrúduithe",
       "en": "exams"
+    },
+    "2026-12-26": {
+      "ga": "íseal",
+      "en": "low"
     }
   }
 }

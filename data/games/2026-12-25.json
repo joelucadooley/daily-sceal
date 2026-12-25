@@ -1,0 +1,97 @@
+{
+  "v": 1,
+  "date": "2026-12-25",
+  "from": "2026-12-24",
+  "source": "post",
+  "title": "Christmas Eve supermoon lights up night sky",
+  "link": "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/",
+  "story": [
+    [
+      0,
+      " supermoon lights up night sky"
+    ],
+    [
+      "The brightest and biggest supermoon of the ",
+      1,
+      " lit up the night sky in the early hours of Christmas Eve. The final ",
+      2,
+      " of 2026 appeared larger and brighter than usual when it hit peak fullness at 1.28am, when it was over 357,000km from Earth. Met Éireann said the supermoon would bring \"the highest ",
+      3,
+      " of the year\" from Christmas Day and the days after. Senior Forecaster with Met Éireann Gerry Murphy warned ",
+      4,
+      " to be aware of the high tides."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "",
+      "after": " supermoon lights up night sky",
+      "irish": "Oíche Nollag",
+      "english": "Christmas Eve",
+      "ga": "Oíche Nollag",
+      "en": "Christmas Eve",
+      "options": [
+        "Meán náisiúnta",
+        "Oíche Nollag",
+        "Bailte láidre",
+        "Laistigh de"
+      ]
+    },
+    {
+      "before": "The brightest and biggest supermoon of the ",
+      "after": " lit up the night sky in the early hours of Christmas Eve.",
+      "irish": "bliain",
+      "english": "year",
+      "ga": "bliain",
+      "en": "year",
+      "options": [
+        "bliain",
+        "Béarla",
+        "dlíthe",
+        "traein"
+      ]
+    },
+    {
+      "before": "The final ",
+      "after": " of 2026 appeared larger and brighter than usual when it hit peak …",
+      "irish": "gealach lán",
+      "english": "full moon",
+      "ga": "gealach lán",
+      "en": "full moon",
+      "options": [
+        "i gcónaí",
+        "mic léinn",
+        "gealach lán",
+        "go gairid"
+      ]
+    },
+    {
+      "before": "Met Éireann said the supermoon would bring \"the highest ",
+      "after": " of the year\" from Christmas Day and the days after.",
+      "irish": "taoidí",
+      "english": "tides",
+      "ga": "taoidí",
+      "en": "tides",
+      "options": [
+        "seilbh",
+        "ealaín",
+        "taoidí",
+        "ainmhí"
+      ]
+    },
+    {
+      "before": "Senior Forecaster with Met Éireann Gerry Murphy warned ",
+      "after": " to be aware of the high tides.",
+      "irish": "daoine",
+      "english": "people",
+      "ga": "daoine",
+      "en": "people",
+      "options": [
+        "teanga",
+        "fostaí",
+        "daoine",
+        "coiste"
+      ]
+    }
+  ]
+}
