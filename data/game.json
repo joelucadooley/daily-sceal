@@ -1,96 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-25",
-  "from": "2026-12-24",
-  "source": "post",
-  "title": "Christmas Eve supermoon lights up night sky",
-  "link": "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/",
+  "date": "2026-12-26",
+  "from": "2026-12-25",
+  "source": "auto",
+  "title": "Ukraine and Russia say truce holding despite violations",
+  "link": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/",
   "story": [
     [
+      "A 48-hour Christmas truce between Ukraine and Russia was largely holding ahead of its expiry ",
       0,
-      " supermoon lights up night sky"
-    ],
-    [
-      "The brightest and biggest supermoon of the ",
+      ", though Moscow had not yet responded to calls for an ",
       1,
-      " lit up the night sky in the early hours of Christmas Eve. The final ",
+      ". Both sides have accused each other of violations, although both countries' ",
       2,
-      " of 2026 appeared larger and brighter than usual when it hit peak fullness at 1.28am, when it was over 357,000km from Earth. Met Éireann said the supermoon would bring \"the highest ",
+      " had signalled the situation was largely calm and no major strikes took place during the second night, as of the early hours of Christmas Day. The US-brokered truce, which began late on Wednesday, is the first of three two-day ceasefires between Russia and Ukraine to coincide with Christmas, the New Year and the Orthodox Christmas celebrated in January. Ukrainian President Volodymyr Zelensky said ",
       3,
-      " of the year\" from Christmas Day and the days after. Senior Forecaster with Met Éireann Gerry Murphy warned ",
+      " that \"the situation remains calm in most sectors of the front line\", while Russia's Vladimir Putin declared that \"as of this moment, it is being observed by both sides\". Mr Zelensky and European leaders have called for the ceasefires to be extended over the entire holiday period, but when asked about the proposal, Mr Putin replied that Russia had not received \"other requests\". Both sides had reported incidents that violated the ",
       4,
-      " to be aware of the high tides."
+      " during its first day."
     ]
   ],
   "questions": [
     {
-      "before": "",
-      "after": " supermoon lights up night sky",
-      "irish": "Oíche Nollag",
-      "english": "Christmas Eve",
-      "ga": "Oíche Nollag",
-      "en": "Christmas Eve",
+      "before": "… truce between Ukraine and Russia was largely holding ahead of its expiry ",
+      "after": ", though Moscow had not yet responded to calls for an extension.",
+      "irish": "anocht",
+      "english": "tonight",
+      "ga": "anocht",
+      "en": "tonight",
       "options": [
-        "Meán náisiúnta",
-        "Oíche Nollag",
-        "Bailte láidre",
-        "Laistigh de"
+        "víreas",
+        "leanbh",
+        "daonra",
+        "anocht"
       ]
     },
     {
-      "before": "The brightest and biggest supermoon of the ",
-      "after": " lit up the night sky in the early hours of Christmas Eve.",
-      "irish": "bliain",
-      "english": "year",
-      "ga": "bliain",
-      "en": "year",
+      "before": "… expiry tonight, though Moscow had not yet responded to calls for an ",
+      "after": ".",
+      "irish": "síneadh",
+      "english": "extension",
+      "ga": "síneadh",
+      "en": "extension",
       "options": [
-        "bliain",
-        "Béarla",
-        "dlíthe",
-        "traein"
+        "oighear",
+        "milliún",
+        "réigiún",
+        "síneadh"
       ]
     },
     {
-      "before": "The final ",
-      "after": " of 2026 appeared larger and brighter than usual when it hit peak …",
-      "irish": "gealach lán",
-      "english": "full moon",
-      "ga": "gealach lán",
-      "en": "full moon",
+      "before": "Both sides have accused each other of violations, although both countries' ",
+      "after": " had signalled the situation was largely calm and no major strikes took …",
+      "irish": "ceannairí",
+      "english": "leaders",
+      "ga": "ceannairí",
+      "en": "leaders",
       "options": [
-        "i gcónaí",
-        "mic léinn",
-        "gealach lán",
-        "go gairid"
+        "múinteoir",
+        "suntasach",
+        "ceannairí",
+        "uachtarán"
       ]
     },
     {
-      "before": "Met Éireann said the supermoon would bring \"the highest ",
-      "after": " of the year\" from Christmas Day and the days after.",
-      "irish": "taoidí",
-      "english": "tides",
-      "ga": "taoidí",
-      "en": "tides",
+      "before": "Ukrainian President Volodymyr Zelensky said ",
+      "after": " that \"the situation remains calm in most sectors of the front line\", …",
+      "irish": "inné",
+      "english": "yesterday",
+      "ga": "inné",
+      "en": "yesterday",
       "options": [
-        "seilbh",
-        "ealaín",
-        "taoidí",
-        "ainmhí"
+        "plean",
+        "inné",
+        "cúirt",
+        "fear"
       ]
     },
     {
-      "before": "Senior Forecaster with Met Éireann Gerry Murphy warned ",
-      "after": " to be aware of the high tides.",
-      "irish": "daoine",
-      "english": "people",
-      "ga": "daoine",
-      "en": "people",
+      "before": "Both sides had reported incidents that violated the ",
+      "after": " during its first day.",
+      "irish": "sos cogaidh",
+      "english": "ceasefire",
+      "ga": "sos cogaidh",
+      "en": "ceasefire",
       "options": [
-        "teanga",
-        "fostaí",
-        "daoine",
-        "coiste"
+        "go gairid",
+        "níos airde",
+        "sos cogaidh",
+        "gach maidin"
       ]
     }
   ]
