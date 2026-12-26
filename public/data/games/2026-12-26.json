@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-12-26",
+  "from": "2026-12-25",
+  "source": "auto",
+  "title": "Ukraine and Russia say truce holding despite violations",
+  "link": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/",
+  "story": [
+    [
+      "A 48-hour Christmas truce between Ukraine and Russia was largely holding ahead of its expiry ",
+      0,
+      ", though Moscow had not yet responded to calls for an ",
+      1,
+      ". Both sides have accused each other of violations, although both countries' ",
+      2,
+      " had signalled the situation was largely calm and no major strikes took place during the second night, as of the early hours of Christmas Day. The US-brokered truce, which began late on Wednesday, is the first of three two-day ceasefires between Russia and Ukraine to coincide with Christmas, the New Year and the Orthodox Christmas celebrated in January. Ukrainian President Volodymyr Zelensky said ",
+      3,
+      " that \"the situation remains calm in most sectors of the front line\", while Russia's Vladimir Putin declared that \"as of this moment, it is being observed by both sides\". Mr Zelensky and European leaders have called for the ceasefires to be extended over the entire holiday period, but when asked about the proposal, Mr Putin replied that Russia had not received \"other requests\". Both sides had reported incidents that violated the ",
+      4,
+      " during its first day."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "… truce between Ukraine and Russia was largely holding ahead of its expiry ",
+      "after": ", though Moscow had not yet responded to calls for an extension.",
+      "irish": "anocht",
+      "english": "tonight",
+      "ga": "anocht",
+      "en": "tonight",
+      "options": [
+        "víreas",
+        "leanbh",
+        "daonra",
+        "anocht"
+      ]
+    },
+    {
+      "before": "… expiry tonight, though Moscow had not yet responded to calls for an ",
+      "after": ".",
+      "irish": "síneadh",
+      "english": "extension",
+      "ga": "síneadh",
+      "en": "extension",
+      "options": [
+        "oighear",
+        "milliún",
+        "réigiún",
+        "síneadh"
+      ]
+    },
+    {
+      "before": "Both sides have accused each other of violations, although both countries' ",
+      "after": " had signalled the situation was largely calm and no major strikes took …",
+      "irish": "ceannairí",
+      "english": "leaders",
+      "ga": "ceannairí",
+      "en": "leaders",
+      "options": [
+        "múinteoir",
+        "suntasach",
+        "ceannairí",
+        "uachtarán"
+      ]
+    },
+    {
+      "before": "Ukrainian President Volodymyr Zelensky said ",
+      "after": " that \"the situation remains calm in most sectors of the front line\", …",
+      "irish": "inné",
+      "english": "yesterday",
+      "ga": "inné",
+      "en": "yesterday",
+      "options": [
+        "plean",
+        "inné",
+        "cúirt",
+        "fear"
+      ]
+    },
+    {
+      "before": "Both sides had reported incidents that violated the ",
+      "after": " during its first day.",
+      "irish": "sos cogaidh",
+      "english": "ceasefire",
+      "ga": "sos cogaidh",
+      "en": "ceasefire",
+      "options": [
+        "go gairid",
+        "níos airde",
+        "sos cogaidh",
+        "gach maidin"
+      ]
+    }
+  ]
+}
