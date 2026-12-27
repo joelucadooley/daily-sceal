@@ -1,94 +1,94 @@
 {
   "v": 1,
-  "date": "2026-12-26",
-  "from": "2026-12-25",
+  "date": "2026-12-27",
+  "from": "2026-12-26",
   "source": "auto",
-  "title": "Ukraine and Russia say truce holding despite violations",
-  "link": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/",
+  "title": "Households to spend an extra €1,040 in December - report",
+  "link": "https://www.rte.ie/news/business/2026/1223/1603828-household-spending-december/",
   "story": [
     [
-      "A 48-hour Christmas truce between Ukraine and Russia was largely holding ahead of its expiry ",
+      "Consumers are expected to spend an additional €2 billion this ",
       0,
-      ", though Moscow had not yet responded to calls for an ",
+      ", equivalent to approximately €1,040 in additional spending per household, according to new research. Retail Ireland's Christmas Monitor has forecast that ",
       1,
-      ". Both sides have accused each other of violations, although both countries' ",
+      " is expected to increase by 3.7% in December 2026, compared with December 2025. The Ibec ",
       2,
-      " had signalled the situation was largely calm and no major strikes took place during the second night, as of the early hours of Christmas Day. The US-brokered truce, which began late on Wednesday, is the first of three two-day ceasefires between Russia and Ukraine to coincide with Christmas, the New Year and the Orthodox Christmas celebrated in January. Ukrainian President Volodymyr Zelensky said ",
+      ", representing the retail sector, has assessed retail trading trends and spending projections for the Christmas period based on economic analysis. One-in-three consumers are expected to spend more this Christmas, up from 21% last ",
       3,
-      " that \"the situation remains calm in most sectors of the front line\", while Russia's Vladimir Putin declared that \"as of this moment, it is being observed by both sides\". Mr Zelensky and European leaders have called for the ceasefires to be extended over the entire holiday period, but when asked about the proposal, Mr Putin replied that Russia had not received \"other requests\". Both sides had reported incidents that violated the ",
+      ", while a further 37% expect to spend the same amount. The ",
       4,
-      " during its first day."
+      " carried out by Retail Ireland and Amárach Research notes much of the forecasted increase in spending is likely to be in response to continued inflation."
     ]
   ],
   "questions": [
     {
-      "before": "… truce between Ukraine and Russia was largely holding ahead of its expiry ",
-      "after": ", though Moscow had not yet responded to calls for an extension.",
-      "irish": "anocht",
-      "english": "tonight",
-      "ga": "anocht",
-      "en": "tonight",
+      "before": "Consumers are expected to spend an additional €2 billion this ",
+      "after": ", equivalent to approximately €1,040 in additional spending per household, according to …",
+      "irish": "mí",
+      "english": "month",
+      "ga": "mí",
+      "en": "month",
       "options": [
-        "víreas",
-        "leanbh",
-        "daonra",
-        "anocht"
+        "meán",
+        "mí",
+        "óg",
+        "tír"
       ]
     },
     {
-      "before": "… expiry tonight, though Moscow had not yet responded to calls for an ",
-      "after": ".",
-      "irish": "síneadh",
-      "english": "extension",
-      "ga": "síneadh",
-      "en": "extension",
+      "before": "Retail Ireland's Christmas Monitor has forecast that ",
+      "after": " is expected to increase by 3.7% in December 2026, compared with December …",
+      "irish": "caiteachas",
+      "english": "spending",
+      "ga": "caiteachas",
+      "en": "spending",
       "options": [
-        "oighear",
-        "milliún",
-        "réigiún",
-        "síneadh"
+        "caiteachas",
+        "custaiméir",
+        "cothabháil",
+        "eagraíocht"
       ]
     },
     {
-      "before": "Both sides have accused each other of violations, although both countries' ",
-      "after": " had signalled the situation was largely calm and no major strikes took …",
-      "irish": "ceannairí",
-      "english": "leaders",
-      "ga": "ceannairí",
-      "en": "leaders",
+      "before": "The Ibec ",
+      "after": ", representing the retail sector, has assessed retail trading trends and spending …",
+      "irish": "grúpa",
+      "english": "group",
+      "ga": "grúpa",
+      "en": "group",
       "options": [
-        "múinteoir",
-        "suntasach",
-        "ceannairí",
-        "uachtarán"
+        "óstán",
+        "roinn",
+        "grúpa",
+        "fiach"
       ]
     },
     {
-      "before": "Ukrainian President Volodymyr Zelensky said ",
-      "after": " that \"the situation remains calm in most sectors of the front line\", …",
-      "irish": "inné",
-      "english": "yesterday",
-      "ga": "inné",
-      "en": "yesterday",
+      "before": "… consumers are expected to spend more this Christmas, up from 21% last ",
+      "after": ", while a further 37% expect to spend the same amount.",
+      "irish": "bliain",
+      "english": "year",
+      "ga": "bliain",
+      "en": "year",
       "options": [
-        "plean",
-        "inné",
-        "cúirt",
-        "fear"
+        "cultúr",
+        "bliain",
+        "éirigh",
+        "páistí"
       ]
     },
     {
-      "before": "Both sides had reported incidents that violated the ",
-      "after": " during its first day.",
-      "irish": "sos cogaidh",
-      "english": "ceasefire",
-      "ga": "sos cogaidh",
-      "en": "ceasefire",
+      "before": "The ",
+      "after": " carried out by Retail Ireland and Amárach Research notes much of the …",
+      "irish": "taighde",
+      "english": "research",
+      "ga": "taighde",
+      "en": "research",
       "options": [
-        "go gairid",
-        "níos airde",
-        "sos cogaidh",
-        "gach maidin"
+        "aslonnú",
+        "polasaí",
+        "billiún",
+        "taighde"
       ]
     }
   ]
