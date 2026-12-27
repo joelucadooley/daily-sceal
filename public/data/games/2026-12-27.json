@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-12-27",
+  "from": "2026-12-26",
+  "source": "auto",
+  "title": "Households to spend an extra €1,040 in December - report",
+  "link": "https://www.rte.ie/news/business/2026/1223/1603828-household-spending-december/",
+  "story": [
+    [
+      "Consumers are expected to spend an additional €2 billion this ",
+      0,
+      ", equivalent to approximately €1,040 in additional spending per household, according to new research. Retail Ireland's Christmas Monitor has forecast that ",
+      1,
+      " is expected to increase by 3.7% in December 2026, compared with December 2025. The Ibec ",
+      2,
+      ", representing the retail sector, has assessed retail trading trends and spending projections for the Christmas period based on economic analysis. One-in-three consumers are expected to spend more this Christmas, up from 21% last ",
+      3,
+      ", while a further 37% expect to spend the same amount. The ",
+      4,
+      " carried out by Retail Ireland and Amárach Research notes much of the forecasted increase in spending is likely to be in response to continued inflation."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Consumers are expected to spend an additional €2 billion this ",
+      "after": ", equivalent to approximately €1,040 in additional spending per household, according to …",
+      "irish": "mí",
+      "english": "month",
+      "ga": "mí",
+      "en": "month",
+      "options": [
+        "meán",
+        "mí",
+        "óg",
+        "tír"
+      ]
+    },
+    {
+      "before": "Retail Ireland's Christmas Monitor has forecast that ",
+      "after": " is expected to increase by 3.7% in December 2026, compared with December …",
+      "irish": "caiteachas",
+      "english": "spending",
+      "ga": "caiteachas",
+      "en": "spending",
+      "options": [
+        "caiteachas",
+        "custaiméir",
+        "cothabháil",
+        "eagraíocht"
+      ]
+    },
+    {
+      "before": "The Ibec ",
+      "after": ", representing the retail sector, has assessed retail trading trends and spending …",
+      "irish": "grúpa",
+      "english": "group",
+      "ga": "grúpa",
+      "en": "group",
+      "options": [
+        "óstán",
+        "roinn",
+        "grúpa",
+        "fiach"
+      ]
+    },
+    {
+      "before": "… consumers are expected to spend more this Christmas, up from 21% last ",
+      "after": ", while a further 37% expect to spend the same amount.",
+      "irish": "bliain",
+      "english": "year",
+      "ga": "bliain",
+      "en": "year",
+      "options": [
+        "cultúr",
+        "bliain",
+        "éirigh",
+        "páistí"
+      ]
+    },
+    {
+      "before": "The ",
+      "after": " carried out by Retail Ireland and Amárach Research notes much of the …",
+      "irish": "taighde",
+      "english": "research",
+      "ga": "taighde",
+      "en": "research",
+      "options": [
+        "aslonnú",
+        "polasaí",
+        "billiún",
+        "taighde"
+      ]
+    }
+  ]
+}
