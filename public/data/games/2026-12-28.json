@@ -1,0 +1,95 @@
+{
+  "v": 1,
+  "date": "2026-12-28",
+  "from": "2026-12-27",
+  "source": "auto",
+  "title": "Rich provincial form tees up intriguing interpro slate",
+  "link": "https://www.rte.ie/sport/rugby/2026/1226/1604070-rich-provincial-form-tees-up-intriguing-interpro-slate/",
+  "story": [
+    [
+      "After a stuttering start to the season, the Irish provinces have been humming since their return to action after the Nations Championship break. Eleven wins from 12 ",
+      0,
+      " in all competitions, with Munster, Connacht and Ulster each winning three in a row, while Leinster's shock defeat to Sale Sharks in the Investec Campions Cup is the only blot on the copybook of the provincial sides over these last three weekends, but Leo Cullen's side sat top of the URC table over Christmas thanks to bonus-point wins against Ospreys and Glasgow Warriors. With back-to-back rounds of derbies over the next two weekends, those winning runs are going to be broken up, but the form of the four provinces makes for an enticing block of festive Interpros. The ",
+      1,
+      " Christmas derby, as always, will be at Thomond Park this evening, where a sold-out ",
+      2,
+      " will travel to see if Munster can end their long wait for a home win against their big rivals Leinster. Leinster rarely win easily at Thomond Park, but they still find a way to win in Limerick. They've won seven in a row away to Munster dating back to 2018, and aside from a 28-7 stuffing two ",
+      3,
+      " ago, their winning margins since 2022 have been by one point, five points, six points and five points. In recent seasons, this fixture has been the last thing Munster needed, often stuck in a rut of poor form and injuries, and while Clayton McMillan is still without a large number of key ",
+      4,
+      " for this evening's renewal, they have reeled off three consecutive wins and shown plenty of steel this month, more of which will be needed if they're to get a first home win against Leinster since 2018."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Eleven wins from 12 ",
+      "after": " in all competitions, with Munster, Connacht and Ulster each winning three in …",
+      "irish": "cluichí",
+      "english": "games",
+      "ga": "cluichí",
+      "en": "games",
+      "options": [
+        "árachas",
+        "croílár",
+        "earrach",
+        "cluichí"
+      ]
+    },
+    {
+      "before": "The ",
+      "after": " Christmas derby, as always, will be at Thomond Park this evening, where …",
+      "irish": "suntasach",
+      "english": "standout",
+      "ga": "suntasach",
+      "en": "standout",
+      "options": [
+        "fadliosta",
+        "tráchtála",
+        "suntasach",
+        "caiteachas"
+      ]
+    },
+    {
+      "before": "… as always, will be at Thomond Park this evening, where a sold-out ",
+      "after": " will travel to see if Munster can end their long wait for …",
+      "irish": "slua",
+      "english": "crowd",
+      "ga": "slua",
+      "en": "crowd",
+      "options": [
+        "slua",
+        "coir",
+        "carr",
+        "gnó"
+      ]
+    },
+    {
+      "before": "… Munster dating back to 2018, and aside from a 28-7 stuffing two ",
+      "after": " ago, their winning margins since 2022 have been by one point, five …",
+      "irish": "blianta",
+      "english": "years",
+      "ga": "blianta",
+      "en": "years",
+      "options": [
+        "costais",
+        "eitleán",
+        "torthaí",
+        "blianta"
+      ]
+    },
+    {
+      "before": "… and while Clayton McMillan is still without a large number of key ",
+      "after": " for this evening's renewal, they have reeled off three consecutive wins and …",
+      "irish": "imreoirí",
+      "english": "players",
+      "ga": "imreoirí",
+      "en": "players",
+      "options": [
+        "leigheas",
+        "imreoirí",
+        "buaiteoir",
+        "ollscoil"
+      ]
+    }
+  ]
+}
