@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T08:31:12.367Z",
-  "days": 211,
+  "generated": "2026-12-29T08:31:09.738Z",
+  "days": 212,
   "decks": [
     {
       "id": "eire",
@@ -25,16 +25,16 @@
           "title": "Fórsa suspends planned Aer Lingus strike action"
         },
         {
+          "ga": "aire",
+          "en": "minister",
+          "context": "Former taoiseach John Bruton told communications minister Michael Lowry US bidders needed to know the awarding of the State's second mobile phone licence to businessman Denis O'Brien in 1995 was \"independent and transparent\", after a number of \"prestigious\" firms sought more information on what happened.",
+          "title": "Lowry was asked on transparency of awarding Esat contract"
+        },
+        {
           "ga": "scéim",
           "en": "scheme",
           "context": "A State-backed saving scheme for employees who do not have a workplace pension has seen a dropout rate of just under 4%, the Department of Social Protection has confirmed.",
           "title": "State-backed saving scheme sees 4% dropout rate - dept"
-        },
-        {
-          "ga": "aire",
-          "en": "minister",
-          "context": "At the time of the closure, then-foreign minister and right wing politician Gideon Saar claimed it was made due to the \"extreme anti-Israel policies of the Irish Government\" - a hotly disputed claim repeatedly rejected by Taoiseach Micheal Martin and Tánaiste Simon Harris who have said Ireland has simply stood up for innocent people in Palestine and Gaza.",
-          "title": "Ministers initially opposed Israeli embassy in Dublin"
         },
         {
           "ga": "ospidéal",
@@ -49,16 +49,16 @@
           "title": "President considers Council of State views on Triple Lock"
         },
         {
-          "ga": "daoine óga",
-          "en": "young people",
-          "context": "Mental health support and advice for young people aged 12-25.",
-          "title": "Helplines to help you this Christmas"
-        },
-        {
           "ga": "mic léinn",
           "en": "students",
           "context": "Thirty-nine students from Gaza are due to arrive in Ireland this morning in the latest evacuation from Gaza to be supported by Ireland.",
           "title": "Over 30 students from Gaza due to arrive in Ireland"
+        },
+        {
+          "ga": "daoine óga",
+          "en": "young people",
+          "context": "Mental health support and advice for young people aged 12-25.",
+          "title": "Helplines to help you this Christmas"
         },
         {
           "ga": "dlíthiúil",
@@ -141,20 +141,26 @@
         {
           "ga": "bua",
           "en": "victory",
-          "context": "Many are expecting Cheltenham Gold Cup hero Gaelic Warrior to reverse that form stepping back up to an extended three miles at Leopardstown, but it is significant that his only victory in five visits to the Dublin circuit came in a handicap hurdle almost four years ago.",
-          "title": "Mullins rolls out big guns for Savills Chase showdown"
+          "context": "Ipswich are bottom of the Premier League on 13 points after an 11-match winless run, with their last victory having come against Fulham on 10 October.",
+          "title": "Ipswich in talks with Corberan to fill managerial vacancy"
         },
         {
           "ga": "imreoirí",
           "en": "players",
-          "context": "USA boss Emma Hayes used the double-header to look at her NWSL-based players but the Americans were still a class apart, cruising to a couple of 4-0 wins in Denver and Cincinnati where the heat and humidity left some Irish players \"begging to come off\", according to Ward.",
-          "title": "Seven steps to heaven: How Ireland made it to Brazil"
+          "context": "\"Very good coach, they have recruitment very good, a great squad, great players but also the environment is important there.",
+          "title": "De Zerbi feels old club Brighton are title contenders"
         },
         {
           "ga": "foireann",
           "en": "team",
-          "context": "\"It will be very far from straightforward, very dangerous, because again with Palace, where they are in the league right now, they're not playing or competing like a team which is in that position.",
-          "title": "Arteta on red alert ahead of trip to 'dangerous' Palace"
+          "context": "Same backroom team as before although former Dublin manager Pat Gilroy is expected to work with the panel at times, albeit in an ad-hoc arrangement rather than as part of the management team.",
+          "title": "2027 football management guide: Counties make fresh start"
+        },
+        {
+          "ga": "cumann",
+          "en": "club",
+          "context": "De Zerbi left the Amex Stadium in the summer of 2024 and Fabian Hurzeler has built on the foundations laid by the Italian to push the south-coast club firmly into Champions League qualification contention this term.",
+          "title": "De Zerbi feels old club Brighton are title contenders"
         },
         {
           "ga": "cluiche ceannais",
@@ -163,22 +169,16 @@
           "title": "Dominant Littler marches on as Greaves makes history"
         },
         {
-          "ga": "cumann",
-          "en": "club",
-          "context": "Given their current plight, Ipswich are keen to have a manager installed as quickly as possible, and talks over the past 72 hours did not accelerate in the way those at the club might have wanted.",
-          "title": "Ex-Ireland assistant Barry's Ipswich move falls through"
-        },
-        {
           "ga": "cúl",
           "en": "goal",
-          "context": "The point moves Palace above Ipswich on goal difference after Manchester United earlier saw off Nottingham Forest.",
-          "title": "Arteta: 'We need to look at ourselves in the mirror'"
+          "context": "Tielemans fired United ahead early in the second half and minutes later Rashford wrapped things up by lasering home his first goal for his boyhood club in 756 days.",
+          "title": "Tielemans backs Rashford to deliver further for United"
         },
         {
           "ga": "bainisteoir",
           "en": "manager",
-          "context": "Fact To File, Kaid d’Authie and Gavin Cromwell’s 2025 Cheltenham Gold Cup winner Inothewayurthinkin all carry the colours of JP McManus, whose racing manager Frank Berry said: \"Fact To File is very good round Leopardstown and I thought Kaid d’Authie ran a cracker in the Durkan on his first run back.",
-          "title": "Mullins rolls out big guns for Savills Chase showdown"
+          "context": "Same backroom team as before although former Dublin manager Pat Gilroy is expected to work with the panel at times, albeit in an ad-hoc arrangement rather than as part of the management team.",
+          "title": "2027 football management guide: Counties make fresh start"
         },
         {
           "ga": "curaidh",
@@ -201,14 +201,14 @@
         {
           "ga": "gortú",
           "en": "injury",
-          "context": "The Jets, who are already out of the post-season picture, overcame the loss of quarter-back Geno Smith with a knee injury in the first quarter to crush their AFC East rivals.",
-          "title": "NFL: Play-off chasing Patriots stunned by Jets thrashing"
+          "context": "Narciso Has, a Grade One winner over hurdles before his juvenile season was cut short by injury, got the better of a protracted duel stablemate King Rasko Grey on his chasing debut at Fairyhouse last month.",
+          "title": "Classy Narciso Has takes Faugheen Chase at Limerick"
         },
         {
           "ga": "feachtas",
           "en": "campaign",
-          "context": "Katie McCabe was left at home to recover from a gruelling campaign (she'd just won the Champions League with Arsenal), while Denise O'Sullivan also missed the games.",
-          "title": "Seven steps to heaven: How Ireland made it to Brazil"
+          "context": "Teenager Archie Self's debut World Championship campaign ended as veteran Andrew Gilding defied illness to reach the last 16 for the first time.",
+          "title": "Self's debut World Championship run ended by Gilding"
         },
         {
           "ga": "captaen",
@@ -243,8 +243,8 @@
         {
           "ga": "taispeáint",
           "en": "display",
-          "context": "Their misses off the tee were the only concern in an otherwise dominant display, with two tries inside six minutes sending them on their way, while they had their bons-point wrapped up before the break.",
-          "title": "Leinster 'intensity' pleases Cullen in Glasgow thrashing"
+          "context": "The 56-year-old sat down in front of reporters after swatting Justin Hood aside 4-1 in a brilliant display.",
+          "title": "Anderson keeps card close to chest after easing past Hood"
         },
         {
           "ga": "scór",
@@ -273,8 +273,8 @@
         {
           "ga": "príomhchathair",
           "en": "capital",
-          "context": "The move came after Hezbollah supporters yesterday carried out their most extensive roadblocks since the protests began, barricading major roads in and around the capital for more than six hours as smoke from burning tyres covered Beirut and passengers were forced to walk the final stretch to the international airport.",
-          "title": "Hezbollah suspends Lebanon protests for Christmas"
+          "context": "Mr Trump announced before dawn yesterday that he had ordered a strike on a naval shipyard in the Cuban capital, as his administration argued that the impoverished island's drone programme posed a threat to US national security.",
+          "title": "Cuba defiant as Trump threatens more US attacks"
         },
         {
           "ga": "sos cogaidh",
@@ -387,8 +387,8 @@
         {
           "ga": "ceol",
           "en": "music",
-          "context": "\"I also got to have some fun, which is really nice because sometimes in the music industry, things are taken so seriously.",
-          "title": "Alexandra Burke wins The Masked Singer Christmas Special"
+          "context": "US singer Frank Ocean has shared a new song on Instagram, marking a rare return to music for the Grammy-winning artist.",
+          "title": "Frank Ocean shares first new song in years"
         },
         {
           "ga": "fás",
@@ -397,16 +397,16 @@
           "title": "ECB likely to pause rate hikes at next meeting"
         },
         {
+          "ga": "billiún",
+          "en": "billion",
+          "context": "Avengers: Doomsday has surpassed $1.5 billion at the worldwide box office after just two weekends in cinemas.",
+          "title": "Avengers: Doomsday passes $1.5bn at global box office"
+        },
+        {
           "ga": "margadh",
           "en": "market",
           "context": "Its shares resumed trading on the Thai stock market in August last year after emerging from ‌debt restructuring.",
           "title": "Thai Airways appoints first female CEO"
-        },
-        {
-          "ga": "billiún",
-          "en": "billion",
-          "context": "The latest instalment in the MCU was released on 16 December and has since grossed more than 1.0 billion dollars globally.",
-          "title": "Avengers directors push back against bad reviews"
         },
         {
           "ga": "comhlacht",
@@ -417,8 +417,8 @@
         {
           "ga": "scannán",
           "en": "film",
-          "context": "Mixing profundity and profanity, Kneecap's semi-autobiographical film charts the genesis of the Derry-Belfast rap trio of Móglaí Bap, Mo Chara, and DJ Próvaí and co-stars Michael Fassbender and Simone Kirby.",
-          "title": "What's on - TV highlights for Monday"
+          "context": "Among the cast is Leitrim actor and former Late Late Toy Show star Leo Earley, who plays Hogwarts student Seamus Finnigan, a role previously played by fellow Irish actor Devon Murray in the film franchise.",
+          "title": "Harry Potter premiere breaks HBO audience record"
         },
         {
           "ga": "praghsanna",
@@ -439,6 +439,12 @@
           "title": "EasyJet's annual profit plunges on higher fuel costs"
         },
         {
+          "ga": "scéal",
+          "en": "story",
+          "context": "\"The embrace of this story across the world exceeded even our highest expectations,\" said Casey Bloys, co-chair and chief content officer of Skydance’s direct-to-consumer division.",
+          "title": "Harry Potter premiere breaks HBO audience record"
+        },
+        {
           "ga": "costais",
           "en": "costs",
           "context": "Aside from the typical outgoings that are necessary for a company to reach its goals, specific costs within the usual groupings such as utilities, labour and security have seen companies come increasingly under pressure in 2026.",
@@ -451,16 +457,10 @@
           "title": "3 genius recipes to use up your Christmas leftovers"
         },
         {
-          "ga": "scéal",
-          "en": "story",
-          "context": "In a post on her story, accompanied by an image of her smiling at the child in front of a Christmas tree, Swank added: \"Best Christmas gift ever.\"",
-          "title": "Hilary Swank announces birth of third child at 52"
-        },
-        {
           "ga": "gnó",
           "en": "business",
-          "context": "This week, ECB supervisory board member Anneli Tuominen, in an interview with German business daily Handelsblatt, added another reason to keep cash on hand: cyberattacks that paralyse banks' computer systems.",
-          "title": "Will increased cyber attacks encourage more use of cash?"
+          "context": "The business was expanded by his nephew John Bishop Earley and brother William, who became the main driving force behind the business.",
+          "title": "The stained glass of Earley Studios: a window unto Irish devotion"
         },
         {
           "ga": "méadú",
@@ -487,16 +487,16 @@
           "title": "Inside the CCI, Ireland's cultural flagship in the heart of Paris"
         },
         {
+          "ga": "beagnach",
+          "en": "almost",
+          "context": "The untitled Christmas-themed track, which runs for almost six minutes, was shared on Sunday alongside footage of Ocean singing along to the song as he drives.",
+          "title": "Frank Ocean shares first new song in years"
+        },
+        {
           "ga": "amharclann",
           "en": "theatre",
           "context": "Whether you’re a devoted musical theatre fan or simply fancy being transported somewhere altogether more colourful for a couple of hours, you’re in for a treat.",
           "title": "What's on - the best of St Stephen's Day TV"
-        },
-        {
-          "ga": "beagnach",
-          "en": "almost",
-          "context": "According to new research from the Competition and Consumer Protection Commission (CCPC), one in 10 women said they would never use an unwanted gift, while almost double the amount of men (19%) said the same.",
-          "title": "Regift, donate or dump: What to do with unwanted Christmas gifts?"
         },
         {
           "ga": "teicneolaíocht",
