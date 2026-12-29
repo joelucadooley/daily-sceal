@@ -1,0 +1,97 @@
+{
+  "v": 1,
+  "date": "2026-12-29",
+  "from": "2026-12-28",
+  "source": "post",
+  "title": "US launches 'precision strike' on Cuba, Trump says",
+  "link": "https://www.rte.ie/news/world/2026/1228/1604148-cuba-us-legislators/",
+  "story": [
+    [
+      "US launches '",
+      0,
+      "' on ",
+      1,
+      ", Trump says"
+    ],
+    [
+      2,
+      " President Donald Trump said that the US had struck military ",
+      3,
+      " and destroyed offensive drones in Cuba's capital Havana after long threatening its communist leadership. \"Our ",
+      4,
+      " on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed,\" Mr Trump added in his Truth Social post, saying a military facility and naval shipyard were hit."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "US launches '",
+      "after": "' on Cuba, Trump says",
+      "irish": "ionsaí beacht",
+      "english": "precision strike",
+      "ga": "ionsaí beacht",
+      "en": "precision strike",
+      "options": [
+        "ionsaí beacht",
+        "níos airde",
+        "leideanna taistil",
+        "cánacha gnó"
+      ]
+    },
+    {
+      "before": "US launches 'precision strike' on ",
+      "after": ", Trump says",
+      "irish": "Cúba",
+      "english": "Cuba",
+      "ga": "Cúba",
+      "en": "Cuba",
+      "options": [
+        "Feirm",
+        "Cúba",
+        "Vóta",
+        "Saor"
+      ]
+    },
+    {
+      "before": "",
+      "after": " President Donald Trump said that the US had struck military facilities and …",
+      "irish": "Stáit Aontaithe",
+      "english": "US",
+      "ga": "Stáit Aontaithe",
+      "en": "US",
+      "options": [
+        "Foireann chosanta",
+        "Cuairt oifigiúil",
+        "Scrúdú teanga",
+        "Stáit Aontaithe"
+      ]
+    },
+    {
+      "before": "US President Donald Trump said that the US had struck military ",
+      "after": " and destroyed offensive drones in Cuba's capital Havana after long threatening its …",
+      "irish": "áiseanna",
+      "english": "facilities",
+      "ga": "áiseanna",
+      "en": "facilities",
+      "options": [
+        "dídeanaí",
+        "áiseanna",
+        "gortaigh",
+        "iarratas"
+      ]
+    },
+    {
+      "before": "\"Our ",
+      "after": " on Cuba was completely successful, and all offensive weapons, of which there …",
+      "irish": "ionsaí",
+      "english": "strike",
+      "ga": "ionsaí",
+      "en": "strike",
+      "options": [
+        "ionsaí",
+        "tógáil",
+        "nuacht",
+        "fómhar"
+      ]
+    }
+  ]
+}
