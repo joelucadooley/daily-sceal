@@ -1,96 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-29",
-  "from": "2026-12-28",
+  "date": "2026-12-30",
+  "from": "2026-12-29",
   "source": "post",
-  "title": "US launches 'precision strike' on Cuba, Trump says",
-  "link": "https://www.rte.ie/news/world/2026/1228/1604148-cuba-us-legislators/",
+  "title": "2026: The year cyberattacks became an everyday occurrence",
+  "link": "https://www.rte.ie/news/2026-in-review/2026/1229/1604190-clarity-cybersecurity-2026/",
   "story": [
     [
-      "US launches '",
+      "2026: The year ",
       0,
-      "' on ",
-      1,
-      ", Trump says"
+      " became an everyday occurrence"
     ],
     [
+      "A wave of cybersecurity ",
+      1,
+      " affecting Irish businesses has continued over the Christmas ",
       2,
-      " President Donald Trump said that the US had struck military ",
+      ". Online property platform MyHome.ie and polling ",
       3,
-      " and destroyed offensive drones in Cuba's capital Havana after long threatening its communist leadership. \"Our ",
+      " Ipsos B&A are the latest additions to a growing list of organisations in Ireland affected by cybersecurity incidents in 2026. Earlier this month, Microsoft President Brad Smith warned that cyberattacks could disrupt critical ",
       4,
-      " on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed,\" Mr Trump added in his Truth Social post, saying a military facility and naval shipyard were hit."
+      ", including water, food and electricity supplies, within 60 days."
     ]
   ],
   "questions": [
     {
-      "before": "US launches '",
-      "after": "' on Cuba, Trump says",
-      "irish": "ionsaí beacht",
-      "english": "precision strike",
-      "ga": "ionsaí beacht",
-      "en": "precision strike",
+      "before": "2026: The year ",
+      "after": " became an everyday occurrence",
+      "irish": "cibirionsaithe",
+      "english": "cyberattacks",
+      "ga": "cibirionsaithe",
+      "en": "cyberattacks",
       "options": [
-        "ionsaí beacht",
-        "níos airde",
-        "leideanna taistil",
-        "cánacha gnó"
+        "fadfhanachta",
+        "cibirionsaithe",
+        "neamhchiontach",
+        "dífhostaíocht"
       ]
     },
     {
-      "before": "US launches 'precision strike' on ",
-      "after": ", Trump says",
-      "irish": "Cúba",
-      "english": "Cuba",
-      "ga": "Cúba",
-      "en": "Cuba",
+      "before": "A wave of cybersecurity ",
+      "after": " affecting Irish businesses has continued over the Christmas period.",
+      "irish": "eachtraí",
+      "english": "incidents",
+      "ga": "eachtraí",
+      "en": "incidents",
       "options": [
-        "Feirm",
-        "Cúba",
-        "Vóta",
-        "Saor"
+        "deirfiúr",
+        "ceadúnas",
+        "margadh",
+        "eachtraí"
       ]
     },
     {
-      "before": "",
-      "after": " President Donald Trump said that the US had struck military facilities and …",
-      "irish": "Stáit Aontaithe",
-      "english": "US",
-      "ga": "Stáit Aontaithe",
-      "en": "US",
+      "before": "… wave of cybersecurity incidents affecting Irish businesses has continued over the Christmas ",
+      "after": ".",
+      "irish": "tréimhse",
+      "english": "period",
+      "ga": "tréimhse",
+      "en": "period",
       "options": [
-        "Foireann chosanta",
-        "Cuairt oifigiúil",
-        "Scrúdú teanga",
-        "Stáit Aontaithe"
+        "curaidh",
+        "tréimhse",
+        "deimhniú",
+        "ospidéil"
       ]
     },
     {
-      "before": "US President Donald Trump said that the US had struck military ",
-      "after": " and destroyed offensive drones in Cuba's capital Havana after long threatening its …",
-      "irish": "áiseanna",
-      "english": "facilities",
-      "ga": "áiseanna",
-      "en": "facilities",
+      "before": "Online property platform MyHome.ie and polling ",
+      "after": " Ipsos B&A are the latest additions to a growing list of organisations …",
+      "irish": "comhlacht",
+      "english": "company",
+      "ga": "comhlacht",
+      "en": "company",
       "options": [
-        "dídeanaí",
-        "áiseanna",
-        "gortaigh",
-        "iarratas"
+        "d'fhógair",
+        "comhlacht",
+        "báisteach",
+        "seirbhísí"
       ]
     },
     {
-      "before": "\"Our ",
-      "after": " on Cuba was completely successful, and all offensive weapons, of which there …",
-      "irish": "ionsaí",
-      "english": "strike",
-      "ga": "ionsaí",
-      "en": "strike",
+      "before": "… this month, Microsoft President Brad Smith warned that cyberattacks could disrupt critical ",
+      "after": ", including water, food and electricity supplies, within 60 days.",
+      "irish": "bonneagar",
+      "english": "infrastructure",
+      "ga": "bonneagar",
+      "en": "infrastructure",
       "options": [
-        "ionsaí",
-        "tógáil",
-        "nuacht",
-        "fómhar"
+        "bonneagar",
+        "ceannaire",
+        "sábháilte",
+        "d'fhógair"
       ]
     }
   ]
