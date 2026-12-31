@@ -1,0 +1,97 @@
+{
+  "v": 1,
+  "date": "2026-12-31",
+  "from": "2026-12-30",
+  "source": "post",
+  "title": "Cancellation of Florida St Patrick's parade 'devastating'",
+  "link": "https://www.rte.ie/news/2026/1230/1604007-florida-patricks-day-parade/",
+  "story": [
+    [
+      0,
+      " of Florida St Patrick's parade 'devastating'"
+    ],
+    [
+      "A St Patrick's Day parade in South Florida has become one of the first casualties of a new DEI ",
+      1,
+      " in Florida. New ",
+      2,
+      " comes into effect on 1 January, prohibiting the use of taxpayer money for diversity, equity and inclusion initiatives. As a result, the ",
+      3,
+      " of Delray Beach has cancelled its St Patrick's Day parade. \"A ",
+      4,
+      " was made by our city attorney that the St Patrick's Day parade would fall under the definition of DEI."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "",
+      "after": " of Florida St Patrick's parade 'devastating'",
+      "irish": "Cealú",
+      "english": "Cancellation",
+      "ga": "cealú",
+      "en": "cancellation",
+      "options": [
+        "Bhris",
+        "Finné",
+        "Cealú",
+        "Coisí"
+      ]
+    },
+    {
+      "before": "… Florida has become one of the first casualties of a new DEI ",
+      "after": " in Florida.",
+      "irish": "dlí",
+      "english": "law",
+      "ga": "dlí",
+      "en": "law",
+      "options": [
+        "dlí",
+        "goid",
+        "tinn",
+        "ball"
+      ]
+    },
+    {
+      "before": "New ",
+      "after": " comes into effect on 1 January, prohibiting the use of taxpayer money …",
+      "irish": "reachtaíocht",
+      "english": "legislation",
+      "ga": "reachtaíocht",
+      "en": "legislation",
+      "options": [
+        "réamhaisnéis",
+        "reachtaíocht",
+        "seachtainiúil",
+        "cothromaíocht"
+      ]
+    },
+    {
+      "before": "As a result, the ",
+      "after": " of Delray Beach has cancelled its St Patrick's Day parade.",
+      "irish": "cathair",
+      "english": "city",
+      "ga": "cathair",
+      "en": "city",
+      "options": [
+        "conradh",
+        "cathair",
+        "buiséad",
+        "réigiún"
+      ]
+    },
+    {
+      "before": "\"A ",
+      "after": " was made by our city attorney that the St Patrick's Day parade …",
+      "irish": "cinneadh",
+      "english": "decision",
+      "ga": "cinneadh",
+      "en": "decision",
+      "options": [
+        "cinneadh",
+        "tiománaí",
+        "leigheas",
+        "deimhniú"
+      ]
+    }
+  ]
+}
