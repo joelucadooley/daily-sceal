@@ -1,97 +1,96 @@
 {
   "v": 1,
-  "date": "2026-12-30",
-  "from": "2026-12-29",
+  "date": "2026-12-31",
+  "from": "2026-12-30",
   "source": "post",
-  "title": "2026: The year cyberattacks became an everyday occurrence",
-  "link": "https://www.rte.ie/news/2026-in-review/2026/1229/1604190-clarity-cybersecurity-2026/",
+  "title": "Cancellation of Florida St Patrick's parade 'devastating'",
+  "link": "https://www.rte.ie/news/2026/1230/1604007-florida-patricks-day-parade/",
   "story": [
     [
-      "2026: The year ",
       0,
-      " became an everyday occurrence"
+      " of Florida St Patrick's parade 'devastating'"
     ],
     [
-      "A wave of cybersecurity ",
+      "A St Patrick's Day parade in South Florida has become one of the first casualties of a new DEI ",
       1,
-      " affecting Irish businesses has continued over the Christmas ",
+      " in Florida. New ",
       2,
-      ". Online property platform MyHome.ie and polling ",
+      " comes into effect on 1 January, prohibiting the use of taxpayer money for diversity, equity and inclusion initiatives. As a result, the ",
       3,
-      " Ipsos B&A are the latest additions to a growing list of organisations in Ireland affected by cybersecurity incidents in 2026. Earlier this month, Microsoft President Brad Smith warned that cyberattacks could disrupt critical ",
+      " of Delray Beach has cancelled its St Patrick's Day parade. \"A ",
       4,
-      ", including water, food and electricity supplies, within 60 days."
+      " was made by our city attorney that the St Patrick's Day parade would fall under the definition of DEI."
     ]
   ],
   "questions": [
     {
-      "before": "2026: The year ",
-      "after": " became an everyday occurrence",
-      "irish": "cibirionsaithe",
-      "english": "cyberattacks",
-      "ga": "cibirionsaithe",
-      "en": "cyberattacks",
+      "before": "",
+      "after": " of Florida St Patrick's parade 'devastating'",
+      "irish": "Cealú",
+      "english": "Cancellation",
+      "ga": "cealú",
+      "en": "cancellation",
       "options": [
-        "fadfhanachta",
-        "cibirionsaithe",
-        "neamhchiontach",
-        "dífhostaíocht"
+        "Bhris",
+        "Finné",
+        "Cealú",
+        "Coisí"
       ]
     },
     {
-      "before": "A wave of cybersecurity ",
-      "after": " affecting Irish businesses has continued over the Christmas period.",
-      "irish": "eachtraí",
-      "english": "incidents",
-      "ga": "eachtraí",
-      "en": "incidents",
+      "before": "… Florida has become one of the first casualties of a new DEI ",
+      "after": " in Florida.",
+      "irish": "dlí",
+      "english": "law",
+      "ga": "dlí",
+      "en": "law",
       "options": [
-        "deirfiúr",
-        "ceadúnas",
-        "margadh",
-        "eachtraí"
+        "dlí",
+        "goid",
+        "tinn",
+        "ball"
       ]
     },
     {
-      "before": "… wave of cybersecurity incidents affecting Irish businesses has continued over the Christmas ",
-      "after": ".",
-      "irish": "tréimhse",
-      "english": "period",
-      "ga": "tréimhse",
-      "en": "period",
+      "before": "New ",
+      "after": " comes into effect on 1 January, prohibiting the use of taxpayer money …",
+      "irish": "reachtaíocht",
+      "english": "legislation",
+      "ga": "reachtaíocht",
+      "en": "legislation",
       "options": [
-        "curaidh",
-        "tréimhse",
-        "deimhniú",
-        "ospidéil"
+        "réamhaisnéis",
+        "reachtaíocht",
+        "seachtainiúil",
+        "cothromaíocht"
       ]
     },
     {
-      "before": "Online property platform MyHome.ie and polling ",
-      "after": " Ipsos B&A are the latest additions to a growing list of organisations …",
-      "irish": "comhlacht",
-      "english": "company",
-      "ga": "comhlacht",
-      "en": "company",
+      "before": "As a result, the ",
+      "after": " of Delray Beach has cancelled its St Patrick's Day parade.",
+      "irish": "cathair",
+      "english": "city",
+      "ga": "cathair",
+      "en": "city",
       "options": [
-        "d'fhógair",
-        "comhlacht",
-        "báisteach",
-        "seirbhísí"
+        "conradh",
+        "cathair",
+        "buiséad",
+        "réigiún"
       ]
     },
     {
-      "before": "… this month, Microsoft President Brad Smith warned that cyberattacks could disrupt critical ",
-      "after": ", including water, food and electricity supplies, within 60 days.",
-      "irish": "bonneagar",
-      "english": "infrastructure",
-      "ga": "bonneagar",
-      "en": "infrastructure",
+      "before": "\"A ",
+      "after": " was made by our city attorney that the St Patrick's Day parade …",
+      "irish": "cinneadh",
+      "english": "decision",
+      "ga": "cinneadh",
+      "en": "decision",
       "options": [
-        "bonneagar",
-        "ceannaire",
-        "sábháilte",
-        "d'fhógair"
+        "cinneadh",
+        "tiománaí",
+        "leigheas",
+        "deimhniú"
       ]
     }
   ]
