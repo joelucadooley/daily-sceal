@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2027-01-01",
+  "from": "2026-12-31",
+  "source": "post",
+  "title": "Irish peacekeeper and Lebanese man reunite after 30 years",
+  "link": "https://www.rte.ie/news/ireland/2026/1231/1604368-unifil-ireland-lebanon/",
+  "story": [
+    [
+      "Irish ",
+      0,
+      " and Lebanese ",
+      1,
+      " reunite after 30 years"
+    ],
+    [
+      "A Lebanese man who was photographed as a ",
+      2,
+      " with an Irish peacekeeper has reconnected with him more than 30 years later, after an appeal on social media. Hasan Baydoun was a ",
+      3,
+      " when he was pictured with Willie Hannon in south Lebanon in the early 1990s. Mr Hannon was serving with the UN peacekeeping force, UNIFIL, at the time. Mr Baydoun, who now lives in the United States, posted the ",
+      4,
+      " online in the hope of finding the soldier."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Irish ",
+      "after": " and Lebanese man reunite after 30 years",
+      "irish": "coimeádaí síochána",
+      "english": "peacekeeper",
+      "ga": "coimeádaí síochána",
+      "en": "peacekeeper",
+      "options": [
+        "foireann chosanta",
+        "géarchéim tithíochta",
+        "coimeádaí síochána",
+        "costais iompair"
+      ]
+    },
+    {
+      "before": "Irish peacekeeper and Lebanese ",
+      "after": " reunite after 30 years",
+      "irish": "fear",
+      "english": "man",
+      "ga": "fear",
+      "en": "man",
+      "options": [
+        "fear",
+        "iasc",
+        "tinn",
+        "bus"
+      ]
+    },
+    {
+      "before": "A Lebanese man who was photographed as a ",
+      "after": " with an Irish peacekeeper has reconnected with him more than 30 years …",
+      "irish": "páiste",
+      "english": "child",
+      "ga": "páiste",
+      "en": "child",
+      "options": [
+        "ráitis",
+        "sonraí",
+        "othair",
+        "páiste"
+      ]
+    },
+    {
+      "before": "Hasan Baydoun was a ",
+      "after": " when he was pictured with Willie Hannon in south Lebanon in the …",
+      "irish": "buachaill óg",
+      "english": "young boy",
+      "ga": "buachaill óg",
+      "en": "young boy",
+      "options": [
+        "buachaill óg",
+        "meán náisiúnta",
+        "le chéile",
+        "laistigh de"
+      ]
+    },
+    {
+      "before": "Mr Baydoun, who now lives in the United States, posted the ",
+      "after": " online in the hope of finding the soldier.",
+      "irish": "grianghraf",
+      "english": "photograph",
+      "ga": "grianghraf",
+      "en": "photograph",
+      "options": [
+        "oideachas",
+        "iarratais",
+        "stiúrthóir",
+        "grianghraf"
+      ]
+    }
+  ]
+}

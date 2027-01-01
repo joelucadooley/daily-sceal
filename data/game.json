@@ -1,96 +1,97 @@
 {
   "v": 1,
-  "date": "2026-12-31",
-  "from": "2026-12-30",
+  "date": "2027-01-01",
+  "from": "2026-12-31",
   "source": "post",
-  "title": "Cancellation of Florida St Patrick's parade 'devastating'",
-  "link": "https://www.rte.ie/news/2026/1230/1604007-florida-patricks-day-parade/",
+  "title": "Irish peacekeeper and Lebanese man reunite after 30 years",
+  "link": "https://www.rte.ie/news/ireland/2026/1231/1604368-unifil-ireland-lebanon/",
   "story": [
     [
+      "Irish ",
       0,
-      " of Florida St Patrick's parade 'devastating'"
+      " and Lebanese ",
+      1,
+      " reunite after 30 years"
     ],
     [
-      "A St Patrick's Day parade in South Florida has become one of the first casualties of a new DEI ",
-      1,
-      " in Florida. New ",
+      "A Lebanese man who was photographed as a ",
       2,
-      " comes into effect on 1 January, prohibiting the use of taxpayer money for diversity, equity and inclusion initiatives. As a result, the ",
+      " with an Irish peacekeeper has reconnected with him more than 30 years later, after an appeal on social media. Hasan Baydoun was a ",
       3,
-      " of Delray Beach has cancelled its St Patrick's Day parade. \"A ",
+      " when he was pictured with Willie Hannon in south Lebanon in the early 1990s. Mr Hannon was serving with the UN peacekeeping force, UNIFIL, at the time. Mr Baydoun, who now lives in the United States, posted the ",
       4,
-      " was made by our city attorney that the St Patrick's Day parade would fall under the definition of DEI."
+      " online in the hope of finding the soldier."
     ]
   ],
   "questions": [
     {
-      "before": "",
-      "after": " of Florida St Patrick's parade 'devastating'",
-      "irish": "Cealú",
-      "english": "Cancellation",
-      "ga": "cealú",
-      "en": "cancellation",
+      "before": "Irish ",
+      "after": " and Lebanese man reunite after 30 years",
+      "irish": "coimeádaí síochána",
+      "english": "peacekeeper",
+      "ga": "coimeádaí síochána",
+      "en": "peacekeeper",
       "options": [
-        "Bhris",
-        "Finné",
-        "Cealú",
-        "Coisí"
+        "foireann chosanta",
+        "géarchéim tithíochta",
+        "coimeádaí síochána",
+        "costais iompair"
       ]
     },
     {
-      "before": "… Florida has become one of the first casualties of a new DEI ",
-      "after": " in Florida.",
-      "irish": "dlí",
-      "english": "law",
-      "ga": "dlí",
-      "en": "law",
+      "before": "Irish peacekeeper and Lebanese ",
+      "after": " reunite after 30 years",
+      "irish": "fear",
+      "english": "man",
+      "ga": "fear",
+      "en": "man",
       "options": [
-        "dlí",
-        "goid",
+        "fear",
+        "iasc",
         "tinn",
-        "ball"
+        "bus"
       ]
     },
     {
-      "before": "New ",
-      "after": " comes into effect on 1 January, prohibiting the use of taxpayer money …",
-      "irish": "reachtaíocht",
-      "english": "legislation",
-      "ga": "reachtaíocht",
-      "en": "legislation",
+      "before": "A Lebanese man who was photographed as a ",
+      "after": " with an Irish peacekeeper has reconnected with him more than 30 years …",
+      "irish": "páiste",
+      "english": "child",
+      "ga": "páiste",
+      "en": "child",
       "options": [
-        "réamhaisnéis",
-        "reachtaíocht",
-        "seachtainiúil",
-        "cothromaíocht"
+        "ráitis",
+        "sonraí",
+        "othair",
+        "páiste"
       ]
     },
     {
-      "before": "As a result, the ",
-      "after": " of Delray Beach has cancelled its St Patrick's Day parade.",
-      "irish": "cathair",
-      "english": "city",
-      "ga": "cathair",
-      "en": "city",
+      "before": "Hasan Baydoun was a ",
+      "after": " when he was pictured with Willie Hannon in south Lebanon in the …",
+      "irish": "buachaill óg",
+      "english": "young boy",
+      "ga": "buachaill óg",
+      "en": "young boy",
       "options": [
-        "conradh",
-        "cathair",
-        "buiséad",
-        "réigiún"
+        "buachaill óg",
+        "meán náisiúnta",
+        "le chéile",
+        "laistigh de"
       ]
     },
     {
-      "before": "\"A ",
-      "after": " was made by our city attorney that the St Patrick's Day parade …",
-      "irish": "cinneadh",
-      "english": "decision",
-      "ga": "cinneadh",
-      "en": "decision",
+      "before": "Mr Baydoun, who now lives in the United States, posted the ",
+      "after": " online in the hope of finding the soldier.",
+      "irish": "grianghraf",
+      "english": "photograph",
+      "ga": "grianghraf",
+      "en": "photograph",
       "options": [
-        "cinneadh",
-        "tiománaí",
-        "leigheas",
-        "deimhniú"
+        "oideachas",
+        "iarratais",
+        "stiúrthóir",
+        "grianghraf"
       ]
     }
   ]
