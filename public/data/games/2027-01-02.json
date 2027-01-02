@@ -1,0 +1,98 @@
+{
+  "v": 1,
+  "date": "2027-01-02",
+  "from": "2027-01-01",
+  "source": "post",
+  "title": "Almost 1 million Irish passports issued in 2026",
+  "link": "https://www.rte.ie/news/2027/0101/1604438-one-million-passports-issued-ireland/",
+  "story": [
+    [
+      "Almost 1 ",
+      0,
+      " Irish ",
+      1,
+      " issued in 2026"
+    ],
+    [
+      "Almost one million Irish ",
+      2,
+      " books and cards were issued in 2026 with demand expected to increase in 2027. Minister for Foreign Affairs and Trade Helen McEntee said ",
+      3,
+      " 950,000 passport books and cards in 2026 were issued to meet strong demand from citizens at home and abroad. Dublin accounted for the ",
+      4,
+      " number of passports issued in 2026, with 149,500 followed by Cork (58,600), Antrim (34,000), Kildare (28,100), Galway (27,900) and Down (24,400)."
+    ]
+  ],
+  "questions": [
+    {
+      "before": "Almost 1 ",
+      "after": " Irish passports issued in 2026",
+      "irish": "milliún",
+      "english": "million",
+      "ga": "milliún",
+      "en": "million",
+      "options": [
+        "sláinte",
+        "milliún",
+        "earrach",
+        "síneadh"
+      ]
+    },
+    {
+      "before": "Almost 1 million Irish ",
+      "after": " issued in 2026",
+      "irish": "pasanna",
+      "english": "passports",
+      "ga": "pasanna",
+      "en": "passports",
+      "options": [
+        "pinsean",
+        "cánacha",
+        "pasanna",
+        "máthair"
+      ]
+    },
+    {
+      "before": "Almost one million Irish ",
+      "after": " books and cards were issued in 2026 with demand expected to increase …",
+      "irish": "pas",
+      "english": "passport",
+      "ga": "pas",
+      "en": "passport",
+      "options": [
+        "mí",
+        "ceol",
+        "bua",
+        "pas"
+      ]
+    },
+    {
+      "before": "Minister for Foreign Affairs and Trade Helen McEntee said ",
+      "after": " 950,000 passport books and cards in 2026 were issued to meet strong …",
+      "irish": "beagnach",
+      "english": "almost",
+      "ga": "beagnach",
+      "en": "almost",
+      "options": [
+        "traenáil",
+        "beagnach",
+        "ambasáid",
+        "teideal"
+      ]
+    },
+    {
+      "before": "Dublin accounted for the ",
+      "after": " number of passports issued in 2026, with 149,500 followed by Cork (58,600), …",
+      "irish": "is airde",
+      "english": "highest",
+      "ga": "is airde",
+      "en": "highest",
+      "options": [
+        "is airde",
+        "satailít",
+        "triomach",
+        "fianaise"
+      ]
+    }
+  ]
+}
