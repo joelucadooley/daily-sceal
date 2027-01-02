@@ -1,97 +1,97 @@
 {
   "v": 1,
-  "date": "2027-01-01",
-  "from": "2026-12-31",
+  "date": "2027-01-02",
+  "from": "2027-01-01",
   "source": "post",
-  "title": "Irish peacekeeper and Lebanese man reunite after 30 years",
-  "link": "https://www.rte.ie/news/ireland/2026/1231/1604368-unifil-ireland-lebanon/",
+  "title": "Almost 1 million Irish passports issued in 2026",
+  "link": "https://www.rte.ie/news/2027/0101/1604438-one-million-passports-issued-ireland/",
   "story": [
     [
-      "Irish ",
+      "Almost 1 ",
       0,
-      " and Lebanese ",
+      " Irish ",
       1,
-      " reunite after 30 years"
+      " issued in 2026"
     ],
     [
-      "A Lebanese man who was photographed as a ",
+      "Almost one million Irish ",
       2,
-      " with an Irish peacekeeper has reconnected with him more than 30 years later, after an appeal on social media. Hasan Baydoun was a ",
+      " books and cards were issued in 2026 with demand expected to increase in 2027. Minister for Foreign Affairs and Trade Helen McEntee said ",
       3,
-      " when he was pictured with Willie Hannon in south Lebanon in the early 1990s. Mr Hannon was serving with the UN peacekeeping force, UNIFIL, at the time. Mr Baydoun, who now lives in the United States, posted the ",
+      " 950,000 passport books and cards in 2026 were issued to meet strong demand from citizens at home and abroad. Dublin accounted for the ",
       4,
-      " online in the hope of finding the soldier."
+      " number of passports issued in 2026, with 149,500 followed by Cork (58,600), Antrim (34,000), Kildare (28,100), Galway (27,900) and Down (24,400)."
     ]
   ],
   "questions": [
     {
-      "before": "Irish ",
-      "after": " and Lebanese man reunite after 30 years",
-      "irish": "coimeádaí síochána",
-      "english": "peacekeeper",
-      "ga": "coimeádaí síochána",
-      "en": "peacekeeper",
+      "before": "Almost 1 ",
+      "after": " Irish passports issued in 2026",
+      "irish": "milliún",
+      "english": "million",
+      "ga": "milliún",
+      "en": "million",
       "options": [
-        "foireann chosanta",
-        "géarchéim tithíochta",
-        "coimeádaí síochána",
-        "costais iompair"
+        "sláinte",
+        "milliún",
+        "earrach",
+        "síneadh"
       ]
     },
     {
-      "before": "Irish peacekeeper and Lebanese ",
-      "after": " reunite after 30 years",
-      "irish": "fear",
-      "english": "man",
-      "ga": "fear",
-      "en": "man",
+      "before": "Almost 1 million Irish ",
+      "after": " issued in 2026",
+      "irish": "pasanna",
+      "english": "passports",
+      "ga": "pasanna",
+      "en": "passports",
       "options": [
-        "fear",
-        "iasc",
-        "tinn",
-        "bus"
+        "pinsean",
+        "cánacha",
+        "pasanna",
+        "máthair"
       ]
     },
     {
-      "before": "A Lebanese man who was photographed as a ",
-      "after": " with an Irish peacekeeper has reconnected with him more than 30 years …",
-      "irish": "páiste",
-      "english": "child",
-      "ga": "páiste",
-      "en": "child",
+      "before": "Almost one million Irish ",
+      "after": " books and cards were issued in 2026 with demand expected to increase …",
+      "irish": "pas",
+      "english": "passport",
+      "ga": "pas",
+      "en": "passport",
       "options": [
-        "ráitis",
-        "sonraí",
-        "othair",
-        "páiste"
+        "mí",
+        "ceol",
+        "bua",
+        "pas"
       ]
     },
     {
-      "before": "Hasan Baydoun was a ",
-      "after": " when he was pictured with Willie Hannon in south Lebanon in the …",
-      "irish": "buachaill óg",
-      "english": "young boy",
-      "ga": "buachaill óg",
-      "en": "young boy",
+      "before": "Minister for Foreign Affairs and Trade Helen McEntee said ",
+      "after": " 950,000 passport books and cards in 2026 were issued to meet strong …",
+      "irish": "beagnach",
+      "english": "almost",
+      "ga": "beagnach",
+      "en": "almost",
       "options": [
-        "buachaill óg",
-        "meán náisiúnta",
-        "le chéile",
-        "laistigh de"
+        "traenáil",
+        "beagnach",
+        "ambasáid",
+        "teideal"
       ]
     },
     {
-      "before": "Mr Baydoun, who now lives in the United States, posted the ",
-      "after": " online in the hope of finding the soldier.",
-      "irish": "grianghraf",
-      "english": "photograph",
-      "ga": "grianghraf",
-      "en": "photograph",
+      "before": "Dublin accounted for the ",
+      "after": " number of passports issued in 2026, with 149,500 followed by Cork (58,600), …",
+      "irish": "is airde",
+      "english": "highest",
+      "ga": "is airde",
+      "en": "highest",
       "options": [
-        "oideachas",
-        "iarratais",
-        "stiúrthóir",
-        "grianghraf"
+        "is airde",
+        "satailít",
+        "triomach",
+        "fianaise"
       ]
     }
   ]
